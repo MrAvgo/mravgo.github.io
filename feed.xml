@@ -6,6 +6,13 @@
     <description>Broadcom (NASDAQ: AVGO) 中文每日投资简报</description>
     <language>zh-CN</language>
     <item>
+      <title>AVGO 日报 2026-11-29：周日版 · 周末休市；Fool 列博通为抛售中值得买入的两只 AI 芯片股之一</title>
+      <link>https://avgo.pages.dev/briefs/2026-11-29</link>
+      <guid>https://avgo.pages.dev/briefs/2026-11-29</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0800</pubDate>
+      <description>周末休市，最新为周五半日市收盘 &lt;span class=&quot;num&quot;&gt;$%%PRICE%%&lt;/span&gt;（&lt;span class=&quot;num&quot;&gt;%%CHANGE_PCT%%&lt;/span&gt;），盘后 &lt;span class=&quot;num&quot;&gt;$311.67&lt;/span&gt;；12/9 财报（同日美联储议息）为下一个催化剂。；评级无变化：MarketBeat 仍为 Moderate Buy（&lt;span class=&quot;num&quot;&gt;45&lt;/span&gt; 家），平均目标价 &lt;span class=&quot;num&quot;&gt;$525.19&lt;/span&gt;；TipRanks Strong Buy（&lt;span class=&quot;num&quot;&gt;29&lt;/span&gt; 家），平均目标价 &lt;span class=&quot;num&quot;&gt;$511.19&lt;/span&gt;（较昨日 &lt;span class=&quot;num&quot;&gt;$512.44&lt;/span&gt; 微降）。；Fool 11/28 新文把博通列为 AI 芯片抛售中值得买入持有 5 年的两只股之一（FY27 &lt;span class=&quot;num&quot;&gt;$115B&lt;/span&gt;／FY28 &lt;span class=&quot;num&quot;&gt;$230B&lt;/span&gt; AI 收入指引）；13F 显示 Q3 机构分歧：Lighthouse 大幅增持、Caxton 近乎清仓。</description>
+    </item>
+    <item>
       <title>AVGO 日报 2026-11-28：半日市 +3.82% 收复 $309 一线；五家机构 11 天连砍目标价、砍的是倍数</title>
       <link>https://avgo.pages.dev/briefs/2026-11-28</link>
       <guid>https://avgo.pages.dev/briefs/2026-11-28</guid>
@@ -137,13 +144,6 @@
       <guid>https://avgo.pages.dev/briefs/2026-11-10</guid>
       <pubDate>Tue, 10 Nov 2026 00:00:00 +0800</pubDate>
       <description>周一收盘 &lt;span class=&quot;num&quot;&gt;$%%PRICE%%&lt;/span&gt;（&lt;span class=&quot;num&quot;&gt;%%CHANGE_PCT%%&lt;/span&gt;），创下自去年 11 月 Google 合作宣布以来最佳单日表现；5 日累计 &lt;span class=&quot;num&quot;&gt;-2.02%&lt;/span&gt;、1 个月 &lt;span class=&quot;num&quot;&gt;-11.63%&lt;/span&gt;（Finnhub）。；反弹由三重因素叠加：大盘超跌修复（标普约 &lt;span class=&quot;num&quot;&gt;+2%&lt;/span&gt;、费城半导体指数 &lt;span class=&quot;num&quot;&gt;+6.9%&lt;/span&gt;）、英伟达董事会调查致 NVDA 跌约 &lt;span class=&quot;num&quot;&gt;4.5%&lt;/span&gt;、资金轮动至 AMD 与博通；Google 同日发布 TPU 8tx／8i Max 新系统。；MarketBeat 综合评级仍为 Moderate Buy（&lt;span class=&quot;num&quot;&gt;45&lt;/span&gt; 家），平均目标价 &lt;span class=&quot;num&quot;&gt;$530.52&lt;/span&gt;（现价隐含约 &lt;span class=&quot;num&quot;&gt;+66.1%&lt;/span&gt;）；近一周无新评级变动；基板厂盯线 11/10 晨核验无实质进展。</description>
-    </item>
-    <item>
-      <title>AVGO 日报 2026-11-09：周一版 · AVGO 险守 52 周低点，Anthropic 担保敞口细节与 TPU 出货翻倍成焦点</title>
-      <link>https://avgo.pages.dev/briefs/2026-11-09</link>
-      <guid>https://avgo.pages.dev/briefs/2026-11-09</guid>
-      <pubDate>Mon, 09 Nov 2026 00:00:00 +0800</pubDate>
-      <description>周五收盘 &lt;span class=&quot;num&quot;&gt;$%%PRICE%%&lt;/span&gt;（&lt;span class=&quot;num&quot;&gt;%%CHANGE_PCT%%&lt;/span&gt;），盘中一度跌破 52 周低点至 &lt;span class=&quot;num&quot;&gt;$289.77&lt;/span&gt; 后收回；5 日累计 &lt;span class=&quot;num&quot;&gt;-9.93%&lt;/span&gt;、1 个月 &lt;span class=&quot;num&quot;&gt;-18.77%&lt;/span&gt;（Finnhub）。；Anthropic 担保敞口细节浮现：博通为其融资提供合计最高约 &lt;span class=&quot;num&quot;&gt;720&lt;/span&gt; 亿美元担保，对照现金约 &lt;span class=&quot;num&quot;&gt;240&lt;/span&gt; 亿美元（theinference／Tikr，11/6–7）；Epoch AI 估算 Q3 TPU 出货翻倍至约 &lt;span class=&quot;num&quot;&gt;200&lt;/span&gt; 万 H100 当量，v8i 已投产（11/4）。；MarketBeat 综合评级仍为 Moderate Buy（&lt;span class=&quot;num&quot;&gt;45&lt;/span&gt; 家），平均目标价 &lt;span class=&quot;num&quot;&gt;$530.52&lt;/span&gt;（现价隐含约 &lt;span class=&quot;num&quot;&gt;+80.6%&lt;/span&gt;）；近一周无新评级变动；基板厂盯线 11/9 晨核验无实质进展。</description>
     </item>
   </channel>
 </rss>

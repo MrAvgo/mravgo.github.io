@@ -86,7 +86,9 @@ def fetch_daily():
         qreq = urllib.request.Request(qurl, headers=UA)
         with urllib.request.urlopen(qreq, timeout=30) as qresp:
             q = json.loads(qresp.read().decode())["FormattedQuoteResult"]["FormattedQuote"][0]
-        qm = re.fullmatch(r"(\d{4})-(\d{2})-(\d{2})T.*", (q.get("last_time") or "").strip())
+        qm = re.fullmatch(r"(\d{4})-(\d{2})-(\d{2})(?:T.*)?", (q.get("last_time") or "").strip())
+        if not qm:
+            raise ValueError("CNBC last_time 无法解析: %r" % q.get("last_time"))
         qbar = {
             "date": "%s-%s-%s" % (qm.group(1), qm.group(2), qm.group(3)),
             "open": num(q.get("open")), "high": num(q.get("high")),
