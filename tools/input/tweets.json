@@ -2,11 +2,35 @@
  "avatar": "https://pbs.twimg.com/profile_images/2104406849797713921/kwv8bpAK.jpg",
  "bio": "Keeping an eye on any topics about $AVGO. All comments are for informational purposes only and does not constitute investment advice. DYOR!",
  "followers": 59,
- "following": 125,
+ "following": 127,
  "handle": "AVGO_X_",
  "name": "$AVGO Observer",
  "profile_url": "https://x.com/AVGO_X_",
  "tweets": [
+  {
+   "ref_author": "@Cavemtech",
+   "ref_url": "https://x.com/Cavemtech/status/2126938276086845709",
+   "text": "For $AVGO, the AI story isn't just the accelerators, it's the fabric between them too. Broadcom's PEX switches show up even inside Nvidia boxes. Q3 AI chip revenue was $16.7B, +221% YoY. Dec 9 earnings is the next check.",
+   "time": "2026-11-29 18:51",
+   "type": "quote",
+   "url": "https://x.com/AVGO_X_/status/2126992478461120765"
+  },
+  {
+   "ref_author": "@VJNCapital",
+   "ref_url": "https://x.com/VJNCapital/status/2126760537740738745",
+   "text": "The growth math is striking, and it lines up with the order-backed AI revenue guide of roughly $115B in FY27 and $230B in FY28. The stock still sits below its 20-day average though, so Dec 9 earnings have to do the confirming.",
+   "time": "2026-11-29 10:21",
+   "type": "quote",
+   "url": "https://x.com/AVGO_X_/status/2126864219731820926"
+  },
+  {
+   "ref_author": "",
+   "ref_url": "",
+   "text": "Fool 周末把博通列为 AI 芯片抛售中值得买入拿五年的两只股之一。看中的还是订单：三季度 AI 芯片收入 167 亿美元（+221%），自由现金流 137 亿；FY27、FY28 的 AI 收入指引 1150 亿、2300 亿美元已有订单在手。能不能兑现，看 12/9 财报。 $AVGO",
+   "time": "2026-11-29 09:16",
+   "type": "original",
+   "url": "https://x.com/AVGO_X_/status/2126847796171124751"
+  },
   {
    "ref_author": "@gabz_investor05",
    "ref_url": "https://x.com/gabz_investor05/status/2126633602158858288",
@@ -1846,5 +1870,5 @@
    "url": "https://x.com/AVGO_X_/status/2104384578622275763"
   }
  ],
- "updated": "2026-11-28"
+ "updated": "2026-11-29"
 }
