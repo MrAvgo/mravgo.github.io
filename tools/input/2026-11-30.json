@@ -1,0 +1,108 @@
+{
+  "archive_title": "周一版 · 周末休市；Fool：TPU 削单是资本再配置，Anthropic 将占博通 AI 芯片产能约一半",
+  "key_points": [
+    "周末休市，最新仍为周五半日市收盘 <span class=\"num\">$%%PRICE%%</span>（<span class=\"num\">%%CHANGE_PCT%%</span>），盘后 <span class=\"num\">$311.67</span>；12/9 财报（同日美联储议息）为下一个催化剂。",
+    "评级无变化：MarketBeat 仍为 Moderate Buy（<span class=\"num\">45</span> 家），平均目标价 <span class=\"num\">$525.19</span>；TipRanks Strong Buy（<span class=\"num\">29</span> 家），平均目标价 <span class=\"num\">$511.19</span>。",
+    "Fool 周末两篇长文：TPU 削单被解读为 Google 的资本再配置，Anthropic 2027 年订单将占博通 AI 芯片产能约一半；另一篇把博通列为 2027 年前最值得买的 AI 芯片股。",
+    "社交热议：Brian Feroldi 深度拆解称“好公司、估值偏贵”建议观望；美联储报告点名博通等 7 家巨头表外 AI 承诺超 $3 万亿；Reddit 热度继续降温（日均 <span class=\"num\">19</span> 条提及，情绪 <span class=\"num\">50/100</span> 转看空）。"
+  ],
+  "rating": "Moderate Buy",
+  "rating_class": "flat",
+  "ref_links": [
+    {
+      "title": "Finnhub：AVGO 行情数据",
+      "url": "https://finnhub.io/?q=%22AVGO%22"
+    },
+    {
+      "title": "MarketBeat：AVGO 分析师评级与目标价",
+      "url": "https://www.marketbeat.com/stocks/NASDAQ/AVGO/forecast/"
+    },
+    {
+      "title": "TipRanks：AVGO 分析师评级与目标价",
+      "url": "https://www.tipranks.com/stocks/avgo/forecast"
+    },
+    {
+      "title": "Fool：Alphabet 削单为何没那么糟",
+      "url": "https://www.fool.com/investing/2026/11/29/alphabet-just-shared-bad-news-for-broadcom-investors-here-s-why-i-m-not-selling/"
+    },
+    {
+      "title": "Fool：2027 年前最值得买的 AI 芯片股",
+      "url": "https://www.fool.com/investing/2026/11/29/not-nvidia-not-amd-this-is-the-artificial-intelligence-ai-chip-stock-id-buy-before-2027/"
+    },
+    {
+      "title": "Instagram：@BrianFeroldi 博通深度拆解",
+      "url": "https://www.instagram.com/p/DgVvrr1muBG/"
+    },
+    {
+      "title": "Threads：@hoopswhisp 周末技术分析",
+      "url": "https://www.threads.com/@hoopswhisp/post/DgV0kfXmHNK"
+    },
+    {
+      "title": "X：@InvestingVisual 自由现金流 30 强",
+      "url": "https://x.com/InvestingVisual/status/2127015719493845501"
+    },
+    {
+      "title": "AltIndex：AVGO Reddit 提及与情绪",
+      "url": "https://altindex.com/ticker/avgo/reddit-mentions"
+    },
+    {
+      "title": "X：@CryptosR_Us 美联储报告点名博通",
+      "url": "https://x.com/CryptosR_Us/status/2127031443528228921"
+    }
+  ],
+  "sections": [
+    {
+      "items": [
+        "周末休市，最新为周五半日市收盘 <span class=\"num\">$%%PRICE%%</span>（<span class=\"num\">%%CHANGE_PCT%%</span>，+<span class=\"num\">$11.48</span>），前收 <span class=\"num\">$300.86</span>；开 <span class=\"num\">$305.21</span>、高 <span class=\"num\">$313.13</span>、低 <span class=\"num\">$304.75</span>；成交量约 <span class=\"num\">15.9M</span> 股（半日市，CNBC 实时行情口径；stockanalysis 等口径约 <span class=\"num\">17.0M</span> 股）；盘后 <span class=\"num\">$311.67</span>（<span class=\"num\">-0.21%</span>）；市值约 <span class=\"num\">$1.44T</span>；52 周区间 <span class=\"num\">$278.00–$495.00</span>；五日约 <span class=\"num\">-9.90%</span>，年初至今约 <span class=\"num\">-9.8%</span>，距 6 月高点 <span class=\"num\">$495</span> 回落约 <span class=\"num\">36.9%</span>（Finnhub／MarketBeat／CNBC）。",
+        "事件提醒：博通 2026 财年 Q4 财报将于 12/9（周三）盘后公布，当天还有美联储议息决议；Q4 共识预期收入约 <span class=\"num\">$34.9B</span>、EPS 约 <span class=\"num\">$3.83</span>（TipRanks，区间 <span class=\"num\">$34.74–35.59B</span>／<span class=\"num\">$3.53–3.92</span>），与公司指引约 <span class=\"num\">$34.8B</span> 基本一致；Marvell 12/1 财报或是 Google 定制芯片支出的先行指标；下个除息日为 12/21（周一）。"
+      ],
+      "title": "📰 行情速览"
+    },
+    {
+      "items": [
+        "TPU 订单结构变化的实质：Google 削减集中在推理向的 8i（尤其高价的 8i Max），训练向 8t 归联发科；这是在算力与电力约束下优先保障前沿模型训练的资本再配置，并非 AI 需求萎缩。短期看 Alphabet 2027 年收入占比（Fool 测算约 <span class=\"num\">25%</span>）承压，但 Anthropic 5GW 与 OpenAI 1.3GW 的增量可部分对冲；真正的验证点仍是 12/9 财报上管理层对 Google 2027 年订单与 <span class=\"num\">$115B</span> 指引的表态。 <span class=\"tag flat\">中性</span>",
+        "周末媒体情绪转暖，但定价权仍在财报：Fool 两日内多篇长文看多，核心论据是 FY27 约 <span class=\"num\">$115B</span>／FY28 约 <span class=\"num\">$230B</span> 的 AI 收入指引与约 <span class=\"num\">16</span> 倍的前瞻市盈率（TrendMatrix／Tradestie 口径）；但指引兑现依赖少数大客户的融资与交付，Anthropic 融资敞口与约 <span class=\"num\">$72B</span> 的担保上限仍是悬顶之剑；美联储 11 月《金融稳定报告》（11/13 发布，11/29 再度成为社交热议）亦点名包括博通在内的 7 家科技巨头，表外 AI 基建承诺超 <span class=\"num\">$3</span> 万亿（未开始租赁超 <span class=\"num\">$1</span> 万亿＋照付不议合同与残值担保超 <span class=\"num\">$2</span> 万亿，均为未折现口径、不可与债务直接比较）——与市场对博通担保敞口的担忧同源；12/9 财报与美联储议息同日，波动率将放大，财报前多空谁也说服不了谁。 <span class=\"tag flat\">中性</span>"
+      ],
+      "title": "🏢 基本面"
+    },
+    {
+      "items": [
+        "MarketBeat 综合：Moderate Buy，<span class=\"num\">45</span> 家覆盖（强力买入 <span class=\"num\">1</span> 家、买入 <span class=\"num\">38</span> 家、持有 <span class=\"num\">6</span> 家、卖出 <span class=\"num\">0</span> 家），平均目标价 <span class=\"num\">$525.19</span>，最高 <span class=\"num\">$715</span>、最低 <span class=\"num\">$398</span>，按周五收盘计隐含约 <span class=\"num\">+68.1%</span>（MarketBeat，11/30 核验；与 11/29 相同，无变化）。",
+        "近期变化：11/26–30 无新增评级变化，最新一条仍为 11/13 Redburn。11/24 UBS 下调目标价 <span class=\"num\">$470→$425</span>，维持 Buy（分析师 Timothy Arcuri，TipRanks 11/30 核验）；11/24 BNP Paribas 下调目标价 <span class=\"num\">$540→$485</span>，维持 Neutral（vlsi.kr 11/26 转引 TIKR，单源数据、未见第二家交叉验证）；11/23 Bernstein 重申 Buy，目标价 <span class=\"num\">$575</span>（分析师 Mark Newman，按现价计隐含约 <span class=\"num\">+84.1%</span>）；11/18 高盛下调目标价 <span class=\"num\">$540→$460</span>，维持 Buy（分析师 James Schneider；下调因估值倍数由 30x 降至 25x，盈利预测不变）；11/16 TD Cowen 下调目标价 <span class=\"num\">$475→$425</span>，维持 Buy；11/13 Rothschild &amp; Co Redburn 下调 Buy→Neutral，目标价 <span class=\"num\">$595→$398</span>（现为最低目标价）；11/11 Weiss Ratings B→B-；10/27 DA Davidson 上调 Neutral→Buy，目标价 <span class=\"num\">$350→$400</span>；10/27 William Blair 下调 Outperform→Market Perform；10/27 Rosenblatt 重申 Buy，目标价 <span class=\"num\">$600</span>。",
+        "<details class=\"more\"><summary>其他口径…</summary><ul><li>TipRanks 口径（11/30 直接核验）：Strong Buy（近 3 个月 29 家：买入 27 家、持有 2 家、卖出 0 家），平均目标价 <span class=\"num\">$511.19</span>（与 11/29 相同，无变化），区间 <span class=\"num\">$398–$630</span>，按现价计隐含约 <span class=\"num\">+63.7%</span>；Q4 共识 EPS <span class=\"num\">$3.83</span>（区间 <span class=\"num\">$3.53–3.92</span>）、收入 <span class=\"num\">$34.90B</span>（区间 <span class=\"num\">$34.74–35.59B</span>）。</li><li>StockAnalysis 口径（11/25）：51 家分析师，Strong Buy，平均目标价 <span class=\"num\">$525.51</span>，区间 <span class=\"num\">$398.47–$660</span>，按现价计隐含约 <span class=\"num\">+68.2%</span>。</li><li>摩根士丹利 11/9 报告：GPU/XPU 板块首选之一，目标价 <span class=\"num\">$505</span>，按现价计隐含约 <span class=\"num\">+61.7%</span>。</li><li>另有看空声音：Seeking Alpha 撰稿人 11/19 给予 Sell，内在价值估算 <span class=\"num\">$295.71</span>，理由为五大客户占收入 55% 与约 <span class=\"num\">$72B</span> 担保敞口——为个人观点，非机构评级。</li></ul></details>"
+      ],
+      "title": "🎯 分析师评级"
+    },
+    {
+      "items": [
+        "趋势：收盘仍低于 20 日均线 <span class=\"num\">%%MA20%%</span> 与 50 日均线 <span class=\"num\">%%MA50%%</span>，也在 200 日均线 <span class=\"num\">%%MA200%%</span> 下方；均线仍为空头排列——但周五收盘价已站上 11/25 高点 <span class=\"num\">$301.27</span> 与 11/24 高点 <span class=\"num\">$309.18</span>，是 11 月 20 日以来首次收复连续两日高点（周末无新价，技术面与周五收盘一致）。",
+        "动量：RSI（14）<span class=\"num\">%%RSI%%</span>；成交量约 <span class=\"num\">15.9M</span> 股（半日市，低于平日水平）；盘后 <span class=\"num\">$311.67</span>（<span class=\"num\">-0.21%</span>）；期权市场：11/27 异动数据显示 12/18 到期、行权价 <span class=\"num\">$350</span> 的看涨期权持仓逾 <span class=\"num\">1</span> 万张（TrendSpider）。",
+        "关键位：上方阻力先看周五高点 <span class=\"num\">$313.13</span> 与 11/23 收盘 <span class=\"num\">$313.55</span>，再上是 11/23 盘中高点一带；下方支撑先看 <span class=\"num\">$304.75</span>（周五低点），再下是 11/25 收盘 <span class=\"num\">$300.86</span> 与 11/24 低点 <span class=\"num\">$297.80</span>，以及 11/25 盘中低点 <span class=\"num\">$278.00</span>。",
+        "短线方向取决于周一（11/30）能否放量守住 <span class=\"num\">$309.18</span> 上方并站上 <span class=\"num\">$313.55</span>；若失守 <span class=\"num\">$300.86</span>，下看 <span class=\"num\">$297.80</span> 一带。",
+        "从趋势修复的角度看，真正的转势信号是收盘站回 20 日均线 <span class=\"num\">%%MA20%%</span> 上方，那将意味着本轮超跌反弹得到确认。"
+      ],
+      "title": "📊 技术面"
+    },
+    {
+      "items": [
+        "X · @InvestingVisual（11/29 07:24，美东）—— 自由现金流最高的 30 家公司合计产生 <span class=\"num\">1.1</span> 万亿美元，AVGO 以 <span class=\"num\">390</span> 亿美元在列，位列 NVDA、AAPL 等之后；数据呈现为主，未给出明确买卖判断。（265 赞、46 转发、约 2.47 万浏览） <span class=\"tag flat\">中性</span> <a href=\"https://x.com/InvestingVisual/status/2127015719493845501\">原文</a>",
+        "X · @CryptosR_Us（11/29 08:26，美东）—— 据美联储 11 月《金融稳定报告》，亚马逊、Alphabet、博通、Meta、微软、英伟达、甲骨文 7 家科技巨头与 AI 基建相关的表外承诺超 <span class=\"num\">$3</span> 万亿，包括超 <span class=\"num\">$1</span> 万亿未来租赁承诺与超 <span class=\"num\">$2</span> 万亿合同与财务担保；美联储警告若 AI 投资大幅回落，这些义务可能放大金融风险。（47 赞、5 转发、约 8,695 浏览） <span class=\"tag flat\">中性</span> <a href=\"https://x.com/CryptosR_Us/status/2127031443528228921\">原文</a>",
+        "Instagram · @BrianFeroldi（11/29 21:00，UTC）—— 14 页“Stock Simplifier”深度拆解：业务评分 <span class=\"num\">4.3/5</span>，护城河宽、增长高于平均、管理层满分；结论是“好公司、估值偏贵”，建议观望；以 FY 预期市盈率约 <span class=\"num\">15.3</span> 倍计，相对历史区间有吸引力，但综合估值评分仅 <span class=\"num\">2/5</span>。（12 赞） <span class=\"tag flat\">中性</span> <a href=\"https://www.instagram.com/p/DgVvrr1muBG/\">原文</a>",
+        "Threads · @hoopswhisp（11/29 21:42，UTC）—— 周末技术分析：周线仍偏空，尽管股价已从 <span class=\"num\">$278</span> 的摆动低点反弹至 <span class=\"num\">$312.34</span>；11/25 收盘 <span class=\"num\">$300.86</span> 恰守 0.79 斐波那契位 <span class=\"num\">$299.60</span> 上方。 <span class=\"tag flat\">中性</span> <a href=\"https://www.threads.com/@hoopswhisp/post/DgV0kfXmHNK\">原文</a>",
+        "Facebook · Bottoms Up Media（11/29 10:04，UTC）—— 视频复盘 11 月 20 日 AVGO 单日市值蒸发约 <span class=\"num\">$2000</span> 亿：起因是 Google TPU 订单传闻与半导体板块抛售，并回顾了公司为 Google 设计定制 AI 芯片与数据中心组网芯片的业务。 <span class=\"tag flat\">中性</span> <a href=\"https://www.facebook.com/reel/1931013228340999/\">原文</a>",
+        "<details class=\"more\"><summary>更多平台…</summary><ul><li>X · @Beth_Kindig（11/29 13:35，美东）—— 据摩根士丹利，网络、发电、变压器和半导体设备等非算力进口约每月 <span class=\"num\">310</span> 亿美元、年化约 <span class=\"num\">3,700</span> 亿美元，帖子同时提及 $NVDA、$AVGO、$AMD，AI 基建需求链条广阔。（122 赞、8 转发、约 1.65 万浏览） <span class=\"tag bull\">看多</span> <a href=\"https://x.com/Beth_Kindig/status/2127109297523798202\">原文</a></li><li>X · @thethirdanalyst（11/29 15:01，美东）—— 称 AVGO 已从历史高点跌超 <span class=\"num\">40%</span>，认为是“巨大机会”，长期目标看至 <span class=\"num\">$1,080</span>，但预计反转前还有最后一波下跌。（27 赞、3 转发、1,853 浏览） <span class=\"tag bull\">看多</span> <a href=\"https://x.com/thethirdanalyst/status/2127130967546445870\">原文</a></li><li>X · @FlippieFinance（11/29 14:48，美东）—— AVGO 营收同比增速连续加快（<span class=\"num\">+28%</span>→<span class=\"num\">+29%</span>→<span class=\"num\">+48%</span>→<span class=\"num\">+86%</span>），属于仍在加速而非放缓的公司。（11 赞、1,028 浏览） <span class=\"tag bull\">看多</span> <a href=\"https://x.com/FlippieFinance/status/2127127455681200554\">原文</a></li><li>X · @jbfinancebull（11/29 15:35，美东）—— AVGO 季度收入 10 年间从 <span class=\"num\">$40</span> 亿增至 <span class=\"num\">$300</span> 亿，当前市盈率约 <span class=\"num\">40</span> 倍、低于 10 年平均 <span class=\"num\">45</span> 倍。（串帖中 AVGO 专条 3 赞） <span class=\"tag bull\">看多</span> <a href=\"https://x.com/jbfinancebull/status/2127139462572617775\">原文</a></li><li>X · @EhrmantrautCap_（11/29 06:45，美东）—— 以疑问形式问 Google 是否已将 2027 年 AVGO 计划订单削减约 <span class=\"num\">20%</span> 并转投联发科、若属实盈利预测存疑；该说法未附证实来源，按传闻看待。（4 赞、1,018 浏览） <span class=\"tag flat\">中性</span> <a href=\"https://x.com/EhrmantrautCap_/status/2127006127120625858\">原文</a></li><li>Facebook · @michael.ortega.946（11/29 15:44，UTC）—— 列出跌破 200 日均线的五只优质科技股（NVDA、GOOGL、AVGO、ASML、CSCO），认为是不常见价位，或是买入机会。（7 赞） <span class=\"tag bull\">看多</span> <a href=\"https://www.facebook.com/michael.ortega.946/posts/pfbid0rtRDQrrv62BmnyFuzT86jy5FpnxLBcFqM9y4foMNoKKoJk7aPy1urPtZH6GWfqnLl\">原文</a></li><li>Threads · @quantlicom（11/29 23:57，UTC）—— 转发 Alphabet 2027 年 TPU 订单缩减的报道，提醒投资者关注该消息。 <span class=\"tag flat\">中性</span> <a href=\"https://www.threads.com/@quantlicom/post/DgWD62GGTiv\">原文</a></li><li>Threads · @basic_chartist（11/29 10:10，UTC）—— 周线图显示 AVGO 自 4 月以来处下降通道，现价 <span class=\"num\">$312.34</span>。（14 赞） <span class=\"tag flat\">中性</span> <a href=\"https://www.threads.com/@basic_chartist/post/DgUlYJomKFj\">原文</a></li><li>Instagram · GTA Wire（11/29 14:40，UTC）—— 发布 AVGO“期权流向图”（截至 11/27），展示看涨／看跌期权成交分布，附 3 个月 K 线。 <span class=\"tag flat\">中性</span> <a href=\"https://www.instagram.com/p/DgVENFPOmds/\">原文</a></li><li>Instagram · RetailVest（11/29 21:15，UTC）—— 据 Q3 13F，44 家顶级机构上季度增持 AVGO，合计约 <span class=\"num\">$9.64</span> 亿。 <span class=\"tag bull\">看多</span> <a href=\"https://www.instagram.com/reel/DgVxYttB1c6/\">原文</a></li><li>Facebook · 散户晒单（11/29 21:44，UTC）—— 一位散户晒单以约 <span class=\"num\">$10</span> 万买入 280 股 AVGO。 <span class=\"tag bull\">看多</span> <a href=\"https://www.facebook.com/reel/2389969635109855/\">原文</a></li><li>YouTube · MarketSnap（11/28）—— “Broadcom's $550 Gap”：半年跌 30%、单日跌 12% 之后，争论焦点是 AI 扩张是昙花一现，还是市场在半价出售一家特许经营企业。 <span class=\"tag flat\">中性</span> <a href=\"https://www.youtube.com/watch?v=aXdGdxkcENQ\">原文</a></li><li>Reddit：AltIndex 追踪显示 AVGO 在主要投资 subreddit 日均约 <span class=\"num\">19</span> 条提及，较近期均值下降约 <span class=\"num\">67%</span>，情绪 <span class=\"num\">50/100</span> 转为看空，散户热度继续降温。 <span class=\"tag flat\">中性</span> <a href=\"https://altindex.com/ticker/avgo/reddit-mentions\">原文</a></li><li>StockTwits：经搜索未找到 24 小时内可验证的 <span class=\"num\">$AVGO</span> 热帖。</li></ul></details>"
+      ],
+      "title": "💬 社交平台头条"
+    },
+    {
+      "items": [
+        "Fool 再论 TPU 削单（11/29，Fool）：Alphabet 削减 2027 年博通 TPU 订单是资本再配置而非需求消失——8i 面向推理、8t 面向训练，Google 在算力与电力约束下优先保障前沿模型训练；Fool 测算 Anthropic 2027 年订单将翻五倍、占博通 AI 芯片供应产能约一半，2028 年再翻倍，OpenAI 约占 <span class=\"num\">13%</span>、Alphabet 约占 <span class=\"num\">25%</span>；长线逻辑未变，但短期会受影响。（郭明錤 11/20 的原始爆料本身仍未经 Google 与博通证实。）",
+        "Fool 再发买入长文（11/29，Fool）：把博通列为“2027 年前最值得买的 AI 芯片股”（而非 NVDA／AMD）；Q3 XPU 出货量同比增 <span class=\"num\">3.5</span> 倍以上、占 AI 收入 <span class=\"num\">73%</span>，Q3 总收入 <span class=\"num\">$29.6B</span>（+86%）、自由现金流 <span class=\"num\">$13.7B</span>（+95%），FY27 约 <span class=\"num\">$115B</span>、FY28 约 <span class=\"num\">$230B</span> 的 AI 收入指引是核心论据；作者本人最大持仓即 AVGO。",
+        "基板厂盯线：博通–Toppan 新加坡基板厂今日（11/30）晨核验无实质进展；产品与高管层面 48 小时内无新品发布或高管表态。"
+      ],
+      "title": "👀 今日关注"
+    }
+  ],
+  "sources_extra": "行情、均线与 RSI 基于 Nasdaq 官方日线与 CNBC 实时行情计算（11/27 半日市收盘 $312.34，+3.82%；盘后 $311.67；成交量约 15.9M 股为 CNBC 实时行情口径，stockanalysis／MarketBeat 口径约 17.0M 股；市值约 $1.44T；52 周区间 $278.00–$495.00）；评级主口径 MarketBeat（11/30 核验，无变化），TipRanks 口径 11/30 直接核验、平均目标价 $511.19；Fool 长线看多文两篇（11/29）；基板厂盯线 11/30 晨核验无实质进展；社交帖子均经原文或平台检索核验；X 帖子经已保存登录会话核验。",
+  "target_avg": "$525.19"
+}

@@ -6,6 +6,13 @@
     <description>Broadcom (NASDAQ: AVGO) 中文每日投资简报</description>
     <language>zh-CN</language>
     <item>
+      <title>AVGO 日报 2026-11-30：周一版 · 周末休市；Fool：TPU 削单是资本再配置，Anthropic 将占博通 AI 芯片产能约一半</title>
+      <link>https://avgo.pages.dev/briefs/2026-11-30</link>
+      <guid>https://avgo.pages.dev/briefs/2026-11-30</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+      <description>周末休市，最新仍为周五半日市收盘 &lt;span class=&quot;num&quot;&gt;$%%PRICE%%&lt;/span&gt;（&lt;span class=&quot;num&quot;&gt;%%CHANGE_PCT%%&lt;/span&gt;），盘后 &lt;span class=&quot;num&quot;&gt;$311.67&lt;/span&gt;；12/9 财报（同日美联储议息）为下一个催化剂。；评级无变化：MarketBeat 仍为 Moderate Buy（&lt;span class=&quot;num&quot;&gt;45&lt;/span&gt; 家），平均目标价 &lt;span class=&quot;num&quot;&gt;$525.19&lt;/span&gt;；TipRanks Strong Buy（&lt;span class=&quot;num&quot;&gt;29&lt;/span&gt; 家），平均目标价 &lt;span class=&quot;num&quot;&gt;$511.19&lt;/span&gt;。；Fool 周末两篇长文：TPU 削单被解读为 Google 的资本再配置，Anthropic 2027 年订单将占博通 AI 芯片产能约一半；另一篇把博通列为 2027 年前最值得买的 AI 芯片股。</description>
+    </item>
+    <item>
       <title>AVGO 日报 2026-11-29：周日版 · 周末休市；Fool 列博通为抛售中值得买入的两只 AI 芯片股之一</title>
       <link>https://avgo.pages.dev/briefs/2026-11-29</link>
       <guid>https://avgo.pages.dev/briefs/2026-11-29</guid>
@@ -137,13 +144,6 @@
       <guid>https://avgo.pages.dev/briefs/2026-11-11</guid>
       <pubDate>Wed, 11 Nov 2026 00:00:00 +0800</pubDate>
       <description>周二收盘 &lt;span class=&quot;num&quot;&gt;$%%PRICE%%&lt;/span&gt;（&lt;span class=&quot;num&quot;&gt;%%CHANGE_PCT%%&lt;/span&gt;），连涨两日累计约 &lt;span class=&quot;num&quot;&gt;+13.0%&lt;/span&gt;；5 日累计 &lt;span class=&quot;num&quot;&gt;+3.03%&lt;/span&gt;、1 个月 &lt;span class=&quot;num&quot;&gt;-8.18%&lt;/span&gt;（Finnhub）。；Anthropic IPO 定价区间 &lt;span class=&quot;num&quot;&gt;70–78&lt;/span&gt; 美元出炉，博通拟以约 &lt;span class=&quot;num&quot;&gt;10&lt;/span&gt; 亿美元认购无投票权股份；10 月 CPI 超预期（环比 &lt;span class=&quot;num&quot;&gt;+0.4%&lt;/span&gt;、核心 &lt;span class=&quot;num&quot;&gt;+0.3%&lt;/span&gt;），12 月加息预期升温，但 AI 股反弹未受阻。；MarketBeat 综合评级仍为 Moderate Buy（&lt;span class=&quot;num&quot;&gt;45&lt;/span&gt; 家），平均目标价 &lt;span class=&quot;num&quot;&gt;$530.52&lt;/span&gt;（现价隐含约 &lt;span class=&quot;num&quot;&gt;+59.8%&lt;/span&gt;）；近一周无新评级变动。</description>
-    </item>
-    <item>
-      <title>AVGO 日报 2026-11-10：周二版 · AVGO 大涨 8.8% 创近一年最佳单日，Google 新 TPU 与英伟达调查成焦点</title>
-      <link>https://avgo.pages.dev/briefs/2026-11-10</link>
-      <guid>https://avgo.pages.dev/briefs/2026-11-10</guid>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 +0800</pubDate>
-      <description>周一收盘 &lt;span class=&quot;num&quot;&gt;$%%PRICE%%&lt;/span&gt;（&lt;span class=&quot;num&quot;&gt;%%CHANGE_PCT%%&lt;/span&gt;），创下自去年 11 月 Google 合作宣布以来最佳单日表现；5 日累计 &lt;span class=&quot;num&quot;&gt;-2.02%&lt;/span&gt;、1 个月 &lt;span class=&quot;num&quot;&gt;-11.63%&lt;/span&gt;（Finnhub）。；反弹由三重因素叠加：大盘超跌修复（标普约 &lt;span class=&quot;num&quot;&gt;+2%&lt;/span&gt;、费城半导体指数 &lt;span class=&quot;num&quot;&gt;+6.9%&lt;/span&gt;）、英伟达董事会调查致 NVDA 跌约 &lt;span class=&quot;num&quot;&gt;4.5%&lt;/span&gt;、资金轮动至 AMD 与博通；Google 同日发布 TPU 8tx／8i Max 新系统。；MarketBeat 综合评级仍为 Moderate Buy（&lt;span class=&quot;num&quot;&gt;45&lt;/span&gt; 家），平均目标价 &lt;span class=&quot;num&quot;&gt;$530.52&lt;/span&gt;（现价隐含约 &lt;span class=&quot;num&quot;&gt;+66.1%&lt;/span&gt;）；近一周无新评级变动；基板厂盯线 11/10 晨核验无实质进展。</description>
     </item>
   </channel>
 </rss>
