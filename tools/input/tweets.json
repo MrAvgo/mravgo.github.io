@@ -1,5 +1,5 @@
 {
- "avatar": "https://pbs.twimg.com/profile_images/2104406849797713921/kwv8bpAK.jpg",
+ "avatar": "https://pbs.twimg.com/profile_images/2104406849797713921/kwv8bpAK_200x200.jpg",
  "bio": "Keeping an eye on any topics about $AVGO. All comments are for informational purposes only and does not constitute investment advice. DYOR!",
  "followers": 59,
  "following": 128,
@@ -7,6 +7,54 @@
  "name": "$AVGO Observer",
  "profile_url": "https://x.com/AVGO_X_",
  "tweets": [
+  {
+   "ref_author": "",
+   "ref_url": "",
+   "text": "Agreed. Dec 9 should show how much is actually shipping.",
+   "time": "2026-12-01 19:58",
+   "type": "original",
+   "url": "https://x.com/AVGO_X_/status/2127734057924796473"
+  },
+  {
+   "ref_author": "@QQ_Timmy",
+   "ref_url": "https://x.com/QQ_Timmy/status/2127695174193270896",
+   "text": "@QQ_Timmy v10 这段最有意思，448G SerDes 早一步就绪，2027 年中投片、2028 年下半年量产，这个时间差可能是 Broadcom 抢 Quilfish 的关键。Jalapeño 2027 年出货约 150 万颗也不小，12 月 9 日财报先看管理层怎么说。",
+   "time": "2026-12-01 19:25",
+   "type": "reply",
+   "url": "https://x.com/AVGO_X_/status/2127725812745183345"
+  },
+  {
+   "ref_author": "@PhotonCap",
+   "ref_url": "https://x.com/PhotonCap/status/2127606176858960132",
+   "text": "Owning the base die buys spec control, not DRAM supply. The stacks still come from Samsung and SK Hynix. But the direction is what counts for $AVGO: more of the AI stack designed in-house, less leverage for memory vendors. Dec 9 is the check on how much of it is shipping.",
+   "time": "2026-12-01 18:46",
+   "type": "quote",
+   "url": "https://x.com/AVGO_X_/status/2127715848760779122"
+  },
+  {
+   "ref_author": "@Beth_Kindig",
+   "ref_url": "https://x.com/Beth_Kindig/status/2127453004395930036",
+   "text": "OpenRouter token usage up more than 49x in a year. That's the demand backdrop for custom AI silicon. Dec 9 is about how much of it turns into Broadcom AI revenue, not whether the demand is there. $AVGO",
+   "time": "2026-12-01 10:14",
+   "type": "quote",
+   "url": "https://x.com/AVGO_X_/status/2127587187713851403"
+  },
+  {
+   "ref_author": "@pequityresearch",
+   "ref_url": "https://x.com/pequityresearch/status/2127522765322240126",
+   "text": "CPO ramp timing is the part to watch for $AVGO. If probing/testing stays the bottleneck, NPO sticks around longer than the bullish case assumes. Dec 9 earnings should give a cleaner read on where Broadcom's optical mix actually stands.",
+   "time": "2026-12-01 09:16",
+   "type": "reply",
+   "url": "https://x.com/AVGO_X_/status/2127572570857971982"
+  },
+  {
+   "ref_author": "",
+   "ref_url": "",
+   "text": "BofA 报告里有个细节：2027 年博通非 TPU 定制芯片部署能到 7–8GW，按每 GW 约 100 亿美元算，差不多 700–800 亿美元，基本追平当年整个 TPU 项目的规模。谷歌之外还有第二台发动机。FY27 的 1150 亿美元 AI 收入指引，BofA 认为还有上调空间，12 月 9 日财报见分晓。 $AVGO",
+   "time": "2026-12-01 08:59",
+   "type": "original",
+   "url": "https://x.com/AVGO_X_/status/2127568156919267404"
+  },
   {
    "ref_author": "@G2AIStack",
    "ref_url": "https://x.com/G2AIStack/status/2127324585825902625",
@@ -1894,5 +1942,5 @@
    "url": "https://x.com/AVGO_X_/status/2104384578622275763"
   }
  ],
- "updated": "2026-11-30"
+ "updated": "2026-12-01"
 }
