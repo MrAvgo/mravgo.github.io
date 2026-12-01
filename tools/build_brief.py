@@ -43,6 +43,10 @@ def fetch_daily():
     # 日线主体：Nasdaq 官方历史行情 API（免 key），返回倒序日线，解析后按日期正序排列。
     # 最新一根 K 线：Nasdaq 历史接口要美东过夜才更新，用 CNBC 实时行情接口补上
     # 当日（上一交易日）OHLCV，保证横幅价格与正文最新收盘一致。CNBC 失败则回退为纯日线。
+    # 缺口填补（2026-12-01 教训）：Nasdaq 接口在节假日后常滞后 1-2 个交易日
+    # （2026-11-30 晚仍只到 11/25，漏了 11/27 半日市），CNBC 只补最新一根，
+    # 会导致涨跌幅按隔日计算（当日误算 +7.8% 而非 +3.83%）、均线/RSI 也缺一根
+    # K 线。改用 Yahoo Chart API（免 key）填补 Nasdaq 末尾与 CNBC 最新 bar 之间的缺口。
     url = ("https://api.nasdaq.com/api/quote/AVGO/historical"
            "?assetclass=stocks&fromdate=2024-01-01&limit=9999")
     headers = dict(UA)
@@ -79,7 +83,8 @@ def fetch_daily():
     if not rows:
         raise RuntimeError("Nasdaq 未返回 AVGO 日线数据")
 
-    # 补最新一根 K 线
+    # 补最新一根 K 线（先算出 qbar，暂不追加，等缺口填补后再接在末尾）
+    qbar = None
     try:
         qurl = ("https://quote.cnbc.com/quote-html-webservice/restQuote/symbolType/symbol"
                 "?symbols=AVGO&requestMethod=quick&noform=1&partnerId=2&fund=1&exthrs=1&output=json")
@@ -95,10 +100,48 @@ def fetch_daily():
             "low": num(q.get("low")), "close": num(q.get("last")),
             "volume": int(num(q.get("volume")) or 0),
         }
-        if qm and qbar["close"] and qbar["date"] > rows[-1]["date"]:
-            rows.append(qbar)
+        if not (qbar["close"] and qbar["date"] > rows[-1]["date"]):
+            qbar = None
     except Exception:
-        pass
+        qbar = None
+
+    # 填补 Nasdaq 末尾与最新 bar 之间的缺失交易日（只填缺口，不覆盖已有数据）
+    latest_date = qbar["date"] if qbar else rows[-1]["date"]
+    if rows[-1]["date"] < latest_date:
+        try:
+            yurl = ("https://query1.finance.yahoo.com/v8/finance/chart/AVGO"
+                    "?range=5d&interval=1d")
+            yreq = urllib.request.Request(yurl, headers=UA)
+            with urllib.request.urlopen(yreq, timeout=30) as yresp:
+                y = json.loads(yresp.read().decode())["chart"]["result"][0]
+            yts = y["timestamp"]
+            yq = y["indicators"]["quote"][0]
+            have = {r["date"] for r in rows}
+            filled = []
+            for i, t in enumerate(yts):
+                d = datetime.datetime.fromtimestamp(t, datetime.timezone.utc).strftime("%Y-%m-%d")
+                c = yq["close"][i]
+                if d == latest_date and qbar and c is not None and round(c, 2) == round(qbar["close"], 2):
+                    # CNBC 快行情的成交量常偏小（11/30 为 28.79M，Yahoo/twelvedata
+                    # 均为 35.48M），收盘价一致时取 Yahoo 的成交量
+                    qbar["volume"] = int(yq["volume"][i] or qbar["volume"])
+                if c is None or d in have or not (rows[-1]["date"] < d < latest_date):
+                    continue
+                filled.append({
+                    "date": d,
+                    "open": yq["open"][i], "high": yq["high"][i],
+                    "low": yq["low"][i], "close": round(c, 2),
+                    "volume": int(yq["volume"][i] or 0),
+                })
+            filled.sort(key=lambda r: r["date"])
+            rows.extend(filled)
+            if filled:
+                print("Yahoo 填补缺失 K 线: %s" % ", ".join(r["date"] for r in filled))
+        except Exception as e:
+            print("Yahoo 缺口填补失败（继续用现有数据）: %s" % e)
+    if qbar:
+        rows.append(qbar)
+    rows.sort(key=lambda r: r["date"])
     return rows
 
 
