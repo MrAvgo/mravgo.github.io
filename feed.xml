@@ -6,6 +6,13 @@
     <description>Broadcom (NASDAQ: AVGO) 中文每日投资简报</description>
     <language>zh-CN</language>
     <item>
+      <title>AVGO 日报 2026-12-02：GF 预计博通拿下 Google TPU v10i，AVGO 大涨 5.41% 站回 20/50 日均线</title>
+      <link>https://avgo.pages.dev/briefs/2026-12-02</link>
+      <guid>https://avgo.pages.dev/briefs/2026-12-02</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0800</pubDate>
+      <description>周二收盘 &lt;span class=&quot;num&quot;&gt;$%%PRICE%%&lt;/span&gt;（&lt;span class=&quot;num&quot;&gt;%%CHANGE_PCT%%&lt;/span&gt;），GF Securities 预计博通拿下 Google TPU v10i（Merope）、Bernstein 称“博通现在是便宜的”，股价创 11/20 暴跌以来最大单日涨幅并站回 20/50 日均线；盘后 &lt;span class=&quot;num&quot;&gt;$338.00&lt;/span&gt;（-1.13%）；12/9 财报（同日美联储议息）为下一个催化剂。；评级：MarketBeat 仍为 Moderate Buy（&lt;span class=&quot;num&quot;&gt;45&lt;/span&gt; 家），平均目标价 &lt;span class=&quot;num&quot;&gt;$525.19&lt;/span&gt;，按收盘计隐含约 &lt;span class=&quot;num&quot;&gt;+53.6%&lt;/span&gt;；Mizuho 下调目标价至 &lt;span class=&quot;num&quot;&gt;$475&lt;/span&gt;（维持跑赢），GF 维持买入 &lt;span class=&quot;num&quot;&gt;$467&lt;/span&gt;。；财报前瞻：Q4 指引总收入约 &lt;span class=&quot;num&quot;&gt;$34.8B&lt;/span&gt;、AI 半导体 &lt;span class=&quot;num&quot;&gt;$21.7B&lt;/span&gt;（+236%）；Marvell 12/1 盘后财报超预期且电话会称供应仍非常紧张，但其股价盘后下跌，提示“超预期”门槛已抬高。</description>
+    </item>
+    <item>
       <title>AVGO 日报 2026-12-01：摩根士丹利将 AVGO 列为芯片首选（$505），BofA 重申买入；周一收涨 3.83% 至 $324.30</title>
       <link>https://avgo.pages.dev/briefs/2026-12-01</link>
       <guid>https://avgo.pages.dev/briefs/2026-12-01</guid>
@@ -137,13 +144,6 @@
       <guid>https://avgo.pages.dev/briefs/2026-11-13</guid>
       <pubDate>Fri, 13 Nov 2026 00:00:00 +0800</pubDate>
       <description>周四收盘 &lt;span class=&quot;num&quot;&gt;$%%PRICE%%&lt;/span&gt;（&lt;span class=&quot;num&quot;&gt;%%CHANGE_PCT%%&lt;/span&gt;），四连涨、自 52 周低点反弹约 &lt;span class=&quot;num&quot;&gt;+25.7%&lt;/span&gt;；5 日累计 &lt;span class=&quot;num&quot;&gt;+11.95%&lt;/span&gt;、1 个月 &lt;span class=&quot;num&quot;&gt;+1.97%&lt;/span&gt;（Finnhub）。；英伟达 CEO 黄仁勋辞职，资金轮动至博通：NVDA 收跌 4.34%，AVGO 逆势涨 5.54%。；Anthropic IPO 约 6 倍超额认购（Bloomberg，11/12），博通 10 亿美元私募认购在列；MarketBeat 综合评级仍为 Moderate Buy（45 家），平均目标价 &lt;span class=&quot;num&quot;&gt;$530.52&lt;/span&gt;（现价隐含约 &lt;span class=&quot;num&quot;&gt;+45.6%&lt;/span&gt;）。</description>
-    </item>
-    <item>
-      <title>AVGO 日报 2026-11-12：周四版 · AVGO 再涨 4% 逼近 50 日均线，CoreWeave 财报点燃 AI 反弹</title>
-      <link>https://avgo.pages.dev/briefs/2026-11-12</link>
-      <guid>https://avgo.pages.dev/briefs/2026-11-12</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 +0800</pubDate>
-      <description>周三收盘 &lt;span class=&quot;num&quot;&gt;$%%PRICE%%&lt;/span&gt;（&lt;span class=&quot;num&quot;&gt;%%CHANGE_PCT%%&lt;/span&gt;），三连涨累计约 &lt;span class=&quot;num&quot;&gt;+17.6%&lt;/span&gt;；5 日累计 &lt;span class=&quot;num&quot;&gt;+3.94%&lt;/span&gt;、1 个月 &lt;span class=&quot;num&quot;&gt;-2.68%&lt;/span&gt;（Finnhub）。；CoreWeave Q3 超预期并上调全年指引，AI 融资担忧缓解，芯片股普涨；高盛点名博通为首选买入，约 &lt;span class=&quot;num&quot;&gt;13&lt;/span&gt; 倍 2028 年零增长基线市盈率。；MarketBeat 综合评级仍为 Moderate Buy（&lt;span class=&quot;num&quot;&gt;45&lt;/span&gt; 家），平均目标价 &lt;span class=&quot;num&quot;&gt;$530.52&lt;/span&gt;（现价隐含约 &lt;span class=&quot;num&quot;&gt;+53.7%&lt;/span&gt;）；近一周无新评级变动。</description>
     </item>
   </channel>
 </rss>
