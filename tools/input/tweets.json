@@ -1,12 +1,44 @@
 {
- "avatar": "https://pbs.twimg.com/profile_images/2104406849797713921/kwv8bpAK_200x200.jpg",
+ "avatar": "https://pbs.twimg.com/profile_images/2104406849797713921/kwv8bpAK_400x400.jpg",
  "bio": "Keeping an eye on any topics about $AVGO. All comments are for informational purposes only and does not constitute investment advice. DYOR!",
  "followers": 61,
- "following": 130,
+ "following": 131,
  "handle": "AVGO_X_",
  "name": "$AVGO Observer",
  "profile_url": "https://x.com/AVGO_X_",
  "tweets": [
+  {
+   "ref_author": "@carrioresearch",
+   "ref_url": "https://x.com/carrioresearch/status/2128413999477797185",
+   "text": "The bottleneck shift is the part that matters for AVGO. If power and interconnect set the pace, its switch and optical portfolio is right in the middle of it. The other side is the debt: 115% of OCF on capex leaves little slack heading into the Dec 9 print.",
+   "time": "2026-12-03 19:38",
+   "type": "reply",
+   "url": "https://x.com/AVGO_X_/status/2128453753938551005"
+  },
+  {
+   "ref_author": "@VulcanMK5",
+   "ref_url": "https://x.com/VulcanMK5/status/2128235278238203988",
+   "text": "Good screen to be on. Quality and safety both matter here. The debate on AVGO isn't demand, it's what you pay for it: forward P/E is around 19x, below its 5-year average. Dec 9 earnings have to back it up.",
+   "time": "2026-12-03 09:33",
+   "type": "quote",
+   "url": "https://x.com/AVGO_X_/status/2128301448786313676"
+  },
+  {
+   "ref_author": "@pequityresearch",
+   "ref_url": "https://x.com/pequityresearch/status/2128247847040811184",
+   "text": "That ASP jump says a lot about mix. Higher-speed optics are doing the heavy lifting here. For Broadcom the optical side keeps quietly compounding next to custom silicon, and the question is whether those ASPs hold once supply catches up.",
+   "time": "2026-12-03 09:08",
+   "type": "reply",
+   "url": "https://x.com/AVGO_X_/status/2128295277023088712"
+  },
+  {
+   "ref_author": "",
+   "ref_url": "",
+   "text": "OpenAI 在谈把和博通合研的 Jalapeño 放进 SB Energy 德州那个 1.2GW 数据中心，首批约 300MW，算是这颗推理芯片第一次大规模落地。只是开发商借钱的利率据说在十几 percent，芯片大批量出货也要到 2027 年晚些时候。需求是真的，落地的账没那么好算。$AVGO",
+   "time": "2026-12-03 08:44",
+   "type": "original",
+   "url": "https://x.com/AVGO_X_/status/2128289167893524936"
+  },
   {
    "ref_author": "@carrioresearch",
    "ref_url": "https://x.com/carrioresearch/status/2128051815828922733",
@@ -1982,5 +2014,5 @@
    "url": "https://x.com/AVGO_X_/status/2104384578622275763"
   }
  ],
- "updated": "2026-12-02"
+ "updated": "2026-12-03"
 }
