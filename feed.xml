@@ -6,6 +6,13 @@
     <description>Broadcom (NASDAQ: AVGO) 中文每日投资简报</description>
     <language>zh-CN</language>
     <item>
+      <title>AVGO 日报 2026-12-04：Wood 称英伟达份额将被博通分流，AVGO 涨 1.09% 收复盘前失地</title>
+      <link>https://avgo.pages.dev/briefs/2026-12-04</link>
+      <guid>https://avgo.pages.dev/briefs/2026-12-04</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0800</pubDate>
+      <description>周四收盘 &lt;span class=&quot;num&quot;&gt;$%%PRICE%%&lt;/span&gt;（&lt;span class=&quot;num&quot;&gt;%%CHANGE_PCT%%&lt;/span&gt;），盘前受英伟达审查消息拖累、盘中收复失地；盘后 &lt;span class=&quot;num&quot;&gt;$342.78&lt;/span&gt;（-0.38%）；12/9 财报（同日美联储议息）为下一个催化剂。；今日关注：Cathie Wood 预计 NVDA GPU 份额长期或跌破 50%、点名博通为竞争者；Marvell 电话会称客户转向以太网 scale-up、专用 UALink 已无市场，利好博通 Tomahawk；TIKR 详解 Mizuho $475 目标价、40% 上行空间主要靠盈利增长。；评级：MarketBeat 仍为 Moderate Buy（&lt;span class=&quot;num&quot;&gt;45&lt;/span&gt; 家），平均目标价 &lt;span class=&quot;num&quot;&gt;$523.70&lt;/span&gt; 不变，按收盘计隐含约 &lt;span class=&quot;num&quot;&gt;+52.2%&lt;/span&gt;；12/3 当日无新的评级调整。</description>
+    </item>
+    <item>
       <title>AVGO 日报 2026-12-03：OpenAI Jalapeño 300MW 部署洽谈曝光，AVGO 小幅回吐 0.44% 仍站上 50 日均线</title>
       <link>https://avgo.pages.dev/briefs/2026-12-03</link>
       <guid>https://avgo.pages.dev/briefs/2026-12-03</guid>
@@ -137,13 +144,6 @@
       <guid>https://avgo.pages.dev/briefs/2026-11-15</guid>
       <pubDate>Sun, 15 Nov 2026 00:00:00 +0800</pubDate>
       <description>周五收盘 &lt;span class=&quot;num&quot;&gt;$%%PRICE%%&lt;/span&gt;（&lt;span class=&quot;num&quot;&gt;%%CHANGE_PCT%%&lt;/span&gt;），盘中一度跌至 &lt;span class=&quot;num&quot;&gt;$337.67&lt;/span&gt;；全周仍涨约 &lt;span class=&quot;num&quot;&gt;+18.2%&lt;/span&gt;，自 11/6 收盘 &lt;span class=&quot;num&quot;&gt;$293.69&lt;/span&gt; 反弹约 &lt;span class=&quot;num&quot;&gt;+18.2%&lt;/span&gt;（Finnhub／X 周度统计）。；担保敞口周末再量化：上限约 &lt;span class=&quot;num&quot;&gt;$720 亿&lt;/span&gt;（违约且机架残值归零的极端假设），其中 10 月备案残值担保约 &lt;span class=&quot;num&quot;&gt;$430 亿&lt;/span&gt;、6 月交易约 &lt;span class=&quot;num&quot;&gt;$290 亿&lt;/span&gt;；触发机制为补足欠款 &lt;span class=&quot;num&quot;&gt;72.5%&lt;/span&gt; 与转售价的差额，随租赁付款到账而下降——Redburn 担忧的具体化，但属或有上限而非已发生损失。；英伟达 11/17 盘后财报成下周首个催化剂（共识营收约 &lt;span class=&quot;num&quot;&gt;$109.2B&lt;/span&gt;、EPS 约 &lt;span class=&quot;num&quot;&gt;$2.48&lt;/span&gt;，临时 CEO Kress 首秀）；Anthropic IPO 拟 11/18 定价、11/19 上市；博通 Q4 财报 12/9 盘后。MarketBeat 综合评级仍为 Moderate Buy（45 家），平均目标价 &lt;span class=&quot;num&quot;&gt;$525.19&lt;/span&gt;（现价隐含约 &lt;span class=&quot;num&quot;&gt;+51.35%&lt;/span&gt;）。</description>
-    </item>
-    <item>
-      <title>AVGO 日报 2026-11-14：周六版 · Redburn 下调评级触发抛售，AVGO 跌 4.8%</title>
-      <link>https://avgo.pages.dev/briefs/2026-11-14</link>
-      <guid>https://avgo.pages.dev/briefs/2026-11-14</guid>
-      <pubDate>Sat, 14 Nov 2026 00:00:00 +0800</pubDate>
-      <description>周五收盘 &lt;span class=&quot;num&quot;&gt;$%%PRICE%%&lt;/span&gt;（&lt;span class=&quot;num&quot;&gt;%%CHANGE_PCT%%&lt;/span&gt;），盘中一度跌至 &lt;span class=&quot;num&quot;&gt;$337.67&lt;/span&gt;；自 52 周低点反弹约 &lt;span class=&quot;num&quot;&gt;+19.8%&lt;/span&gt;，5 日累计 &lt;span class=&quot;num&quot;&gt;+19.03%&lt;/span&gt;（Finnhub）。；Rothschild &amp; Co Redburn 下调 Buy→Neutral，目标价 &lt;span class=&quot;num&quot;&gt;$595→$398&lt;/span&gt;（&lt;span class=&quot;num&quot;&gt;-33%&lt;/span&gt;），理由是 AI 融资担忧与 Anthropic／OpenAI 敞口；MarketBeat 综合评级仍为 Moderate Buy（45 家），平均目标价 &lt;span class=&quot;num&quot;&gt;$525.19&lt;/span&gt;（现价隐含约 &lt;span class=&quot;num&quot;&gt;+51.35%&lt;/span&gt;）。；英伟达市值跌破 4 万亿美元、连续第六周下跌，11/17 盘后财报成下一个催化剂；博通 Q4 财报 12/9 盘后；Anthropic IPO 拟 11/18 定价、11/19 上市。</description>
     </item>
   </channel>
 </rss>
