@@ -9,6 +9,30 @@
  "tweets": [
   {
    "ref_author": "@carrioresearch",
+   "ref_url": "https://x.com/carrioresearch/status/2128766778545508551",
+   "text": "Good timeline. The 5-10 month lead times and a shortage peak in H1 2027 are the parts to watch for AI server builds. If that binds, delivery schedules matter more than demand for a while. Dec 9 earnings should give a read on it.",
+   "time": "2026-12-04 19:22",
+   "type": "reply",
+   "url": "https://x.com/AVGO_X_/status/2128812070078718357"
+  },
+  {
+   "ref_author": "@pequityresearch",
+   "ref_url": "https://x.com/pequityresearch/status/2128549830595408283",
+   "text": "Useful chart, with one correction: it tracks switch port shipments, not transceivers. Either way the mix shift to 1.6T and 3.2T runs through Broadcom's switch and optical DSP portfolio. Bernstein's 620M by 2030 is a forecast, not a booking.",
+   "time": "2026-12-04 09:52",
+   "type": "quote",
+   "url": "https://x.com/AVGO_X_/status/2128668650186170499"
+  },
+  {
+   "ref_author": "",
+   "ref_url": "",
+   "text": "Wood 说英伟达 83% 的 GPU 份额长期会跌破 50%，点名的对手里有博通。份额真掉多少不好说，但大客户自研分流这事这两年一直在发生，12 月 9 日财报看博通怎么接这个话。$AVGO",
+   "time": "2026-12-04 09:13",
+   "type": "original",
+   "url": "https://x.com/AVGO_X_/status/2128658969971569121"
+  },
+  {
+   "ref_author": "@carrioresearch",
    "ref_url": "https://x.com/carrioresearch/status/2128413999477797185",
    "text": "The bottleneck shift is the part that matters for AVGO. If power and interconnect set the pace, its switch and optical portfolio is right in the middle of it. The other side is the debt: 115% of OCF on capex leaves little slack heading into the Dec 9 print.",
    "time": "2026-12-03 19:38",
@@ -2014,5 +2038,5 @@
    "url": "https://x.com/AVGO_X_/status/2104384578622275763"
   }
  ],
- "updated": "2026-12-03"
+ "updated": "2026-12-04"
 }
