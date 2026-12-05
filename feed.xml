@@ -6,6 +6,13 @@
     <description>Broadcom (NASDAQ: AVGO) 中文每日投资简报</description>
     <language>zh-CN</language>
     <item>
+      <title>AVGO 日报 2026-12-05：OpenAI 收入失速拖累 AI 芯片股，AVGO 大跌 7.82% 至 $317.18</title>
+      <link>https://avgo.pages.dev/briefs/2026-12-05</link>
+      <guid>https://avgo.pages.dev/briefs/2026-12-05</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0800</pubDate>
+      <description>周五收盘 &lt;span class=&quot;num&quot;&gt;$%%PRICE%%&lt;/span&gt;（&lt;span class=&quot;num&quot;&gt;%%CHANGE_PCT%%&lt;/span&gt;），WSJ 称 OpenAI 年化收入停滞在约 $500 亿、较内部目标低近 20%，芯片股全线大跌；盘后 &lt;span class=&quot;num&quot;&gt;$313.76&lt;/span&gt;（-1.08%）；12/9 财报（同日美联储议息）为下一个催化剂。；今日关注：OpenAI 收入停滞引爆 AI 支出疑虑；富邦 12/4 下调目标价 &lt;span class=&quot;num&quot;&gt;$600→$450&lt;/span&gt;，一周内第三家；11 月非农意外减少 &lt;span class=&quot;num&quot;&gt;6,000&lt;/span&gt; 人。；评级：MarketBeat 仍为 Moderate Buy（&lt;span class=&quot;num&quot;&gt;45&lt;/span&gt; 家），平均目标价 &lt;span class=&quot;num&quot;&gt;$523.70&lt;/span&gt; 不变，按收盘计隐含约 &lt;span class=&quot;num&quot;&gt;+65.1%&lt;/span&gt;；TipRanks 为 Strong Buy，均价 &lt;span class=&quot;num&quot;&gt;$486.35&lt;/span&gt;。</description>
+    </item>
+    <item>
       <title>AVGO 日报 2026-12-04：Wood 称英伟达份额将被博通分流，AVGO 涨 1.09% 收复盘前失地</title>
       <link>https://avgo.pages.dev/briefs/2026-12-04</link>
       <guid>https://avgo.pages.dev/briefs/2026-12-04</guid>
@@ -137,13 +144,6 @@
       <guid>https://avgo.pages.dev/briefs/2026-11-16</guid>
       <pubDate>Mon, 16 Nov 2026 00:00:00 +0800</pubDate>
       <description>周五收盘 &lt;span class=&quot;num&quot;&gt;$%%PRICE%%&lt;/span&gt;（&lt;span class=&quot;num&quot;&gt;%%CHANGE_PCT%%&lt;/span&gt;），盘中一度跌至 &lt;span class=&quot;num&quot;&gt;$337.67&lt;/span&gt;；但全周仍涨约 &lt;span class=&quot;num&quot;&gt;+18.2%&lt;/span&gt;（11/6 收盘 &lt;span class=&quot;num&quot;&gt;$293.69&lt;/span&gt; 起算，Finnhub）。；美联储金融稳定报告（11/13）：87% 的市场联系人将 AI 列为金融系统首要风险（春季 50%），先进算力相关发债已超 &lt;span class=&quot;num&quot;&gt;$6,800 亿&lt;/span&gt;——「AI 融资可持续性」的质疑进入官方框架，12/9 财报验证权重再升一级。；英伟达 CEO 寻访周末拉锯：FT 称黄仁勋考虑回归、两大股东致信要求保留回归选项，董事会称未正式接触候选人；11/17 盘后财报（共识营收约 &lt;span class=&quot;num&quot;&gt;$108.9B&lt;/span&gt;）是首个检验点。MarketBeat 综合评级仍为 Moderate Buy（45 家），平均目标价 &lt;span class=&quot;num&quot;&gt;$525.19&lt;/span&gt;（现价隐含约 &lt;span class=&quot;num&quot;&gt;+51.35%&lt;/span&gt;）。</description>
-    </item>
-    <item>
-      <title>AVGO 日报 2026-11-15：周日版 · 担保上限拆解出炉，静候 NVDA 财报</title>
-      <link>https://avgo.pages.dev/briefs/2026-11-15</link>
-      <guid>https://avgo.pages.dev/briefs/2026-11-15</guid>
-      <pubDate>Sun, 15 Nov 2026 00:00:00 +0800</pubDate>
-      <description>周五收盘 &lt;span class=&quot;num&quot;&gt;$%%PRICE%%&lt;/span&gt;（&lt;span class=&quot;num&quot;&gt;%%CHANGE_PCT%%&lt;/span&gt;），盘中一度跌至 &lt;span class=&quot;num&quot;&gt;$337.67&lt;/span&gt;；全周仍涨约 &lt;span class=&quot;num&quot;&gt;+18.2%&lt;/span&gt;，自 11/6 收盘 &lt;span class=&quot;num&quot;&gt;$293.69&lt;/span&gt; 反弹约 &lt;span class=&quot;num&quot;&gt;+18.2%&lt;/span&gt;（Finnhub／X 周度统计）。；担保敞口周末再量化：上限约 &lt;span class=&quot;num&quot;&gt;$720 亿&lt;/span&gt;（违约且机架残值归零的极端假设），其中 10 月备案残值担保约 &lt;span class=&quot;num&quot;&gt;$430 亿&lt;/span&gt;、6 月交易约 &lt;span class=&quot;num&quot;&gt;$290 亿&lt;/span&gt;；触发机制为补足欠款 &lt;span class=&quot;num&quot;&gt;72.5%&lt;/span&gt; 与转售价的差额，随租赁付款到账而下降——Redburn 担忧的具体化，但属或有上限而非已发生损失。；英伟达 11/17 盘后财报成下周首个催化剂（共识营收约 &lt;span class=&quot;num&quot;&gt;$109.2B&lt;/span&gt;、EPS 约 &lt;span class=&quot;num&quot;&gt;$2.48&lt;/span&gt;，临时 CEO Kress 首秀）；Anthropic IPO 拟 11/18 定价、11/19 上市；博通 Q4 财报 12/9 盘后。MarketBeat 综合评级仍为 Moderate Buy（45 家），平均目标价 &lt;span class=&quot;num&quot;&gt;$525.19&lt;/span&gt;（现价隐含约 &lt;span class=&quot;num&quot;&gt;+51.35%&lt;/span&gt;）。</description>
     </item>
   </channel>
 </rss>
