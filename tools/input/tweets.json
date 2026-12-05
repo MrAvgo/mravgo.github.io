@@ -1,12 +1,28 @@
 {
- "avatar": "https://pbs.twimg.com/profile_images/2104406849797713921/kwv8bpAK_400x400.jpg",
+ "avatar": "https://pbs.twimg.com/profile_images/2104406849797713921/kwv8bpAK_200x200.jpg",
  "bio": "Keeping an eye on any topics about $AVGO. All comments are for informational purposes only and does not constitute investment advice. DYOR!",
  "followers": 61,
- "following": 131,
+ "following": 132,
  "handle": "AVGO_X_",
  "name": "$AVGO Observer",
  "profile_url": "https://x.com/AVGO_X_",
  "tweets": [
+  {
+   "ref_author": "@wallstengine",
+   "ref_url": "https://x.com/wallstengine/status/2128927318504841317",
+   "text": "Demand isn't the problem, wafers are. Hock Tan asking C.C. Wei for more capacity and being told to wait behind Lisa Su and Tim Cook says more about Broadcom's order book than Friday's selloff did. Dec 9 earnings will show whether supply can catch up. $AVGO",
+   "time": "2026-12-05 09:39",
+   "type": "quote",
+   "url": "https://x.com/AVGO_X_/status/2129027865912267127"
+  },
+  {
+   "ref_author": "",
+   "ref_url": "",
+   "text": "OpenAI 年化收入停在约 500 亿美元，比内部四季度目标低近两成，AI 芯片股周五集体大跌：博通 -7.82% 收 317.18 美元，英伟达、AMD、甲骨文一个没跑掉。订单和指引都没变，市场质疑的是客户付不付得起钱，答案看 12 月 9 日财报。$AVGO",
+   "time": "2026-12-05 08:40",
+   "type": "original",
+   "url": "https://x.com/AVGO_X_/status/2129013125211095122"
+  },
   {
    "ref_author": "@carrioresearch",
    "ref_url": "https://x.com/carrioresearch/status/2128766778545508551",
@@ -2038,5 +2054,5 @@
    "url": "https://x.com/AVGO_X_/status/2104384578622275763"
   }
  ],
- "updated": "2026-12-04"
+ "updated": "2026-12-05"
 }
