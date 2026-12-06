@@ -8,6 +8,14 @@
  "profile_url": "https://x.com/AVGO_X_",
  "tweets": [
   {
+   "ref_author": "",
+   "ref_url": "",
+   "text": "台积电魏哲家在亚利桑那新厂奠基仪式上说「已无晶圆可分」，苏姿丰、陈福阳都在排队要产能。AI 芯片眼下缺的不是需求，是做不出来。$AVGO 周五跟着 OpenAI 的消息跌了 7.8%，收 $317.18，订单和产能这两头其实都没松，12/9 财报看管理层怎么说 2028 年的单子。",
+   "time": "2026-12-06 08:50",
+   "type": "original",
+   "url": "https://x.com/AVGO_X_/status/2129378033664696673"
+  },
+  {
    "ref_author": "@wallstengine",
    "ref_url": "https://x.com/wallstengine/status/2128927318504841317",
    "text": "Demand isn't the problem, wafers are. Hock Tan asking C.C. Wei for more capacity and being told to wait behind Lisa Su and Tim Cook says more about Broadcom's order book than Friday's selloff did. Dec 9 earnings will show whether supply can catch up. $AVGO",
@@ -2054,5 +2062,5 @@
    "url": "https://x.com/AVGO_X_/status/2104384578622275763"
   }
  ],
- "updated": "2026-12-05"
+ "updated": "2026-12-06"
 }
