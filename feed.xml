@@ -6,6 +6,13 @@
     <description>Broadcom (NASDAQ: AVGO) 中文每日投资简报</description>
     <language>zh-CN</language>
     <item>
+      <title>AVGO 日报 2026-12-08：OpenAI 收入停滞实锤，12/9 财报定方向</title>
+      <link>https://avgo.pages.dev/briefs/2026-12-08</link>
+      <guid>https://avgo.pages.dev/briefs/2026-12-08</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0800</pubDate>
+      <description>周一收盘 &lt;span class=&quot;num&quot;&gt;$%%PRICE%%&lt;/span&gt;（&lt;span class=&quot;num&quot;&gt;%%CHANGE_PCT%%&lt;/span&gt;），盘中一度跌至 &lt;span class=&quot;num&quot;&gt;$300.75&lt;/span&gt;；盘后约 &lt;span class=&quot;num&quot;&gt;$308.80&lt;/span&gt;；12/9 财报（同日美联储决议）为下一个催化剂。；今日关注：WSJ 证实 OpenAI 年化收入停滞约 $500 亿、较 Q4 内部目标低近 20%；Anthropic 招股书披露博通提供最高约 $420 亿信贷额度、未提取。；评级：MarketBeat 仍为 Moderate Buy（&lt;span class=&quot;num&quot;&gt;43&lt;/span&gt; 家），平均目标价 &lt;span class=&quot;num&quot;&gt;$523.70&lt;/span&gt; 不变，按收盘计隐含约 &lt;span class=&quot;num&quot;&gt;+68.8%&lt;/span&gt;；12/7 无新评级变化。</description>
+    </item>
+    <item>
       <title>AVGO 日报 2026-12-07：台积电晶圆分配受限，12/9 财报定方向</title>
       <link>https://avgo.pages.dev/briefs/2026-12-07</link>
       <guid>https://avgo.pages.dev/briefs/2026-12-07</guid>
@@ -137,13 +144,6 @@
       <guid>https://avgo.pages.dev/briefs/2026-11-19</guid>
       <pubDate>Thu, 19 Nov 2026 00:00:00 +0800</pubDate>
       <description>周三收盘 &lt;span class=&quot;num&quot;&gt;$%%PRICE%%&lt;/span&gt;（&lt;span class=&quot;num&quot;&gt;%%CHANGE_PCT%%&lt;/span&gt;），盘后约 &lt;span class=&quot;num&quot;&gt;$357.50&lt;/span&gt;（&lt;span class=&quot;num&quot;&gt;+0.97%&lt;/span&gt;，Finnhub 18:51 ET）；收复 50 日均线 &lt;span class=&quot;num&quot;&gt;%%MA50%%&lt;/span&gt;，仍在 200 日均线 &lt;span class=&quot;num&quot;&gt;%%MA200%%&lt;/span&gt; 下方。；Anthropic 以 &lt;span class=&quot;num&quot;&gt;$83&lt;/span&gt; 定价（高于 &lt;span class=&quot;num&quot;&gt;$70–78&lt;/span&gt; 区间），今日以 ANT 上市，募资约 &lt;span class=&quot;num&quot;&gt;$813&lt;/span&gt; 亿创史上最大 IPO；博通 &lt;span class=&quot;num&quot;&gt;$1B&lt;/span&gt; 定向认购按发行价执行。；英伟达表态继续以“有选择、有纪律”方式支持 AI 基建融资，缓解融资链条担忧；SOXX 周三上涨 &lt;span class=&quot;num&quot;&gt;3.8%&lt;/span&gt;。</description>
-    </item>
-    <item>
-      <title>AVGO 日报 2026-11-18：周三版 · 英伟达财报超预期，AVGO 反弹 2.5%</title>
-      <link>https://avgo.pages.dev/briefs/2026-11-18</link>
-      <guid>https://avgo.pages.dev/briefs/2026-11-18</guid>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 +0800</pubDate>
-      <description>周二收盘 &lt;span class=&quot;num&quot;&gt;$%%PRICE%%&lt;/span&gt;（&lt;span class=&quot;num&quot;&gt;%%CHANGE_PCT%%&lt;/span&gt;），盘后约 &lt;span class=&quot;num&quot;&gt;$351.16&lt;/span&gt;（&lt;span class=&quot;num&quot;&gt;+2.80%&lt;/span&gt;，Finnhub 18:43 ET）；收复 20 日均线 &lt;span class=&quot;num&quot;&gt;%%MA20%%&lt;/span&gt;，仍在 50 日均线 &lt;span class=&quot;num&quot;&gt;%%MA50%%&lt;/span&gt; 下方。；英伟达 Q3 超预期：营收 &lt;span class=&quot;num&quot;&gt;$115.8B&lt;/span&gt;（&lt;span class=&quot;num&quot;&gt;+103%&lt;/span&gt;）、EPS &lt;span class=&quot;num&quot;&gt;$2.68&lt;/span&gt;，Q4 指引 &lt;span class=&quot;num&quot;&gt;$130B&lt;/span&gt;；FY28 增长展望上调至约 &lt;span class=&quot;num&quot;&gt;75%&lt;/span&gt;，董事会无意恢复黄仁勋职务；NVDA 盘后约 &lt;span class=&quot;num&quot;&gt;+3%&lt;/span&gt;。；Anthropic 今日定价、明日上市（&lt;span class=&quot;num&quot;&gt;$70–78&lt;/span&gt;，认购约 &lt;span class=&quot;num&quot;&gt;7&lt;/span&gt; 倍）；博通担保细节明确：两档合计最高约 &lt;span class=&quot;num&quot;&gt;$72B&lt;/span&gt;，博通称触发概率低。</description>
     </item>
   </channel>
 </rss>
