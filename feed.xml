@@ -6,6 +6,13 @@
     <description>Broadcom (NASDAQ: AVGO) 中文每日投资简报</description>
     <language>zh-CN</language>
     <item>
+      <title>AVGO 日报 2026-12-09：财报夜：基板二期扩产，期权隐含 ±10% 波动</title>
+      <link>https://avgo.pages.dev/briefs/2026-12-09</link>
+      <guid>https://avgo.pages.dev/briefs/2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0800</pubDate>
+      <description>周二收盘 &lt;span class=&quot;num&quot;&gt;$%%PRICE%%&lt;/span&gt;（&lt;span class=&quot;num&quot;&gt;%%CHANGE_PCT%%&lt;/span&gt;），盘中低见 &lt;span class=&quot;num&quot;&gt;$305.55&lt;/span&gt; 后收回；盘后约 &lt;span class=&quot;num&quot;&gt;$310.48&lt;/span&gt;；今晚财报（同日美联储决议）为下一个催化剂。；今日关注：TOPPAN 宣布 AST 新加坡基板厂新增二期量产线，2028 财年内投运，2031 财年产能目标为 2025 财年的 2.75 倍以上；一期 12 月量产启动。；评级：MarketBeat 仍为 Moderate Buy（&lt;span class=&quot;num&quot;&gt;39&lt;/span&gt; 家），平均目标价 &lt;span class=&quot;num&quot;&gt;$523.70&lt;/span&gt; 不变，按收盘计隐含约 &lt;span class=&quot;num&quot;&gt;+67.8%&lt;/span&gt;；12/8 美银、摩根士丹利、Bernstein 均重申 Buy。</description>
+    </item>
+    <item>
       <title>AVGO 日报 2026-12-08：OpenAI 收入停滞实锤，12/9 财报定方向</title>
       <link>https://avgo.pages.dev/briefs/2026-12-08</link>
       <guid>https://avgo.pages.dev/briefs/2026-12-08</guid>
@@ -137,13 +144,6 @@
       <guid>https://avgo.pages.dev/briefs/2026-11-20</guid>
       <pubDate>Fri, 20 Nov 2026 00:00:00 +0800</pubDate>
       <description>周四收盘 &lt;span class=&quot;num&quot;&gt;$%%PRICE%%&lt;/span&gt;（&lt;span class=&quot;num&quot;&gt;%%CHANGE_PCT%%&lt;/span&gt;），盘后约 &lt;span class=&quot;num&quot;&gt;$345.40&lt;/span&gt;（&lt;span class=&quot;num&quot;&gt;-0.36%&lt;/span&gt;，Finnhub 18:23 ET）；日内冲高后大幅回落，收盘仍守在 50 日均线 &lt;span class=&quot;num&quot;&gt;%%MA50%%&lt;/span&gt; 上方，仍在 200 日均线 &lt;span class=&quot;num&quot;&gt;%%MA200%%&lt;/span&gt; 下方。；Anthropic 以 &lt;span class=&quot;num&quot;&gt;$83&lt;/span&gt; 定价、今日以 ANT 上市，首日开盘 &lt;span class=&quot;num&quot;&gt;$111.50&lt;/span&gt;（&lt;span class=&quot;num&quot;&gt;+34%&lt;/span&gt;），午后涨幅约 &lt;span class=&quot;num&quot;&gt;17%&lt;/span&gt;；博通 &lt;span class=&quot;num&quot;&gt;$1B&lt;/span&gt; 定向认购按发行价执行。；高盛 11/18 下调目标价 &lt;span class=&quot;num&quot;&gt;$540→$460&lt;/span&gt;、维持 Buy；MarketBeat 仍为 Moderate Buy（&lt;span class=&quot;num&quot;&gt;45&lt;/span&gt; 家），平均目标价 &lt;span class=&quot;num&quot;&gt;$525.19&lt;/span&gt;。</description>
-    </item>
-    <item>
-      <title>AVGO 日报 2026-11-19：周四版 · Anthropic 以 $83 定价上市，AVGO 大涨 3.6% 收复 50 日线</title>
-      <link>https://avgo.pages.dev/briefs/2026-11-19</link>
-      <guid>https://avgo.pages.dev/briefs/2026-11-19</guid>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 +0800</pubDate>
-      <description>周三收盘 &lt;span class=&quot;num&quot;&gt;$%%PRICE%%&lt;/span&gt;（&lt;span class=&quot;num&quot;&gt;%%CHANGE_PCT%%&lt;/span&gt;），盘后约 &lt;span class=&quot;num&quot;&gt;$357.50&lt;/span&gt;（&lt;span class=&quot;num&quot;&gt;+0.97%&lt;/span&gt;，Finnhub 18:51 ET）；收复 50 日均线 &lt;span class=&quot;num&quot;&gt;%%MA50%%&lt;/span&gt;，仍在 200 日均线 &lt;span class=&quot;num&quot;&gt;%%MA200%%&lt;/span&gt; 下方。；Anthropic 以 &lt;span class=&quot;num&quot;&gt;$83&lt;/span&gt; 定价（高于 &lt;span class=&quot;num&quot;&gt;$70–78&lt;/span&gt; 区间），今日以 ANT 上市，募资约 &lt;span class=&quot;num&quot;&gt;$813&lt;/span&gt; 亿创史上最大 IPO；博通 &lt;span class=&quot;num&quot;&gt;$1B&lt;/span&gt; 定向认购按发行价执行。；英伟达表态继续以“有选择、有纪律”方式支持 AI 基建融资，缓解融资链条担忧；SOXX 周三上涨 &lt;span class=&quot;num&quot;&gt;3.8%&lt;/span&gt;。</description>
     </item>
   </channel>
 </rss>
