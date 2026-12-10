@@ -548,6 +548,11 @@ def write_sitemap():
                   "    <changefreq>daily</changefreq>",
                   "  </url>"]
     lines += ["  <url>",
+              "    <loc>%s/articles/fy26q4-earnings</loc>" % SITE_URL,
+              "    <lastmod>2026-12-10</lastmod>",
+              "    <changefreq>monthly</changefreq>",
+              "  </url>",
+              "  <url>",
               "    <loc>%s/articles/fy26q3-earnings</loc>" % SITE_URL,
               "    <lastmod>2026-09-03</lastmod>",
               "    <changefreq>monthly</changefreq>",
