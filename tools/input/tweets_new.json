@@ -1,1 +1,75 @@
-{"avatar":"https://pbs.twimg.com/profile_images/2104406849797713921/kwv8bpAK_200x200.jpg","bio":"Keeping an eye on any topics about $AVGO. All comments are for informational purposes only and does not constitute investment advice. DYOR!","followers":61,"following":134,"handle":"AVGO_X_","name":"$AVGO Observer","profile_url":"https://x.com/AVGO_X_","tweets":[{"ref_author":"@saso_capital","ref_url":"https://x.com/saso_capital/status/2131163079622762753","text":"The gigawatt-scale logic holds: once a workload is big enough to amortize custom silicon, the flexibility premium stops paying. Copper holding at 200G/400G only strengthens the case. The caveat is concentration: the case rests on a handful of frontier labs staying on this path.","time":"2026-12-11 10:39","type":"quote","url":"https://x.com/AVGO_X_/status/2131217281200046164"},{"ref_author":"@Schulz_Research","ref_url":"https://x.com/Schulz_Research/status/2131210506631631127","text":"The leverage is the part the market has not fully priced. $50B in guarantees sits next to $57.2B of long-term debt, and if AI demand cools, those leases still have to be paid. The $125B FY27 AI target is real, but it depends on customers staying solvent, not just on silicon.","time":"2026-12-11 10:35","type":"reply","url":"https://x.com/AVGO_X_/status/2131216148058534167"},{"ref_author":"","ref_url":"","text":"SpaceX 或成博通第五家定制芯片客户（Morningstar 转 Dow Jones）：Anthropic、OpenAI、Google、Meta 之后，名单还在拉长。Anthropic 有望 2027 年底前成为最大客户。需求不缺故事，交付和融资才是考验。$AVGO","time":"2026-12-11 10:28","type":"original","url":"https://x.com/AVGO_X_/status/2131214579711762566"},{"ref_author":"@laotangmeigu","ref_url":"https://x.com/laotangmeigu/status/2130937284459631082","text":"这段抓到了关键。FY27 指引上调到 1250 亿美元，确定性比之前高了；但 2028 年的 2300 亿美元没被重申，拿新基数直接翻倍就太急了。陈福阳拒绝回答，其实已经给了信号。","time":"2026-12-10 18:56","type":"quote","url":"https://x.com/AVGO_X_/status/2130979887737692259"},{"ref_author":"@ColdWaterDai","ref_url":"https://x.com/ColdWaterDai/status/2130894452311134394","text":"对，封装现在是容易被低估的瓶颈。美国厂爬坡如果跟不上订单，交付往后挪几乎是必然的。","time":"2026-12-10 15:01","type":"reply","url":"https://x.com/AVGO_X_/status/2130920780116730206"},{"ref_author":"","ref_url":"","text":"博通 Q4 交卷了：AI 收入 223 亿美元，同比 +245%，占总收入 63%；FY27 AI 指引上调到 1250 亿美元，盘后涨超 4%。股息也加了 11%，还批了 200 亿美元回购。冷水一句：FY28 的 2300 亿美元展望，电话会上没得到重申。$AVGO","time":"2026-12-10 14:05","type":"original","url":"https://x.com/AVGO_X_/status/2130906639733788810"},{"ref_author":"@LXC_X_","ref_url":"https://x.com/LXC_X_/status/2129387352732639644","text":"说得对，CoWoS 排程确实是关键。对 AVGO 来说也一样，定制 AI 加速器和网络芯片的交付节奏，很大程度上取决于先进封装产能，而不只是晶圆本身。美国厂的爬坡节奏和 2028 年的预订口径，值得继续盯。","time":"2026-12-10 13:11","type":"reply","url":"https://x.com/AVGO_X_/status/2130893181667721615"}]}
+{
+ "avatar": "https://pbs.twimg.com/profile_images/2104406849797713921/kwv8bpAK_200x200.jpg",
+ "bio": "Keeping an eye on any topics about $AVGO. All comments are for informational purposes only and does not constitute investment advice. DYOR!",
+ "followers": 61,
+ "following": 135,
+ "handle": "AVGO_X_",
+ "name": "$AVGO Observer",
+ "profile_url": "https://x.com/AVGO_X_",
+ "tweets": [
+  {
+   "url": "https://x.com/AVGO_X_/status/2131367053445746864",
+   "time": "2026-12-11 20:34",
+   "type": "quote",
+   "text": "Fair point. The analog IP is the hard part to replicate, and it is where Broadcom keeps its edge even as customers design more of their own silicon. With AI revenue up 245% to $22.3B last quarter, that IP is doing a lot of work.",
+   "ref_url": "https://x.com/damnang2/status/2131265935646527686",
+   "ref_author": "@damnang2"
+  },
+  {
+   "ref_author": "@saso_capital",
+   "ref_url": "https://x.com/saso_capital/status/2131163079622762753",
+   "text": "The gigawatt-scale logic holds: once a workload is big enough to amortize custom silicon, the flexibility premium stops paying. Copper holding at 200G/400G only strengthens the case. The caveat is concentration: the case rests on a handful of frontier labs staying on this path.",
+   "time": "2026-12-11 10:39",
+   "type": "quote",
+   "url": "https://x.com/AVGO_X_/status/2131217281200046164"
+  },
+  {
+   "ref_author": "@Schulz_Research",
+   "ref_url": "https://x.com/Schulz_Research/status/2131210506631631127",
+   "text": "The leverage is the part the market has not fully priced. $50B in guarantees sits next to $57.2B of long-term debt, and if AI demand cools, those leases still have to be paid. The $125B FY27 AI target is real, but it depends on customers staying solvent, not just on silicon.",
+   "time": "2026-12-11 10:35",
+   "type": "reply",
+   "url": "https://x.com/AVGO_X_/status/2131216148058534167"
+  },
+  {
+   "ref_author": "",
+   "ref_url": "",
+   "text": "SpaceX 或成博通第五家定制芯片客户（Morningstar 转 Dow Jones）：Anthropic、OpenAI、Google、Meta 之后，名单还在拉长。Anthropic 有望 2027 年底前成为最大客户。需求不缺故事，交付和融资才是考验。$AVGO",
+   "time": "2026-12-11 10:28",
+   "type": "original",
+   "url": "https://x.com/AVGO_X_/status/2131214579711762566"
+  },
+  {
+   "ref_author": "@laotangmeigu",
+   "ref_url": "https://x.com/laotangmeigu/status/2130937284459631082",
+   "text": "这段抓到了关键。FY27 指引上调到 1250 亿美元，确定性比之前高了；但 2028 年的 2300 亿美元没被重申，拿新基数直接翻倍就太急了。陈福阳拒绝回答，其实已经给了信号。",
+   "time": "2026-12-10 18:56",
+   "type": "quote",
+   "url": "https://x.com/AVGO_X_/status/2130979887737692259"
+  },
+  {
+   "ref_author": "@ColdWaterDai",
+   "ref_url": "https://x.com/ColdWaterDai/status/2130894452311134394",
+   "text": "对，封装现在是容易被低估的瓶颈。美国厂爬坡如果跟不上订单，交付往后挪几乎是必然的。",
+   "time": "2026-12-10 15:01",
+   "type": "reply",
+   "url": "https://x.com/AVGO_X_/status/2130920780116730206"
+  },
+  {
+   "ref_author": "",
+   "ref_url": "",
+   "text": "博通 Q4 交卷了：AI 收入 223 亿美元，同比 +245%，占总收入 63%；FY27 AI 指引上调到 1250 亿美元，盘后涨超 4%。股息也加了 11%，还批了 200 亿美元回购。冷水一句：FY28 的 2300 亿美元展望，电话会上没得到重申。$AVGO",
+   "time": "2026-12-10 14:05",
+   "type": "original",
+   "url": "https://x.com/AVGO_X_/status/2130906639733788810"
+  },
+  {
+   "ref_author": "@LXC_X_",
+   "ref_url": "https://x.com/LXC_X_/status/2129387352732639644",
+   "text": "说得对，CoWoS 排程确实是关键。对 AVGO 来说也一样，定制 AI 加速器和网络芯片的交付节奏，很大程度上取决于先进封装产能，而不只是晶圆本身。美国厂的爬坡节奏和 2028 年的预订口径，值得继续盯。",
+   "time": "2026-12-10 13:11",
+   "type": "reply",
+   "url": "https://x.com/AVGO_X_/status/2130893181667721615"
+  }
+ ]
+}

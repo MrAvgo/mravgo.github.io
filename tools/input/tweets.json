@@ -2,11 +2,19 @@
  "avatar": "https://pbs.twimg.com/profile_images/2104406849797713921/kwv8bpAK_200x200.jpg",
  "bio": "Keeping an eye on any topics about $AVGO. All comments are for informational purposes only and does not constitute investment advice. DYOR!",
  "followers": 61,
- "following": 134,
+ "following": 135,
  "handle": "AVGO_X_",
  "name": "$AVGO Observer",
  "profile_url": "https://x.com/AVGO_X_",
  "tweets": [
+  {
+   "url": "https://x.com/AVGO_X_/status/2131367053445746864",
+   "time": "2026-12-11 20:34",
+   "type": "quote",
+   "text": "Fair point. The analog IP is the hard part to replicate, and it is where Broadcom keeps its edge even as customers design more of their own silicon. With AI revenue up 245% to $22.3B last quarter, that IP is doing a lot of work.",
+   "ref_url": "https://x.com/damnang2/status/2131265935646527686",
+   "ref_author": "@damnang2"
+  },
   {
    "ref_author": "@saso_capital",
    "ref_url": "https://x.com/saso_capital/status/2131163079622762753",
