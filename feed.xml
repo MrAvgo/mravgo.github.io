@@ -6,6 +6,13 @@
     <description>Broadcom (NASDAQ: AVGO) 中文每日投资简报</description>
     <language>zh-CN</language>
     <item>
+      <title>AVGO 日报 2026-12-12：大涨 8.7% 收 $350.80，Kawwas 划线新云、Tomahawk 7 Ultra 确认</title>
+      <link>https://avgo.pages.dev/briefs/2026-12-12</link>
+      <guid>https://avgo.pages.dev/briefs/2026-12-12</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0800</pubDate>
+      <description>周五收盘 &lt;span class=&quot;num&quot;&gt;$%%PRICE%%&lt;/span&gt;（&lt;span class=&quot;num&quot;&gt;%%CHANGE_PCT%%&lt;/span&gt;）；创 2025 年 11 月 24 日以来最大单日涨幅，四连涨累计约 &lt;span class=&quot;num&quot;&gt;+13.5%&lt;/span&gt;；盘后约 &lt;span class=&quot;num&quot;&gt;$350.50&lt;/span&gt;（&lt;span class=&quot;num&quot;&gt;-0.09%&lt;/span&gt;，Finnhub 18:50 ET）。；今日关注：半导体业务总裁 Kawwas 在巴克莱大会划线新云——只接有前五大客户背书的订单；Tomahawk 7 Ultra 变体确认，第五家定制客户收入要到 FY2029 才贡献。；评级：MarketBeat 仍为 Moderate Buy（&lt;span class=&quot;num&quot;&gt;40&lt;/span&gt; 家），平均目标价 &lt;span class=&quot;num&quot;&gt;$518.65&lt;/span&gt;（12/10 的 &lt;span class=&quot;num&quot;&gt;$520.46&lt;/span&gt; 微降），按收盘计隐含约 &lt;span class=&quot;num&quot;&gt;+47.9%&lt;/span&gt;；12/11 无新增评级变动。</description>
+    </item>
+    <item>
       <title>AVGO 日报 2026-12-11：财报后冲高回落收 +1.99%，评级分化、Baird 上调至 $690</title>
       <link>https://avgo.pages.dev/briefs/2026-12-11</link>
       <guid>https://avgo.pages.dev/briefs/2026-12-11</guid>
@@ -137,13 +144,6 @@
       <guid>https://avgo.pages.dev/briefs/2026-11-23</guid>
       <pubDate>Mon, 23 Nov 2026 00:00:00 +0800</pubDate>
       <description>周五收盘 &lt;span class=&quot;num&quot;&gt;$%%PRICE%%&lt;/span&gt;（&lt;span class=&quot;num&quot;&gt;%%CHANGE_PCT%%&lt;/span&gt;），盘中一度跌破 &lt;span class=&quot;num&quot;&gt;$302&lt;/span&gt;，成交量约为日均的 &lt;span class=&quot;num&quot;&gt;2.4&lt;/span&gt; 倍；盘后约 &lt;span class=&quot;num&quot;&gt;$311.50&lt;/span&gt;（&lt;span class=&quot;num&quot;&gt;+2.33%&lt;/span&gt;，Finnhub 20:00 ET）。；截至周日，Google 与博通仍未就郭明錤 TPU 砍单说法置评；TheStreet 周末复盘：Google 正把定制芯片分散到博通、联发科、Marvell 三家，电力成稀缺门槛。；期权市场偏防御：看跌期权溢价约 &lt;span class=&quot;num&quot;&gt;$343M&lt;/span&gt;、对看涨约 &lt;span class=&quot;num&quot;&gt;$196M&lt;/span&gt;，12/18 到期最集中（GTA Terminal，11/22）。</description>
-    </item>
-    <item>
-      <title>AVGO 日报 2026-11-22：周日版 · 暴跌后周末平静，Google 与博通仍未回应 TPU 砍单传闻</title>
-      <link>https://avgo.pages.dev/briefs/2026-11-22</link>
-      <guid>https://avgo.pages.dev/briefs/2026-11-22</guid>
-      <pubDate>Sun, 22 Nov 2026 00:00:00 +0800</pubDate>
-      <description>周五收盘 &lt;span class=&quot;num&quot;&gt;$%%PRICE%%&lt;/span&gt;（&lt;span class=&quot;num&quot;&gt;%%CHANGE_PCT%%&lt;/span&gt;），盘中一度跌破 &lt;span class=&quot;num&quot;&gt;$302&lt;/span&gt;，成交量约为日均的 &lt;span class=&quot;num&quot;&gt;2.4&lt;/span&gt; 倍；盘后约 &lt;span class=&quot;num&quot;&gt;$311.50&lt;/span&gt;（&lt;span class=&quot;num&quot;&gt;+2.33%&lt;/span&gt;，Finnhub 20:00 ET）。；截至周六，Google 与博通仍未就郭明錤的 TPU 砍单说法置评；12/9 财报是下一个验证点。；Anthropic 上市首周收官：ANT 周五收 &lt;span class=&quot;num&quot;&gt;$88.91&lt;/span&gt;，较 &lt;span class=&quot;num&quot;&gt;$83&lt;/span&gt; 发行价高约 &lt;span class=&quot;num&quot;&gt;7%&lt;/span&gt;；博通 &lt;span class=&quot;num&quot;&gt;$1B&lt;/span&gt; Class N 认购账面仍浮盈约 &lt;span class=&quot;num&quot;&gt;7%&lt;/span&gt;。</description>
     </item>
   </channel>
 </rss>
