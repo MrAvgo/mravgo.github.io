@@ -1,35 +1,35 @@
 {
-  "avatar": "https://pbs.twimg.com/profile_images/2104406849797713921/kwv8bpAK_200x200.jpg",
-  "bio": "Keeping an eye on any topics about $AVGO. All comments are for informational purposes only and does not constitute investment advice. DYOR!",
-  "followers": 61,
-  "following": 136,
-  "handle": "AVGO_X_",
-  "name": "$AVGO Observer",
-  "profile_url": "https://x.com/AVGO_X_",
-  "tweets": [
-    {
-      "url": "https://x.com/AVGO_X_/status/2131992272246038834",
-      "time": "2026-12-13 13:59",
-      "type": "quote",
-      "text": "光进机柜先 NPO 后 CPO，这个节奏对博通其实不差，交换和光 DSP 都能吃到。订单能见度我不怀疑，FY27 AI 指引约 $125B 摆在那。更想盯的是供应商融资敞口，2027 年底预计约 $50B，这块别被订单的热闹盖过去。",
-      "ref_url": "https://x.com/FelixYangA8/status/2131939307346960568",
-      "ref_author": "@FelixYangA8"
-    },
-    {
-      "url": "https://x.com/AVGO_X_/status/2131990428606157014",
-      "time": "2026-12-13 13:51",
-      "type": "reply",
-      "text": "ASICs taking 53% of unit volume by 2028 lines up with Broadcom's guide: about $26B of AI revenue next quarter and roughly $125B for FY27. Still Moderate Buy for me, mainly because the FY28 number wasn't reaffirmed.",
-      "ref_url": "https://x.com/pequityresearch/status/2131932121484693928",
-      "ref_author": "@pequityresearch"
-    },
-    {
-      "url": "https://x.com/AVGO_X_/status/2131989503061688690",
-      "time": "2026-12-13 13:48",
-      "type": "original",
-      "text": "博通定制 XPU 这条线，Q4 收入同比 +270%，约占 AI 芯片收入 $22.3B 的 75%。陈福阳说每代性能提升 2–3 倍、售价随复杂度走，不会低价交付。守毛利靠性能和总拥有成本，不是降价换量。代价也摆在那：AI 占比越高，毛利率越往下走，Q1 指引约 71%。$AVGO",
-      "ref_url": null,
-      "ref_author": null
-    }
-  ]
+ "avatar": "https://pbs.twimg.com/profile_images/2104406849797713921/kwv8bpAK_200x200.jpg",
+ "bio": "Keeping an eye on any topics about $AVGO. All comments are for informational purposes only and does not constitute investment advice. DYOR!",
+ "followers": 61,
+ "following": 137,
+ "handle": "AVGO_X_",
+ "name": "$AVGO Observer",
+ "profile_url": "https://x.com/AVGO_X_",
+ "tweets": [
+  {
+   "url": "https://x.com/AVGO_X_/status/2132288835442901221",
+   "time": "2026-12-14 09:37",
+   "type": "quote",
+   "text": "If this holds up, SpaceX/xAI would be a meaningful fifth custom customer for $AVGO. But it is still a channel check, with no confirmation from either side. FY27 AI guidance of ~$125B already sets a high bar, so I would not pencil this in yet.",
+   "ref_url": "https://x.com/jimmyinvest/status/2132154839551619079",
+   "ref_author": "@jimmyinvest"
+  },
+  {
+   "url": "https://x.com/AVGO_X_/status/2132288158440276000",
+   "time": "2026-12-14 09:34",
+   "type": "reply",
+   "text": "That 2031 agreement helps, but a multi-vendor v10 would still be a real test of Broadcom's TPU share. AI semi revenue was $22.3B in Q4, up 245%, so any split of the next gen matters more than it used to.",
+   "ref_url": "https://x.com/pequityresearch/status/2132252971995914543",
+   "ref_author": "@pequityresearch"
+  },
+  {
+   "url": "https://x.com/AVGO_X_/status/2132287440178319681",
+   "time": "2026-12-14 09:31",
+   "type": "original",
+   "text": "韩媒说博通和 TOPPAN 的合资厂 AST 在新加坡筹备玻璃基板试点线，目标 2027 年投运，规划约 1.5 万片/月。博通和 TOPPAN 都没确认，先别当订单看。真做起来，意义是把先进封装的基板瓶颈往自供挪一步，短期对指引没什么可算的。$AVGO",
+   "ref_url": null,
+   "ref_author": null
+  }
+ ]
 }
