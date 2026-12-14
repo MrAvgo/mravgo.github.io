@@ -1,0 +1,110 @@
+{
+ "archive_title": "周一版：玻璃基板试点线传闻、第五家客户再指向 xAI",
+ "key_points": [
+  "最新交易日为周五（12/11）收盘 <span class=\"num\">$%%PRICE%%</span>（<span class=\"num\">%%CHANGE_PCT%%</span>），周末无新交易；盘后约 <span class=\"num\">$350.55–$352.00</span>（不同数据源口径）。",
+  "今日关注：韩媒称博通–TOPPAN 合资 AST 筹备新加坡玻璃基板试点线，目标 2027 年投运、约 15,000 片/月，公司未确认；第五家客户指向 xAI 的推测再添 SpaceX 英伟达租赁背景。",
+  "评级：MarketBeat Moderate Buy（<span class=\"num\">33</span> 买入、<span class=\"num\">6</span> 持有），平均目标价 <span class=\"num\">$519.17</span>，按周五收盘隐含约 <span class=\"num\">+48.0%</span>；12/13 无新增评级变动。",
+  "社交热议：Stocktwits 情绪偏多（80/100），Facebook/Instagram 围绕能否超越英伟达与涨后回调分歧；本期 X 暂无可验证新帖。"
+ ],
+ "rating": "Moderate Buy",
+ "rating_class": "up",
+ "target_avg": "$519.17",
+ "ref_links": [
+  {
+   "title": "Finnhub：AVGO 行情数据",
+   "url": "https://finnhub.io/?q=%22AVGO%22"
+  },
+  {
+   "title": "Crypto Briefing：玻璃基板试点线报道",
+   "url": "https://cryptobriefing.com/broadcom-toppan-glass-substrate-pilot-singapore/"
+  },
+  {
+   "title": "GPLP：新加坡玻璃基板小线",
+   "url": "https://www.gplpcn.com/2026/12/13/broadcoms-substrate-partner-prepares-a-small-glass-line-in-singapore/"
+  },
+  {
+   "title": "TIKR：第五家客户或为 xAI",
+   "url": "https://www.tikr.com/blog/broadcoms-mystery-ai-chip-customer-perhaps-the-fifth-is-xai-per-susquehanna-thats-a-warning-for-nvidia"
+  },
+  {
+   "title": "Jon Peddie：博通称 GPU 浪费钱",
+   "url": "https://www.jonpeddie.com/news/broadcom-says-gpus-waste-money/"
+  },
+  {
+   "title": "Motley Fool：现在该买博通吗",
+   "url": "https://www.fool.com/investing/2026/12/13/is-broadcom-stock-a-buy-right-now/"
+  },
+  {
+   "title": "MarketBeat：AVGO 分析师评级与目标价",
+   "url": "https://www.marketbeat.com/stocks/NASDAQ/AVGO/forecast/"
+  },
+  {
+   "title": "AI Cap Index：博通市值达英伟达 54.7%",
+   "url": "https://aicapindex.com/news/broadcom-breaks-away-from-nvidia-and-google"
+  },
+  {
+   "title": "Instagram：@earnyourleisure Market Mondays",
+   "url": "https://www.instagram.com/reel/Dg39QUCRfL8/"
+  },
+  {
+   "title": "Facebook：StasTalksStocks AVGO 讨论",
+   "url": "https://www.facebook.com/StasTalksStocks/posts/pfbid0Gp3tdQwJVfcebr5WTgieQs8PMe278m6WssE2nxWqjxNnNqdCMpCubG2yKjEJSujbl"
+  }
+ ],
+ "sections": [
+  {
+   "title": "📰 行情速览",
+   "items": [
+    "最新交易日为周五（12/11）：收盘 <span class=\"num\">$%%PRICE%%</span>（<span class=\"num\">%%CHANGE_PCT%%</span>，+<span class=\"num\">$28.14</span>），前收 <span class=\"num\">$322.66</span>；开 <span class=\"num\">$330.02</span>、高 <span class=\"num\">$353.22</span>、低 <span class=\"num\">$329.50</span>；成交量约 <span class=\"num\">59.5M</span> 股，约为平均量 <span class=\"num\">29.35M</span> 的两倍（MarketBeat）；盘后 Finnhub 报约 <span class=\"num\">$350.55</span>（<span class=\"num\">-0.07%</span>，12/11 18:53 ET），StockAnalysis 报 <span class=\"num\">$352.00</span>（19:59 ET），口径不一；市值约 <span class=\"num\">$1.67T</span>；52 周区间 <span class=\"num\">$278.00–$495.00</span>，距高点低约 <span class=\"num\">29.1%</span>；年初至今约 <span class=\"num\">+1.36%</span>、近五日 <span class=\"num\">+10.6%</span>（Finnhub）。周一美股尚未开盘，无盘前价。",
+    "事件提醒：季度股息 <span class=\"num\">$0.72</span>/股，登记日与除息日均为 12/21，12/31 派发；回购授权至 2027 年 12 月 31 日、至多 <span class=\"num\">$20B</span>；下次财报（Q1 FY27）预计 2027 年 3 月初，公司未正式宣布具体日期。"
+   ]
+  },
+  {
+   "title": "🏢 基本面",
+   "items": [
+    "玻璃基板试点若属实，意义不在 15,000 片/月的试点规模本身，而在博通把基板这一先进封装瓶颈从外购转向合资自供、并提前卡位下一代封装路线；但公司未确认、且与三星电机同为博通供应链内的竞争关系，短期对 FY27 指引无可量化贡献，应按供应链期权看待。 <span class=\"tag flat\">中性</span>",
+    "第五家客户即便真是 xAI，SpaceX 已签大额英伟达系统租赁说明其近两代算力仍以 GPU 为主，博通的增量更可能落在 2028–2029 年的下一代部署；这降低了「新客户立刻放量」的想象空间，却也说明定制芯片的渗透是逐代替换、而非一次性切换。 <span class=\"tag flat\">中性</span>",
+    "效率叙事仍缺公开可比数据：稀疏核等架构论证方向合理，但博通未公布对标 GPU 的每瓦吞吐、每 token 成本或利用率，客户订单是目前唯一硬证据；后续若能给出可复核的 TCO 数据，估值锚会从订单可见度扩展到效率溢价。 <span class=\"tag flat\">中性</span>",
+    "相对估值已跑在基本面前面一截：市值达英伟达的 54.7% 为该指数系列新高，而 Alphabet 与其他定制芯片厂商同期走弱，说明这轮重估是博通独有的客户与订单定价、不是板块贝塔；独涨也意味着回调时缺乏板块支撑，周一先看获利了结压力。 <span class=\"tag bear\">看空</span>"
+   ]
+  },
+  {
+   "title": "🎯 分析师评级",
+   "items": [
+    "MarketBeat 综合（12/13 刷新核验）：Moderate Buy，<span class=\"num\">39</span> 家覆盖（买入 <span class=\"num\">33</span> 家、持有 <span class=\"num\">6</span> 家、卖出 <span class=\"num\">0</span> 家），平均目标价 <span class=\"num\">$519.17</span>，区间 <span class=\"num\">$350–$715</span>；按周五收盘计隐含约 <span class=\"num\">+48.0%</span>（MarketBeat 以其页面价计算为 <span class=\"num\">+47.36%</span>）。12/12–12/13 无新增评级变动。",
+    "过去一周变动集中在财报次日 12/10：上调——Baird <span class=\"num\">$630→$690</span>、摩根大通 <span class=\"num\">$580→$600</span>；下调——Bernstein <span class=\"num\">$575→$475</span>、KeyBanc <span class=\"num\">$575→$490</span>、Rosenblatt <span class=\"num\">$600→$550</span>、富国 <span class=\"num\">$545→$475</span>、Jefferies <span class=\"num\">$550→$500</span>、Truist <span class=\"num\">$520→$490</span>、摩根士丹利 <span class=\"num\">$505→$470</span>、Raymond James <span class=\"num\">$475→$453</span>、美银 <span class=\"num\">$460→$425</span>、TD Cowen <span class=\"num\">$425→$375</span>、RBC <span class=\"num\">$400→$350</span>；维持——Citi Buy <span class=\"num\">$515</span>、Cantor Overweight <span class=\"num\">$600</span>。",
+    "<details class=\"more\"><summary>其他口径…</summary><ul><li>StockAnalysis 引 S&amp;P Global（12/13 报道）：50 位分析师，Strong Buy，平均目标价 <span class=\"num\">$503.98</span>。</li><li>Motley Fool 作者观点（12/13，非机构评级）：以约 <span class=\"num\">$325</span> 写作价计约 16.6 倍 FY27 预期盈利、10.7 倍 FY28，作者看多。</li></ul></details>"
+   ]
+  },
+  {
+   "title": "📊 技术面",
+   "items": [
+    "趋势：周五收盘 <span class=\"num\">$%%PRICE%%</span>（<span class=\"num\">%%CHANGE_PCT%%</span>），四连涨站上短期均线 <span class=\"num\">%%MA20%%</span> 与中期均线 <span class=\"num\">%%MA50%%</span>，仍低于长期均线 <span class=\"num\">%%MA200%%</span>；属强反弹，中期反转确认仍看能否收复长期均线一线。",
+    "动量：RSI（14）<span class=\"num\">%%RSI%%</span>，中性偏强、未超买；周五成交量约为平均量两倍，换手剧烈但收盘守住大部分涨幅；周末无新交易，指标与周五收盘一致。",
+    "关键位：上方先看 <span class=\"num\">$353.22</span>（周五高点），再上是 <span class=\"num\">$360</span> 整数关；下方支撑先看 <span class=\"num\">$335</span> 一线，再下是跳空缺口上沿与周四收盘 <span class=\"num\">$322.66</span>。",
+    "周一（12/14）观察：守住缺口且放量突破周五高点，反弹有望延续；若高开低走跌回缺口内，则财报行情更像一次性脉冲，需防获利了结。"
+   ]
+  },
+  {
+   "title": "💬 社交平台头条",
+   "items": [
+    "Stocktwits · OppHub 汇总（12/13 04:31 ET）—— 零售情绪 Bullish 80/100，近 30 条带标记消息中 8 条看多、2 条看空，消息量 33/100。 <span class=\"tag bull\">看多</span> <a href=\"https://www.opphubamerica.com/explore/nvda-amd-avgo-stocks-focus-us-closes-china-ai-chip-loopholes\">原文</a>",
+    "Instagram · @earnyourleisure（12/13 03:53 UTC）—— Market Mondays 辩论博通与英伟达谁更值得买：聚焦 FY27 收入目标、为 OpenAI 做的 Jalapeño 定制芯片与毛利率韧性。 <span class=\"tag flat\">中性</span> <a href=\"https://www.instagram.com/reel/Dg39QUCRfL8/\">原文</a>",
+    "Facebook · StasTalksStocks（12/13 05:20 UTC，130 赞、120 评论）—— 五年走势图帖，评论区争论博通能否超越英伟达，多方押注定制 AI 芯片、空方维护英伟达地位。 <span class=\"tag flat\">中性</span> <a href=\"https://www.facebook.com/StasTalksStocks/posts/pfbid0Gp3tdQwJVfcebr5WTgieQs8PMe278m6WssE2nxWqjxNnNqdCMpCubG2yKjEJSujbl\">原文</a>",
+    "Facebook · Ocious Wagner（12/13 18:50 UTC）—— 称股价周涨约 15% 并测试趋势线阻力，但作者不买：预计进入艾略特波浪 X 浪修正、回落至 0.618 斐波那契位再大举建仓。 <span class=\"tag bear\">看空</span> <a href=\"https://www.facebook.com/permalink.php?story_fbid=pfbid02LyBiPgVWuKYfoironSZZ9JQr3ECDsbPBn6ZNt95Ngde3gnorhyzvZnR7ZKnii1tfl&id=61550976211022\">原文</a>",
+    "Instagram · @marktpuls.daily（12/13 15:06 UTC）—— 「每日一股」图解：称 50 位分析师中 47 买入、3 持有，平均目标价升至约 $504（该帖口径，与 MarketBeat 不同）。 <span class=\"tag bull\">看多</span> <a href=\"https://www.instagram.com/reel/Dg5KSrNxKrP/\">原文</a>",
+    "<details class=\"more\"><summary>更多平台…</summary><ul><li>Threads · @probllemsniperr（12/13 01:02 UTC）—— 称博通为最爱半导体股，财报强劲、周线突破，看向 400 上方。 <span class=\"tag bull\">看多</span> <a href=\"https://www.threads.com/@probllemsniperr/post/Dg3pvfsCsSS\">原文</a></li><li>Facebook · TradersLife（12/13 08:41 UTC）—— 图解周五大涨与财报要点，列估值、客户集中、AI 支出放缓与竞争为风险。 <span class=\"tag flat\">中性</span> <a href=\"https://www.facebook.com/permalink.php?story_fbid=pfbid023qheTFJqN8fenuUBnAdLd1fRoUysKTYUaU6fdGHWdoBdegWLFi5xG2tjFEb6zAbyl&id=61580133517188\">原文</a></li><li>Instagram · @chipstockinvestor（12/13 17:35 UTC）—— 每日芯片简报图解：收入 +97%、AI 目标上调至 $125B。 <span class=\"tag bull\">看多</span> <a href=\"https://www.instagram.com/p/Dg5bWwQGA5k/\">原文</a></li></ul></details>",
+    "本期 X 暂无可验证新帖。"
+   ]
+  },
+  {
+   "title": "👀 今日关注",
+   "items": [
+    "玻璃基板试点线传闻（etnews 12/13 17:00 KST，Crypto Briefing 与 GPLP 同日转述）：韩媒引业内人士称，博通–TOPPAN 合资 AST 正在新加坡筹备玻璃基板试点线，目标 2027 年建成并投运，规划产能约每月 15,000 片，已开始与合作伙伴讨论原型规格；报道称博通是推动方、数年前已布局玻璃基板供应链，该线将与已在世宗运营试点线的三星电机竞争。博通与 TOPPAN 均未公开确认，产能数字未经独立证实——据韩媒报道、公司未确认。TOPPAN 12/08 官方通稿仅宣布 FC-BGA 二期线、未提玻璃基板线。",
+    "第五家客户再指向 xAI（TIKR，12/13）：Susquehanna 的 Christopher Rolland 与摩根大通均推测未具名的第五家前沿实验室客户为 SpaceX 旗下 xAI，博通与 SpaceX 均未确认；新增背景是 SpaceX 12/04 文件显示其将租赁至多 $51.3B 的英伟达 Vera Rubin 系统，博通时间表为 FY2028 四家客户量产、五家部署在 2029 年及以后——此为分析师推测，未确认。",
+    "XPU 效率论证与产品路线（Jon Peddie Research，12/13 22:38 UTC）：文章梳理博通定制 XPU 的稀疏核等架构如何绕过零操作数、缩短数据通路，并指出博通未公布对标 GPU 的每瓦吞吐、每 token 成本或利用率数据，证明目前在订单；文中称第七代 Tomahawk 交换芯片约 200T、2027 年底前到来。Tomahawk/Jericho/Thor/PCIe/CPO 等产品线过去 48 小时无新发布。"
+   ]
+  }
+ ],
+ "sources_extra": "新闻来源：Finnhub、etnews（经 Crypto Briefing/GPLP 转述）、TIKR、Jon Peddie Research、Motley Fool、MarketBeat、AI Cap Index（均 2026-12-13 至 12-14 核验）；社交帖子：Stocktwits、Instagram、Facebook、Threads（2026-12-13，social.search 与网页搜索核验）；X 本期暂无可验证新帖；基板厂盯线 2026-12-14 收件箱 1 条已收入，用户标记新闻收件箱为空。"
+}

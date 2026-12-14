@@ -6,6 +6,13 @@
     <description>Broadcom (NASDAQ: AVGO) 中文每日投资简报</description>
     <language>zh-CN</language>
     <item>
+      <title>AVGO 日报 2026-12-14：周一版：玻璃基板试点线传闻、第五家客户再指向 xAI</title>
+      <link>https://avgo.pages.dev/briefs/2026-12-14</link>
+      <guid>https://avgo.pages.dev/briefs/2026-12-14</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0800</pubDate>
+      <description>最新交易日为周五（12/11）收盘 &lt;span class=&quot;num&quot;&gt;$%%PRICE%%&lt;/span&gt;（&lt;span class=&quot;num&quot;&gt;%%CHANGE_PCT%%&lt;/span&gt;），周末无新交易；盘后约 &lt;span class=&quot;num&quot;&gt;$350.55–$352.00&lt;/span&gt;（不同数据源口径）。；今日关注：韩媒称博通–TOPPAN 合资 AST 筹备新加坡玻璃基板试点线，目标 2027 年投运、约 15,000 片/月，公司未确认；第五家客户指向 xAI 的推测再添 SpaceX 英伟达租赁背景。；评级：MarketBeat Moderate Buy（&lt;span class=&quot;num&quot;&gt;33&lt;/span&gt; 买入、&lt;span class=&quot;num&quot;&gt;6&lt;/span&gt; 持有），平均目标价 &lt;span class=&quot;num&quot;&gt;$519.17&lt;/span&gt;，按周五收盘隐含约 &lt;span class=&quot;num&quot;&gt;+48.0%&lt;/span&gt;；12/13 无新增评级变动。</description>
+    </item>
+    <item>
       <title>AVGO 日报 2026-12-13：周末版：周五收 $350.80，第五家客户指向 xAI、Bernstein 降倍数</title>
       <link>https://avgo.pages.dev/briefs/2026-12-13</link>
       <guid>https://avgo.pages.dev/briefs/2026-12-13</guid>
@@ -137,13 +144,6 @@
       <guid>https://avgo.pages.dev/briefs/2026-11-25</guid>
       <pubDate>Wed, 25 Nov 2026 00:00:00 +0800</pubDate>
       <description>周二收盘 &lt;span class=&quot;num&quot;&gt;$%%PRICE%%&lt;/span&gt;（&lt;span class=&quot;num&quot;&gt;%%CHANGE_PCT%%&lt;/span&gt;），盘中一度跌至 &lt;span class=&quot;num&quot;&gt;$297.80&lt;/span&gt;，成交量约 &lt;span class=&quot;num&quot;&gt;28.3M&lt;/span&gt; 股；盘后约 &lt;span class=&quot;num&quot;&gt;$304.18&lt;/span&gt;（&lt;span class=&quot;num&quot;&gt;+1.03%&lt;/span&gt;，Finnhub 18:39 ET）。；砍单传闻仍无官方回应：Google 与博通均未就郭明錤说法置评；Seeking Alpha 11/24 长文称 FY27 约 &lt;span class=&quot;num&quot;&gt;$115B&lt;/span&gt; 指引是供应受限、Anthropic 与 OpenAI 可承接缺口。；Anthropic 周二 &lt;span class=&quot;num&quot;&gt;-6.54%&lt;/span&gt; 收 &lt;span class=&quot;num&quot;&gt;$81.91&lt;/span&gt;，跌破 &lt;span class=&quot;num&quot;&gt;$83&lt;/span&gt; 发行价，上市后连跌 4 日；博通约 &lt;span class=&quot;num&quot;&gt;$1B&lt;/span&gt; 认购转浮亏。</description>
-    </item>
-    <item>
-      <title>AVGO 日报 2026-11-24：周二版 · 黄仁勋复任带涨芯片股，AVGO 仅涨 3% 跑输同业</title>
-      <link>https://avgo.pages.dev/briefs/2026-11-24</link>
-      <guid>https://avgo.pages.dev/briefs/2026-11-24</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0800</pubDate>
-      <description>周一收盘 &lt;span class=&quot;num&quot;&gt;$%%PRICE%%&lt;/span&gt;（&lt;span class=&quot;num&quot;&gt;%%CHANGE_PCT%%&lt;/span&gt;），盘中一度冲高至 &lt;span class=&quot;num&quot;&gt;$324.46&lt;/span&gt; 后回落，成交量约为日均的 &lt;span class=&quot;num&quot;&gt;1.5&lt;/span&gt; 倍；盘后约 &lt;span class=&quot;num&quot;&gt;$310&lt;/span&gt;（&lt;span class=&quot;num&quot;&gt;-1.13%&lt;/span&gt;，Finnhub 18:43 ET）。；英伟达董事会全票通过黄仁勋复任，NVDA 单日 &lt;span class=&quot;num&quot;&gt;+31.48%&lt;/span&gt;、市值增加近 &lt;span class=&quot;num&quot;&gt;$1T&lt;/span&gt;，纳指 &lt;span class=&quot;num&quot;&gt;+6.51%&lt;/span&gt;；AVGO 仅 &lt;span class=&quot;num&quot;&gt;+3.00%&lt;/span&gt;，明显跑输同业。；截至周一，Google 与博通仍未就郭明錤 TPU 砍单说法置评；Wolfe Research 对冲观点称 TPU v8i 将在 Q4/Q1 放量、定价较 Ironwood 高 &lt;span class=&quot;num&quot;&gt;35%&lt;/span&gt;。</description>
     </item>
   </channel>
 </rss>
