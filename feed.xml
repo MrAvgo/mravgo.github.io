@@ -6,6 +6,13 @@
     <description>Broadcom (NASDAQ: AVGO) 中文每日投资简报</description>
     <language>zh-CN</language>
     <item>
+      <title>AVGO 日报 2026-12-15：周二版：盘中冲高后回落、台积电产能情景与现金转化分歧</title>
+      <link>https://avgo.pages.dev/briefs/2026-12-15</link>
+      <guid>https://avgo.pages.dev/briefs/2026-12-15</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0800</pubDate>
+      <description>周一（12/14）收盘 &lt;span class=&quot;num&quot;&gt;$%%PRICE%%&lt;/span&gt;（&lt;span class=&quot;num&quot;&gt;%%CHANGE_PCT%%&lt;/span&gt;），盘中一度冲至 &lt;span class=&quot;num&quot;&gt;$366.17&lt;/span&gt; 后回落至接近日低收盘，长上影显示高位获利了结；盘后约 &lt;span class=&quot;num&quot;&gt;$351.35&lt;/span&gt;。；今日关注：Klay Group 在 CNBC 提出英伟达若削减投片、台积电产能或向博通等厂商再分配的情景（未获台积电确认）；公司层面无新公告或新品，玻璃基板试点线为同一韩媒消息的转述、无新事实。；评级：MarketBeat Moderate Buy（&lt;span class=&quot;num&quot;&gt;33&lt;/span&gt; 买入、&lt;span class=&quot;num&quot;&gt;6&lt;/span&gt; 持有），平均目标价 &lt;span class=&quot;num&quot;&gt;$519.17&lt;/span&gt;，按周一收盘隐含约 &lt;span class=&quot;num&quot;&gt;+49.1%&lt;/span&gt;；12/11–12/14 无新增机构评级变动。</description>
+    </item>
+    <item>
       <title>AVGO 日报 2026-12-14：周一版：玻璃基板试点线传闻、第五家客户再指向 xAI</title>
       <link>https://avgo.pages.dev/briefs/2026-12-14</link>
       <guid>https://avgo.pages.dev/briefs/2026-12-14</guid>
@@ -137,13 +144,6 @@
       <guid>https://avgo.pages.dev/briefs/2026-11-26</guid>
       <pubDate>Thu, 26 Nov 2026 00:00:00 +0800</pubDate>
       <description>周三收盘 &lt;span class=&quot;num&quot;&gt;$%%PRICE%%&lt;/span&gt;（&lt;span class=&quot;num&quot;&gt;%%CHANGE_PCT%%&lt;/span&gt;），盘中一度跌至 &lt;span class=&quot;num&quot;&gt;$278.00&lt;/span&gt; 创 52 周新低后大幅收复，成交量约 &lt;span class=&quot;num&quot;&gt;29.4M&lt;/span&gt; 股；盘后约 &lt;span class=&quot;num&quot;&gt;$301.50&lt;/span&gt;（&lt;span class=&quot;num&quot;&gt;+0.21%&lt;/span&gt;，Finnhub 18:45 ET）。；砍单传闻仍无官方回应；摩根士丹利 11/9 报告仍将 AVGO 列为 GPU/XPU 首选、目标价 &lt;span class=&quot;num&quot;&gt;$505&lt;/span&gt;，与 Redburn 的 &lt;span class=&quot;num&quot;&gt;$398&lt;/span&gt; 形成机构分歧。；Anthropic 周三 &lt;span class=&quot;num&quot;&gt;+1.08%&lt;/span&gt; 收 &lt;span class=&quot;num&quot;&gt;$82.79&lt;/span&gt;，连续第二日收于 &lt;span class=&quot;num&quot;&gt;$83&lt;/span&gt; 发行价下方，盘中低至 &lt;span class=&quot;num&quot;&gt;$73.85&lt;/span&gt;；博通约 &lt;span class=&quot;num&quot;&gt;$1B&lt;/span&gt; 认购仍略浮亏。</description>
-    </item>
-    <item>
-      <title>AVGO 日报 2026-11-25：周三版 · 砍单传闻余震未消，AVGO 再跌 4% 逼近 $301 一线</title>
-      <link>https://avgo.pages.dev/briefs/2026-11-25</link>
-      <guid>https://avgo.pages.dev/briefs/2026-11-25</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0800</pubDate>
-      <description>周二收盘 &lt;span class=&quot;num&quot;&gt;$%%PRICE%%&lt;/span&gt;（&lt;span class=&quot;num&quot;&gt;%%CHANGE_PCT%%&lt;/span&gt;），盘中一度跌至 &lt;span class=&quot;num&quot;&gt;$297.80&lt;/span&gt;，成交量约 &lt;span class=&quot;num&quot;&gt;28.3M&lt;/span&gt; 股；盘后约 &lt;span class=&quot;num&quot;&gt;$304.18&lt;/span&gt;（&lt;span class=&quot;num&quot;&gt;+1.03%&lt;/span&gt;，Finnhub 18:39 ET）。；砍单传闻仍无官方回应：Google 与博通均未就郭明錤说法置评；Seeking Alpha 11/24 长文称 FY27 约 &lt;span class=&quot;num&quot;&gt;$115B&lt;/span&gt; 指引是供应受限、Anthropic 与 OpenAI 可承接缺口。；Anthropic 周二 &lt;span class=&quot;num&quot;&gt;-6.54%&lt;/span&gt; 收 &lt;span class=&quot;num&quot;&gt;$81.91&lt;/span&gt;，跌破 &lt;span class=&quot;num&quot;&gt;$83&lt;/span&gt; 发行价，上市后连跌 4 日；博通约 &lt;span class=&quot;num&quot;&gt;$1B&lt;/span&gt; 认购转浮亏。</description>
     </item>
   </channel>
 </rss>
