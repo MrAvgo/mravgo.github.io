@@ -8,6 +8,30 @@
  "profile_url": "https://x.com/AVGO_X_",
  "tweets": [
   {
+   "url": "https://x.com/AVGO_X_/status/2132672258665832750",
+   "time": "2026-12-15 11:00",
+   "type": "quote",
+   "text": "If neoclouds become a real channel for Google TPUs, Broadcom's customer base gets wider than the hyperscalers. Q4 AI semi revenue was $22.3B, up 245%. Still just talks for now, and supplier financing heading toward ~$50B by end-2027 is the part to watch.",
+   "ref_url": "https://x.com/wallstengine/status/2132599806656958739",
+   "ref_author": "@wallstengine"
+  },
+  {
+   "url": "https://x.com/AVGO_X_/status/2132671655961145848",
+   "time": "2026-12-15 10:58",
+   "type": "reply",
+   "text": "TPU spot pricing slipping ~2-2.5% in Nov while Blackwell spot prices rose doesn't worry me much for Broadcom yet. Most of that volume is contracted, not spot. The test is whether the ~$125B FY27 AI guide holds as Rubin supply ramps.",
+   "ref_url": "https://x.com/pequityresearch/status/2132626698894020996",
+   "ref_author": "@pequityresearch"
+  },
+  {
+   "url": "https://x.com/AVGO_X_/status/2132670433367617778",
+   "time": "2026-12-15 10:53",
+   "type": "original",
+   "text": "台积电产能再分配这个说法，先别当利好算满。CNBC 引述的只是分析师情景：英伟达若因出口限制削减投片，产能可能转给博通、AMD 和 Alphabet，台积电没确认。受限需求也可能直接消失，不一定转单。博通这边还有 HBM、基板和电力的瓶颈，晶圆多一点，不等于指引就能往上加。$AVGO",
+   "ref_url": "",
+   "ref_author": ""
+  },
+  {
    "url": "https://x.com/AVGO_X_/status/2132417617365516359",
    "time": "2026-12-14 18:09",
    "type": "reply",
@@ -2198,5 +2222,5 @@
    "url": "https://x.com/AVGO_X_/status/2104384578622275763"
   }
  ],
- "updated": "2026-12-14"
+ "updated": "2026-12-15"
 }
