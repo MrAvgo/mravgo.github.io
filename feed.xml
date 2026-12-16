@@ -6,6 +6,13 @@
     <description>Broadcom (NASDAQ: AVGO) 中文每日投资简报</description>
     <language>zh-CN</language>
     <item>
+      <title>AVGO 日报 2026-12-16：周三版：Bernstein 列为芯片首选、TPU v9 自用传闻与 VMware 漏洞</title>
+      <link>https://avgo.pages.dev/briefs/2026-12-16</link>
+      <guid>https://avgo.pages.dev/briefs/2026-12-16</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0800</pubDate>
+      <description>周二（12/15）收盘 &lt;span class=&quot;num&quot;&gt;$%%PRICE%%&lt;/span&gt;（&lt;span class=&quot;num&quot;&gt;%%CHANGE_PCT%%&lt;/span&gt;），盘中冲至 &lt;span class=&quot;num&quot;&gt;$359.22&lt;/span&gt; 后尾盘回落、收近日低；盘后约 &lt;span class=&quot;num&quot;&gt;$349.00&lt;/span&gt;。；今日关注：Bernstein 将博通列为半导体首选（Outperform、目标价 &lt;span class=&quot;num&quot;&gt;$475&lt;/span&gt;），称其本质是押注 OpenAI 与 Anthropic 两家实验室；台媒称 Google TPU v9 将以自用为主、外部客户续供 v8（未确认）；VMware vCenter 严重漏洞被列入 CISA 已知被利用清单。；评级：MarketBeat Moderate Buy（&lt;span class=&quot;num&quot;&gt;33&lt;/span&gt; 买入、&lt;span class=&quot;num&quot;&gt;6&lt;/span&gt; 持有），平均目标价 &lt;span class=&quot;num&quot;&gt;$519.17&lt;/span&gt;，按周二收盘隐含约 &lt;span class=&quot;num&quot;&gt;+48.4%&lt;/span&gt;；美银亦将博通列入 2027 年半导体首选名单。</description>
+    </item>
+    <item>
       <title>AVGO 日报 2026-12-15：周二版：盘中冲高后回落、台积电产能情景与现金转化分歧</title>
       <link>https://avgo.pages.dev/briefs/2026-12-15</link>
       <guid>https://avgo.pages.dev/briefs/2026-12-15</guid>
@@ -137,13 +144,6 @@
       <guid>https://avgo.pages.dev/briefs/2026-11-27</guid>
       <pubDate>Fri, 27 Nov 2026 00:00:00 +0800</pubDate>
       <description>周三收盘 &lt;span class=&quot;num&quot;&gt;$%%PRICE%%&lt;/span&gt;（&lt;span class=&quot;num&quot;&gt;%%CHANGE_PCT%%&lt;/span&gt;），盘中一度跌至 &lt;span class=&quot;num&quot;&gt;$278.00&lt;/span&gt; 创 52 周新低后大幅收复；盘后约 &lt;span class=&quot;num&quot;&gt;$304.00&lt;/span&gt;（&lt;span class=&quot;num&quot;&gt;+1.04%&lt;/span&gt;，Finnhub 19:59 ET）；感恩节周四休市、周五提前收市。；传闻出现新分级：vlsi.kr 11/26 认为 Kuo 说法“方向已确认、规模未证实”，若 2027 年 TPU 总出货约 880 万颗，博通设计量仍可增长；Google 与博通仍未置评，12/9 财报是验证点。；估值端两家同日看多但收窄安全边际：Fool 称低于 $290 是买入区，Seeking Alpha 撰稿人重申 Buy、公允价值 $442→$385；Anthropic 盘后约 $84.26，重回 $83 发行价上方。</description>
-    </item>
-    <item>
-      <title>AVGO 日报 2026-11-26：感恩节版 · 盘中探至 $278 新低后 V 形收复，收盘守住 $300 一线</title>
-      <link>https://avgo.pages.dev/briefs/2026-11-26</link>
-      <guid>https://avgo.pages.dev/briefs/2026-11-26</guid>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0800</pubDate>
-      <description>周三收盘 &lt;span class=&quot;num&quot;&gt;$%%PRICE%%&lt;/span&gt;（&lt;span class=&quot;num&quot;&gt;%%CHANGE_PCT%%&lt;/span&gt;），盘中一度跌至 &lt;span class=&quot;num&quot;&gt;$278.00&lt;/span&gt; 创 52 周新低后大幅收复，成交量约 &lt;span class=&quot;num&quot;&gt;29.4M&lt;/span&gt; 股；盘后约 &lt;span class=&quot;num&quot;&gt;$301.50&lt;/span&gt;（&lt;span class=&quot;num&quot;&gt;+0.21%&lt;/span&gt;，Finnhub 18:45 ET）。；砍单传闻仍无官方回应；摩根士丹利 11/9 报告仍将 AVGO 列为 GPU/XPU 首选、目标价 &lt;span class=&quot;num&quot;&gt;$505&lt;/span&gt;，与 Redburn 的 &lt;span class=&quot;num&quot;&gt;$398&lt;/span&gt; 形成机构分歧。；Anthropic 周三 &lt;span class=&quot;num&quot;&gt;+1.08%&lt;/span&gt; 收 &lt;span class=&quot;num&quot;&gt;$82.79&lt;/span&gt;，连续第二日收于 &lt;span class=&quot;num&quot;&gt;$83&lt;/span&gt; 发行价下方，盘中低至 &lt;span class=&quot;num&quot;&gt;$73.85&lt;/span&gt;；博通约 &lt;span class=&quot;num&quot;&gt;$1B&lt;/span&gt; 认购仍略浮亏。</description>
     </item>
   </channel>
 </rss>
