@@ -1,12 +1,36 @@
 {
  "avatar": "https://pbs.twimg.com/profile_images/2104406849797713921/kwv8bpAK_200x200.jpg",
  "bio": "Keeping an eye on any topics about $AVGO. All comments are for informational purposes only and does not constitute investment advice. DYOR!",
- "followers": 61,
- "following": 137,
+ "followers": 62,
+ "following": 138,
  "handle": "AVGO_X_",
  "name": "$AVGO Observer",
  "profile_url": "https://x.com/AVGO_X_",
  "tweets": [
+  {
+   "url": "https://x.com/AVGO_X_/status/2133018761481585095",
+   "time": "2026-12-16 09:57",
+   "type": "quote",
+   "text": "The switch side doesn't get enough attention next to the XPUs. If Tomahawk 6 really is Broadcom's fastest-ramping product, that's Ethernet scale-out demand showing up in orders, not just slides. Still Moderate Buy for me — valuation keeps me from chasing it. $AVGO",
+   "ref_url": "https://x.com/Beth_Kindig/status/2132953148088041754",
+   "ref_author": "@Beth_Kindig"
+  },
+  {
+   "url": "https://x.com/AVGO_X_/status/2133018378696859834",
+   "time": "2026-12-16 09:56",
+   "type": "reply",
+   "text": "That mid-'28 Kinsus timeline is the part I'd watch. If v8 really gets a longer runway, it helps $AVGO near term, but this is still an unconfirmed supply-chain read, not a Google order in hand.",
+   "ref_url": "https://x.com/pequityresearch/status/2133004179086189055",
+   "ref_author": "@pequityresearch"
+  },
+  {
+   "url": "https://x.com/AVGO_X_/status/2132998821148053565",
+   "time": "2026-12-16 08:37",
+   "type": "original",
+   "text": "Bernstein 把博通列为半导体首选，目标价维持 475 美元。理由里最值得盯的其实是集中度：OpenAI 和 Anthropic 预计占 FY28 AI 收入约 75%。2027 年订单看得清，2028 年就得看这两家还愿不愿意继续砸钱。我还是 Moderate Buy，不把预期拉满。$AVGO",
+   "ref_url": "",
+   "ref_author": ""
+  },
   {
    "url": "https://x.com/AVGO_X_/status/2132672258665832750",
    "time": "2026-12-15 11:00",
@@ -2222,5 +2246,5 @@
    "url": "https://x.com/AVGO_X_/status/2104384578622275763"
   }
  ],
- "updated": "2026-12-15"
+ "updated": "2026-12-16"
 }
