@@ -6,6 +6,13 @@
     <description>Broadcom (NASDAQ: AVGO) 中文每日投资简报</description>
     <language>zh-CN</language>
     <item>
+      <title>AVGO 日报 2026-12-17：周四版：SpaceX 定制芯片传闻、五大客户占收入一半与双首选背书</title>
+      <link>https://avgo.pages.dev/briefs/2026-12-17</link>
+      <guid>https://avgo.pages.dev/briefs/2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0800</pubDate>
+      <description>周三（12/16）收盘 &lt;span class=&quot;num&quot;&gt;$%%PRICE%%&lt;/span&gt;（&lt;span class=&quot;num&quot;&gt;%%CHANGE_PCT%%&lt;/span&gt;），盘中高 &lt;span class=&quot;num&quot;&gt;$368.52&lt;/span&gt;；盘后约 &lt;span class=&quot;num&quot;&gt;$365.00&lt;/span&gt;（&lt;span class=&quot;num&quot;&gt;+1.20%&lt;/span&gt;），SpaceX 芯片消息在盘后发酵。；今日关注：Reuters 称 SpaceX 正与博通合作开发自有 AI 芯片（设计最早 2028 年完成、台积电制造，公司未确认）；10-K 披露五大终端客户占 FY26 净收入 &lt;span class=&quot;num&quot;&gt;50%&lt;/span&gt;（上年 &lt;span class=&quot;num&quot;&gt;40%&lt;/span&gt;）；TrueSource 数据服务新增持续安全能力。；评级：MarketBeat Moderate Buy（&lt;span class=&quot;num&quot;&gt;33&lt;/span&gt; 买入、&lt;span class=&quot;num&quot;&gt;6&lt;/span&gt; 持有），平均目标价 &lt;span class=&quot;num&quot;&gt;$519.17&lt;/span&gt;，按周三收盘隐含约 &lt;span class=&quot;num&quot;&gt;+43.9%&lt;/span&gt;；美银与 Bernstein 均将博通列为 2027 年半导体首选。</description>
+    </item>
+    <item>
       <title>AVGO 日报 2026-12-16：周三版：Bernstein 列为芯片首选、TPU v9 自用传闻与 VMware 漏洞</title>
       <link>https://avgo.pages.dev/briefs/2026-12-16</link>
       <guid>https://avgo.pages.dev/briefs/2026-12-16</guid>
@@ -137,13 +144,6 @@
       <guid>https://avgo.pages.dev/briefs/2026-11-28</guid>
       <pubDate>Sat, 28 Nov 2026 00:00:00 +0800</pubDate>
       <description>周五半日市收盘 &lt;span class=&quot;num&quot;&gt;$%%PRICE%%&lt;/span&gt;（&lt;span class=&quot;num&quot;&gt;%%CHANGE_PCT%%&lt;/span&gt;），收复周三高点与周二高点 &lt;span class=&quot;num&quot;&gt;$309.18&lt;/span&gt;，逼近周一收盘 &lt;span class=&quot;num&quot;&gt;$313.55&lt;/span&gt;；成交量约 &lt;span class=&quot;num&quot;&gt;15.9M&lt;/span&gt; 股（半日市），盘后 &lt;span class=&quot;num&quot;&gt;$311.67&lt;/span&gt;。；五家机构 11 天内连砍目标价（vlsi.kr 11/26）：UBS &lt;span class=&quot;num&quot;&gt;$470→$425&lt;/span&gt; 维持 Buy，新增 BNP Paribas &lt;span class=&quot;num&quot;&gt;$540→$485&lt;/span&gt;（单源）；FY27 EPS 共识仅下调 &lt;span class=&quot;num&quot;&gt;1%&lt;/span&gt;，前瞻 P/E 约 &lt;span class=&quot;num&quot;&gt;17x&lt;/span&gt;、低于 5 年均值 &lt;span class=&quot;num&quot;&gt;24x&lt;/span&gt;——砍的是倍数不是盈利，12/9 财报验证。；ANT 首周收官 &lt;span class=&quot;num&quot;&gt;$91.88&lt;/span&gt;（&lt;span class=&quot;num&quot;&gt;+10.98%&lt;/span&gt;），站上 &lt;span class=&quot;num&quot;&gt;$83&lt;/span&gt; 发行价；博通约 &lt;span class=&quot;num&quot;&gt;$1B&lt;/span&gt; 认购浮盈约 &lt;span class=&quot;num&quot;&gt;+10.7%&lt;/span&gt;；Tepper 的 Appaloosa 在 Q3 已清仓全部 &lt;span class=&quot;num&quot;&gt;15&lt;/span&gt; 万股 AVGO。</description>
-    </item>
-    <item>
-      <title>AVGO 日报 2026-11-27：感恩节休市 · 周三探至 $278 新低后收复 $300，盘后升至 $304</title>
-      <link>https://avgo.pages.dev/briefs/2026-11-27</link>
-      <guid>https://avgo.pages.dev/briefs/2026-11-27</guid>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0800</pubDate>
-      <description>周三收盘 &lt;span class=&quot;num&quot;&gt;$%%PRICE%%&lt;/span&gt;（&lt;span class=&quot;num&quot;&gt;%%CHANGE_PCT%%&lt;/span&gt;），盘中一度跌至 &lt;span class=&quot;num&quot;&gt;$278.00&lt;/span&gt; 创 52 周新低后大幅收复；盘后约 &lt;span class=&quot;num&quot;&gt;$304.00&lt;/span&gt;（&lt;span class=&quot;num&quot;&gt;+1.04%&lt;/span&gt;，Finnhub 19:59 ET）；感恩节周四休市、周五提前收市。；传闻出现新分级：vlsi.kr 11/26 认为 Kuo 说法“方向已确认、规模未证实”，若 2027 年 TPU 总出货约 880 万颗，博通设计量仍可增长；Google 与博通仍未置评，12/9 财报是验证点。；估值端两家同日看多但收窄安全边际：Fool 称低于 $290 是买入区，Seeking Alpha 撰稿人重申 Buy、公允价值 $442→$385；Anthropic 盘后约 $84.26，重回 $83 发行价上方。</description>
     </item>
   </channel>
 </rss>
