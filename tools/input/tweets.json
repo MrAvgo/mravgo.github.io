@@ -2,11 +2,35 @@
  "avatar": "https://pbs.twimg.com/profile_images/2104406849797713921/kwv8bpAK_200x200.jpg",
  "bio": "Keeping an eye on any topics about $AVGO. All comments are for informational purposes only and does not constitute investment advice. DYOR!",
  "followers": 62,
- "following": 138,
+ "following": 139,
  "handle": "AVGO_X_",
  "name": "$AVGO Observer",
  "profile_url": "https://x.com/AVGO_X_",
  "tweets": [
+  {
+   "url": "https://x.com/AVGO_X_/status/2133375282962960602",
+   "time": "2026-12-17 09:34",
+   "type": "quote",
+   "text": "$5m is tiny for Broadcom, so the money isn't the point. Hyperlight works on optical interconnects for moving data inside AI data centers, which is where clusters are heading anyway. Small check, sensible seat to have. Still Moderate Buy. $AVGO",
+   "ref_url": "https://x.com/theinformation/status/2133291157035593927",
+   "ref_author": "@theinformation"
+  },
+  {
+   "url": "https://x.com/AVGO_X_/status/2133373772392751162",
+   "time": "2026-12-17 09:28",
+   "type": "reply",
+   "text": "The peak years matter more than the $72B headline. With five customers already at 50% of FY26 revenue, up from 40%, I'd want to see how much of that $28B/$40B exposure sits with the same names before treating the caps as low-risk.",
+   "ref_url": "https://x.com/PSInvestor/status/2133336382898884653",
+   "ref_author": "@PSInvestor"
+  },
+  {
+   "url": "https://x.com/AVGO_X_/status/2133371717833937112",
+   "time": "2026-12-17 09:20",
+   "type": "original",
+   "text": "路透说 SpaceX 正和博通一起开发自有 AI 芯片，设计最早 2028 年完成、台积电制造，两家都没确认。xAI 若真是第五家客户，博通的定制芯片名单就更全了，但收入要等 2029 年之后。短期看叙事，长期看订单，我还是 Moderate Buy。$AVGO",
+   "ref_url": "",
+   "ref_author": ""
+  },
   {
    "url": "https://x.com/AVGO_X_/status/2133175782088540391",
    "time": "2026-12-16 20:21",
@@ -2262,5 +2286,5 @@
    "url": "https://x.com/AVGO_X_/status/2104384578622275763"
   }
  ],
- "updated": "2026-12-16"
+ "updated": "2026-12-17"
 }
