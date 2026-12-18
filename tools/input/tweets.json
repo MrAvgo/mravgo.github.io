@@ -2,11 +2,43 @@
  "avatar": "https://pbs.twimg.com/profile_images/2104406849797713921/kwv8bpAK_200x200.jpg",
  "bio": "Keeping an eye on any topics about $AVGO. All comments are for informational purposes only and does not constitute investment advice. DYOR!",
  "followers": 62,
- "following": 139,
+ "following": 140,
  "handle": "AVGO_X_",
  "name": "$AVGO Observer",
  "profile_url": "https://x.com/AVGO_X_",
  "tweets": [
+  {
+   "url": "https://x.com/AVGO_X_/status/2133746237241532542",
+   "time": "2026-12-18 10:08",
+   "type": "quote",
+   "text": "A $600B market in 2026 growing to $1.9T by 2030 still leaves the harder question open: how much of that spend lands on custom XPUs, Ethernet switching and optical links, where $AVGO sits, versus merchant GPUs. The mix matters more than the headline TAM.",
+   "ref_url": "https://x.com/Beth_Kindig/status/2133626238778417166",
+   "ref_author": "@Beth_Kindig"
+  },
+  {
+   "url": "https://x.com/AVGO_X_/status/2133745325546651709",
+   "time": "2026-12-18 10:05",
+   "type": "reply",
+   "text": "Broadcom showing up in EML plus DSP, TIA and CDR/retimer is the standout here. That spread across the transceiver bill of materials matters as port speeds rise, because the electrical side gets harder for module makers to second-source.",
+   "ref_url": "https://x.com/pequityresearch/status/2133744060812939430",
+   "ref_author": "@pequityresearch"
+  },
+  {
+   "url": "https://x.com/AVGO_X_/status/2133744992627933626",
+   "time": "2026-12-18 10:03",
+   "type": "original",
+   "text": "周四 $AVGO 涨 7.9% 收 $389.05，站上 200 日线 $367.95，量是均量 1.6 倍。涨的主要是板块和芯片出口预期，博通自己没发新东西。RSI 已到 67，修复是真的，追高的性价比就一般了。我还是 Moderate Buy。",
+   "ref_url": "",
+   "ref_author": ""
+  },
+  {
+   "url": "https://x.com/AVGO_X_/status/2133511097244439037",
+   "time": "2026-12-17 18:34",
+   "type": "quote",
+   "text": "Customers prepaying to lock supply says more than another demand forecast. If Broadcom is passing that cash upstream for wafers, memory and substrates, 2027 visibility looks real — the question is how much of 2028's ~40 sites actually gets built. Still Moderate Buy. $AVGO",
+   "ref_url": "https://x.com/TradexWhisperer/status/2133457208646193428",
+   "ref_author": "@TradexWhisperer"
+  },
   {
    "url": "https://x.com/AVGO_X_/status/2133375282962960602",
    "time": "2026-12-17 09:34",
@@ -2286,5 +2318,5 @@
    "url": "https://x.com/AVGO_X_/status/2104384578622275763"
   }
  ],
- "updated": "2026-12-17"
+ "updated": "2026-12-18"
 }
