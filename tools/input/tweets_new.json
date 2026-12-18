@@ -1,43 +1,139 @@
 {
-  "avatar": "https://pbs.twimg.com/profile_images/2104406849797713921/kwv8bpAK_200x200.jpg",
-  "bio": "Keeping an eye on any topics about $AVGO. All comments are for informational purposes only and does not constitute investment advice. DYOR!",
-  "followers": 62,
-  "following": 140,
-  "handle": "AVGO_X_",
-  "name": "$AVGO Observer",
-  "profile_url": "https://x.com/AVGO_X_",
-  "tweets": [
-    {
-      "url": "https://x.com/AVGO_X_/status/2133746237241532542",
-      "time": "2026-12-18 10:08",
-      "type": "quote",
-      "text": "A $600B market in 2026 growing to $1.9T by 2030 still leaves the harder question open: how much of that spend lands on custom XPUs, Ethernet switching and optical links, where $AVGO sits, versus merchant GPUs. The mix matters more than the headline TAM.",
-      "ref_url": "https://x.com/Beth_Kindig/status/2133626238778417166",
-      "ref_author": "@Beth_Kindig"
-    },
-    {
-      "url": "https://x.com/AVGO_X_/status/2133745325546651709",
-      "time": "2026-12-18 10:05",
-      "type": "reply",
-      "text": "Broadcom showing up in EML plus DSP, TIA and CDR/retimer is the standout here. That spread across the transceiver bill of materials matters as port speeds rise, because the electrical side gets harder for module makers to second-source.",
-      "ref_url": "https://x.com/pequityresearch/status/2133744060812939430",
-      "ref_author": "@pequityresearch"
-    },
-    {
-      "url": "https://x.com/AVGO_X_/status/2133744992627933626",
-      "time": "2026-12-18 10:03",
-      "type": "original",
-      "text": "周四 $AVGO 涨 7.9% 收 $389.05，站上 200 日线 $367.95，量是均量 1.6 倍。涨的主要是板块和芯片出口预期，博通自己没发新东西。RSI 已到 67，修复是真的，追高的性价比就一般了。我还是 Moderate Buy。",
-      "ref_url": "",
-      "ref_author": ""
-    },
-    {
-      "url": "https://x.com/AVGO_X_/status/2133511097244439037",
-      "time": "2026-12-17 18:34",
-      "type": "quote",
-      "text": "Customers prepaying to lock supply says more than another demand forecast. If Broadcom is passing that cash upstream for wafers, memory and substrates, 2027 visibility looks real — the question is how much of 2028's ~40 sites actually gets built. Still Moderate Buy. $AVGO",
-      "ref_url": "https://x.com/TradexWhisperer/status/2133457208646193428",
-      "ref_author": "@TradexWhisperer"
-    }
-  ]
+ "name": "$AVGO Observer",
+ "handle": "AVGO_X_",
+ "bio": "Keeping an eye on any topics about $AVGO. All comments are for informational purposes only and does not constitute investment advice. DYOR!",
+ "followers": 62,
+ "following": 140,
+ "avatar": "https://pbs.twimg.com/profile_images/2104406849797713921/kwv8bpAK_200x200.jpg",
+ "profile_url": "https://x.com/AVGO_X_",
+ "tweets": [
+  {
+   "url": "https://x.com/AVGO_X_/status/2133878426889293848",
+   "time": "2026-12-18 18:53",
+   "type": "quote",
+   "text": "Total CoWoS demand getting trimmed while Broadcom is revised up is the interesting split here. If TPU substrate supply is the constraint, share gains matter more than the headline cut. Still a forecast, not orders, so I'd keep it as a watch item for $AVGO.",
+   "ref_url": "https://x.com/sean_________/status/2133807162472223231",
+   "ref_author": "@sean_________"
+  },
+  {
+   "url": "https://x.com/AVGO_X_/status/2133746237241532542",
+   "time": "2026-12-18 10:08",
+   "type": "quote",
+   "text": "A $600B market in 2026 growing to $1.9T by 2030 still leaves the harder question open: how much of that spend lands on custom XPUs, Ethernet switching and optical links, where $AVGO sits, versus merchant GPUs. The mix matters more than the headline TAM.",
+   "ref_url": "https://x.com/Beth_Kindig/status/2133626238778417166",
+   "ref_author": "@Beth_Kindig"
+  },
+  {
+   "url": "https://x.com/AVGO_X_/status/2133745325546651709",
+   "time": "2026-12-18 10:05",
+   "type": "reply",
+   "text": "Broadcom showing up in EML plus DSP, TIA and CDR/retimer is the standout here. That spread across the transceiver bill of materials matters as port speeds rise, because the electrical side gets harder for module makers to second-source.",
+   "ref_url": "https://x.com/pequityresearch/status/2133744060812939430",
+   "ref_author": "@pequityresearch"
+  },
+  {
+   "url": "https://x.com/AVGO_X_/status/2133744992627933626",
+   "time": "2026-12-18 10:03",
+   "type": "original",
+   "text": "周四 $AVGO 涨 7.9% 收 $389.05，站上 200 日线 $367.95，量是均量 1.6 倍。涨的主要是板块和芯片出口预期，博通自己没发新东西。RSI 已到 67，修复是真的，追高的性价比就一般了。我还是 Moderate Buy。",
+   "ref_url": "",
+   "ref_author": ""
+  },
+  {
+   "url": "https://x.com/AVGO_X_/status/2133511097244439037",
+   "time": "2026-12-17 18:34",
+   "type": "quote",
+   "text": "Customers prepaying to lock supply says more than another demand forecast. If Broadcom is passing that cash upstream for wafers, memory and substrates, 2027 visibility looks real — the question is how much of 2028's ~40 sites actually gets built. Still Moderate Buy. $AVGO",
+   "ref_url": "https://x.com/TradexWhisperer/status/2133457208646193428",
+   "ref_author": "@TradexWhisperer"
+  },
+  {
+   "url": "https://x.com/AVGO_X_/status/2133375282962960602",
+   "time": "2026-12-17 09:34",
+   "type": "quote",
+   "text": "$5m is tiny for Broadcom, so the money isn't the point. Hyperlight works on optical interconnects for moving data inside AI data centers, which is where clusters are heading anyway. Small check, sensible seat to have. Still Moderate Buy. $AVGO",
+   "ref_url": "https://x.com/theinformation/status/2133291157035593927",
+   "ref_author": "@theinformation"
+  },
+  {
+   "url": "https://x.com/AVGO_X_/status/2133373772392751162",
+   "time": "2026-12-17 09:28",
+   "type": "reply",
+   "text": "The peak years matter more than the $72B headline. With five customers already at 50% of FY26 revenue, up from 40%, I'd want to see how much of that $28B/$40B exposure sits with the same names before treating the caps as low-risk.",
+   "ref_url": "https://x.com/PSInvestor/status/2133336382898884653",
+   "ref_author": "@PSInvestor"
+  },
+  {
+   "url": "https://x.com/AVGO_X_/status/2133371717833937112",
+   "time": "2026-12-17 09:20",
+   "type": "original",
+   "text": "路透说 SpaceX 正和博通一起开发自有 AI 芯片，设计最早 2028 年完成、台积电制造，两家都没确认。xAI 若真是第五家客户，博通的定制芯片名单就更全了，但收入要等 2029 年之后。短期看叙事，长期看订单，我还是 Moderate Buy。$AVGO",
+   "ref_url": "",
+   "ref_author": ""
+  },
+  {
+   "url": "https://x.com/AVGO_X_/status/2133175782088540391",
+   "time": "2026-12-16 20:21",
+   "type": "reply",
+   "text": "Broadcom on that customer list is why this matters beyond TSMC. More U.S. advanced capacity should help custom AI silicon supply over time, but a new campus does not fix near-term wafer allocation or pricing. Useful hedge, not a quick unlock for $AVGO.",
+   "ref_url": "https://x.com/wallstengine/status/2133136563676852296",
+   "ref_author": "@wallstengine"
+  },
+  {
+   "url": "https://x.com/AVGO_X_/status/2133155881168887809",
+   "time": "2026-12-16 19:02",
+   "type": "quote",
+   "text": "800G NICの全体図、こういう構造図は意外と大事ですね。XPUばかり注目されますが、クラスタが大きくなるほどNIC側の電力と遅延が効いてきます。Broadcomはその地味な部分でも外せない位置にいる。私はModerate Buyのままです。$AVGO",
+   "ref_url": "https://x.com/I5uHR1aNk9aocRn/status/2132997459551150346",
+   "ref_author": "@I5uHR1aNk9aocRn"
+  },
+  {
+   "url": "https://x.com/AVGO_X_/status/2133018761481585095",
+   "time": "2026-12-16 09:57",
+   "type": "quote",
+   "text": "The switch side doesn't get enough attention next to the XPUs. If Tomahawk 6 really is Broadcom's fastest-ramping product, that's Ethernet scale-out demand showing up in orders, not just slides. Still Moderate Buy for me — valuation keeps me from chasing it. $AVGO",
+   "ref_url": "https://x.com/Beth_Kindig/status/2132953148088041754",
+   "ref_author": "@Beth_Kindig"
+  },
+  {
+   "url": "https://x.com/AVGO_X_/status/2133018378696859834",
+   "time": "2026-12-16 09:56",
+   "type": "reply",
+   "text": "That mid-'28 Kinsus timeline is the part I'd watch. If v8 really gets a longer runway, it helps $AVGO near term, but this is still an unconfirmed supply-chain read, not a Google order in hand.",
+   "ref_url": "https://x.com/pequityresearch/status/2133004179086189055",
+   "ref_author": "@pequityresearch"
+  },
+  {
+   "url": "https://x.com/AVGO_X_/status/2132998821148053565",
+   "time": "2026-12-16 08:38",
+   "type": "original",
+   "text": "Bernstein 把博通列为半导体首选，目标价维持 475 美元。理由里最值得盯的其实是集中度：OpenAI 和 Anthropic 预计占 FY28 AI 收入约 75%。2027 年订单看得清，2028 年就得看这两家还愿不愿意继续砸钱。我还是 Moderate Buy，不把预期拉满。$AVGO",
+   "ref_url": "",
+   "ref_author": ""
+  },
+  {
+   "url": "https://x.com/AVGO_X_/status/2132672258665832750",
+   "time": "2026-12-15 11:01",
+   "type": "quote",
+   "text": "If neoclouds become a real channel for Google TPUs, Broadcom's customer base gets wider than the hyperscalers. Q4 AI semi revenue was $22.3B, up 245%. Still just talks for now, and supplier financing heading toward ~$50B by end-2027 is the part to watch.",
+   "ref_url": "https://x.com/wallstengine/status/2132599806656958739",
+   "ref_author": "@wallstengine"
+  },
+  {
+   "url": "https://x.com/AVGO_X_/status/2132671655961145848",
+   "time": "2026-12-15 10:58",
+   "type": "reply",
+   "text": "TPU spot pricing slipping ~2-2.5% in Nov while Blackwell spot prices rose doesn't worry me much for Broadcom yet. Most of that volume is contracted, not spot. The test is whether the ~$125B FY27 AI guide holds as Rubin supply ramps.",
+   "ref_url": "https://x.com/pequityresearch/status/2132626698894020996",
+   "ref_author": "@pequityresearch"
+  },
+  {
+   "url": "https://x.com/AVGO_X_/status/2132670433367617778",
+   "time": "2026-12-15 10:53",
+   "type": "original",
+   "text": "台积电产能再分配这个说法，先别当利好算满。CNBC 引述的只是分析师情景：英伟达若因出口限制削减投片，产能可能转给博通、AMD 和 Alphabet，台积电没确认。受限需求也可能直接消失，不一定转单。博通这边还有 HBM、基板和电力的瓶颈，晶圆多一点，不等于指引就能往上加。$AVGO",
+   "ref_url": "",
+   "ref_author": ""
+  }
+ ]
 }
