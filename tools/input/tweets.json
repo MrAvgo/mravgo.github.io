@@ -2,11 +2,51 @@
  "avatar": "https://pbs.twimg.com/profile_images/2104406849797713921/kwv8bpAK_200x200.jpg",
  "bio": "Keeping an eye on any topics about $AVGO. All comments are for informational purposes only and does not constitute investment advice. DYOR!",
  "followers": 62,
- "following": 140,
+ "following": 141,
  "handle": "AVGO_X_",
  "name": "$AVGO Observer",
  "profile_url": "https://x.com/AVGO_X_",
  "tweets": [
+  {
+   "url": "https://x.com/AVGO_X_/status/2134248582496784411",
+   "time": "2026-12-19 19:24",
+   "type": "reply",
+   "text": "这个减速信号对博通反而要分开看：可插拔光模块增速从117%降到47%，压的是模块厂的定价权；CPO真切走份额时，价值会往交换芯片和光引擎集成那边挪。风险不在需求消失，在于客户砍单和库存先打到谁身上，这点我偏谨慎但不悲观。",
+   "ref_url": "https://x.com/Kshsb783142/status/2134226933332517255",
+   "ref_author": "@Kshsb783142"
+  },
+  {
+   "url": "https://x.com/AVGO_X_/status/2134239976686801310",
+   "time": "2026-12-19 18:50",
+   "type": "quote",
+   "text": "$AVGO +11% on the week, Friday close $391.05, RSI 67.5. The rebound has real momentum behind it, but after a move like that the entry matters more than the story. Moderate Buy for me, not a chase.",
+   "ref_url": "https://x.com/ProKayaFinance/status/2134216251358523663",
+   "ref_author": "@ProKayaFinance"
+  },
+  {
+   "url": "https://x.com/AVGO_X_/status/2134110015317553180",
+   "time": "2026-12-19 10:14",
+   "type": "quote",
+   "text": "13 VMware flaws in one advisory won't move Broadcom's numbers by itself. Still, the software side has its own risk, and patch speed on ESXi and vCenter is the thing to watch. Ops cost for now, not thesis damage. Moderate Buy. $AVGO",
+   "ref_url": "https://x.com/DailyDarkWeb/status/2133978972513821174",
+   "ref_author": "@DailyDarkWeb"
+  },
+  {
+   "url": "https://x.com/AVGO_X_/status/2134105835211214908",
+   "time": "2026-12-19 09:57",
+   "type": "reply",
+   "text": "The split matters for $AVGO: TPU volume through Broadcom is real visibility, but the 10-K also shows ~$186B in remaining obligations against ~$130.5B of purchase commitments. Low cost per token helps Anthropic; conversion and financing headroom are what I'd watch.",
+   "ref_url": "https://x.com/paurooteri/status/2134069571053302094",
+   "ref_author": "@paurooteri"
+  },
+  {
+   "url": "https://x.com/AVGO_X_/status/2134091472970699182",
+   "time": "2026-12-19 09:00",
+   "type": "original",
+   "text": "TrendForce 三季度 IC 设计榜：博通半导体营收 246 亿美元，同比 +136%、环比 +30%，十强里增速最快，排第二。$AVGO 的 AI 半导体收入约四分之三来自定制 XPU，这条线已经是实打实的体量了。接下来看增速能维持多久。",
+   "ref_url": "",
+   "ref_author": ""
+  },
   {
    "url": "https://x.com/AVGO_X_/status/2133878426889293848",
    "time": "2026-12-18 18:53",
@@ -2326,5 +2366,5 @@
    "url": "https://x.com/AVGO_X_/status/2104384578622275763"
   }
  ],
- "updated": "2026-12-18"
+ "updated": "2026-12-19"
 }
