@@ -47,15 +47,6 @@ def fetch_daily():
     # （2026-11-30 晚仍只到 11/25，漏了 11/27 半日市），CNBC 只补最新一根，
     # 会导致涨跌幅按隔日计算（当日误算 +7.8% 而非 +3.83%）、均线/RSI 也缺一根
     # K 线。改用 Yahoo Chart API（免 key）填补 Nasdaq 末尾与 CNBC 最新 bar 之间的缺口。
-    url = ("https://api.nasdaq.com/api/quote/AVGO/historical"
-           "?assetclass=stocks&fromdate=2024-01-01&limit=9999")
-    headers = dict(UA)
-    headers["Accept"] = "application/json"
-    req = urllib.request.Request(url, headers=headers)
-    with urllib.request.urlopen(req, timeout=30) as resp:
-        payload = json.loads(resp.read().decode())
-    rows_raw = payload["data"]["tradesTable"]["rows"]
-
     def num(v):
         if not v or v == "N/A":
             return None
@@ -65,23 +56,54 @@ def fetch_daily():
             return None
 
     rows = []
-    for r in rows_raw:
-        px = num(r.get("close"))
-        if px is None:
-            continue
-        m = re.fullmatch(r"(\d{2})/(\d{2})/(\d{4})", (r.get("date") or "").strip())
-        if not m:
-            continue
-        vol = num(r.get("volume"))
-        rows.append({
-            "date": "%s-%s-%s" % (m.group(3), m.group(1), m.group(2)),
-            "open": num(r.get("open")), "high": num(r.get("high")),
-            "low": num(r.get("low")), "close": px,
-            "volume": int(vol) if vol else 0,
-        })
+    try:
+        url = ("https://api.nasdaq.com/api/quote/AVGO/historical"
+               "?assetclass=stocks&fromdate=2024-01-01&limit=9999")
+        headers = dict(UA)
+        headers["Accept"] = "application/json"
+        req = urllib.request.Request(url, headers=headers)
+        with urllib.request.urlopen(req, timeout=30) as resp:
+            payload = json.loads(resp.read().decode())
+        rows_raw = payload["data"]["tradesTable"]["rows"]
+        for r in rows_raw:
+            px = num(r.get("close"))
+            if px is None:
+                continue
+            m = re.fullmatch(r"(\d{2})/(\d{2})/(\d{4})", (r.get("date") or "").strip())
+            if not m:
+                continue
+            vol = num(r.get("volume"))
+            rows.append({
+                "date": "%s-%s-%s" % (m.group(3), m.group(1), m.group(2)),
+                "open": num(r.get("open")), "high": num(r.get("high")),
+                "low": num(r.get("low")), "close": px,
+                "volume": int(vol) if vol else 0,
+            })
+    except Exception as e:
+        # Nasdaq 接口挂起/超时时（2026-12-19 实测直连与隧道出口均无响应），
+        # 回退 Yahoo Chart API 两年日线；收盘价须与 CNBC/Finnhub 交叉核对后使用。
+        print("Nasdaq 日线拉取失败（%s），回退 Yahoo Chart API…" % e)
+        rows = []
+        yurl = ("https://query1.finance.yahoo.com/v8/finance/chart/AVGO"
+                "?range=2y&interval=1d")
+        yreq = urllib.request.Request(yurl, headers=UA)
+        with urllib.request.urlopen(yreq, timeout=30) as yresp:
+            y = json.loads(yresp.read().decode())["chart"]["result"][0]
+        yq = y["indicators"]["quote"][0]
+        for i, ts in enumerate(y["timestamp"]):
+            if yq["close"][i] is None:
+                continue
+            d = datetime.datetime.fromtimestamp(
+                ts, datetime.timezone.utc).date().isoformat()
+            rows.append({
+                "date": d,
+                "open": yq["open"][i], "high": yq["high"][i],
+                "low": yq["low"][i], "close": yq["close"][i],
+                "volume": int(yq["volume"][i] or 0),
+            })
     rows.sort(key=lambda r: r["date"])
     if not rows:
-        raise RuntimeError("Nasdaq 未返回 AVGO 日线数据")
+        raise RuntimeError("未返回 AVGO 日线数据")
 
     # 补最新一根 K 线（先算出 qbar，暂不追加，等缺口填补后再接在末尾）
     qbar = None

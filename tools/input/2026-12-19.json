@@ -1,0 +1,112 @@
+{
+ "archive_title": "周六版：放量守住涨幅、10-K 承诺全景与美光阴影",
+ "key_points": [
+  "周五（12/18）收盘 <span class=\"num\">$%%PRICE%%</span>（<span class=\"num\">%%CHANGE_PCT%%</span>），盘中低探 <span class=\"num\">$381.96</span> 后收复，成交量约 <span class=\"num\">98.1M</span> 股、约为三个月均量三倍；盘后约 <span class=\"num\">$390.68</span>（<span class=\"num\">-0.10%</span>）。",
+  "今日关注：12/16 提交的 FY26 年报（10-K）细项被集中解读——剩余履约义务约 <span class=\"num\">$186B</span>、采购承诺约 <span class=\"num\">$130.5B</span>、两项 AI 机架残值担保上限合计 <span class=\"num\">$72B</span>；美光 record 业绩后指引被市场挑剔，周五跌 <span class=\"num\">6.21%</span>，博通逆势收涨。",
+  "评级：MarketBeat Moderate Buy（<span class=\"num\">33</span> 买入、<span class=\"num\">6</span> 持有），平均目标价 <span class=\"num\">$519.17</span>，按周五收盘隐含约 <span class=\"num\">+32.8%</span>；本周无新的目标价调整，富国银行首选背书仍是最新变动。",
+  "社交热议：Facebook 与 Threads 以突破回踩、收盘更新和「距高点仍两成」为主线，情绪偏多但开始谈回踩确认。"
+ ],
+ "rating": "Moderate Buy",
+ "rating_class": "up",
+ "ref_links": [
+  {
+   "title": "Finnhub：AVGO 行情数据",
+   "url": "https://finnhub.io/?q=%22AVGO%22"
+  },
+  {
+   "title": "Motley Fool：周五 AVGO 无视 SpaceX 否认与美光抛售",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-broadcom-stock-shrugs-off-elon-musk-s-spacex-denial-and-micron-s-earnings-sell-off/"
+  },
+  {
+   "title": "VLSI Korea：博通 10-K 的 RPO、采购承诺与客户集中度",
+   "url": "https://www.vlsi.kr/en/broadcom-10k-rpo-purchase-commitments-en/"
+  },
+  {
+   "title": "AInvest：博通 720 亿美元担保上限解读",
+   "url": "https://www.ainvest.com/news/broadcoms-capex-is-set-to-rise-watch-the-72-billion-in-guarantees-instead-2612/"
+  },
+  {
+   "title": "MarketBeat：AVGO 分析师评级与目标价",
+   "url": "https://www.marketbeat.com/stocks/NASDAQ/AVGO/forecast/?AccountID=15406347&utm_source=newsletter&utm_medium=email&utm_campaign=newsletterclick"
+  },
+  {
+   "title": "美光投资者关系：FY27 Q1 财报电话会讲稿",
+   "url": "https://investors.micron.com/files/doc_financials/2027/q1/Q1FY27-Prepared-Remarks.pdf"
+  },
+  {
+   "title": "Five Nines：VMware 13 个漏洞修复与 vCenter 更新",
+   "url": "https://www.thefivenines.com/security/broadcom-patches-13-vmware-flaws-three-allow-host-code-execution"
+  },
+  {
+   "title": "Facebook · Ocious Wagner：AVGO 突破回踩",
+   "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0dUR6Bw7zNTfiDHRfkPKdfGz36rG6KGxqJBASJYzs8Rz3sWXfnuW3ZVqKUwi4yJ6kl&id=61550976211022"
+  },
+  {
+   "title": "Threads · Stock on Tap：AI 基础设施四股对比",
+   "url": "https://www.threads.com/@stock.on.tap/post/DhEisrGn9Ea"
+  },
+  {
+   "title": "Facebook · Stas Talks Stocks：AVGO 行情截图帖",
+   "url": "https://www.facebook.com/StasTalksStocks/posts/pfbid0Te1doQ97VueZeyoMVxUD18iYwVVJ53zmh7BGL9MBu9ev8oM7FbNRDWRz3nrvZi5Pl"
+  }
+ ],
+ "sections": [
+  {
+   "items": [
+    "周五（12/18）：收盘 <span class=\"num\">$%%PRICE%%</span>（<span class=\"num\">%%CHANGE_PCT%%</span>，+<span class=\"num\">$2.00</span>），前收 <span class=\"num\">$389.05</span>；开 <span class=\"num\">$385.59</span>、高 <span class=\"num\">$395.00</span>、低 <span class=\"num\">$381.96</span>，早盘一度跌约 <span class=\"num\">1.6%</span> 后收复失地；成交量约 <span class=\"num\">98.1M</span> 股，约为三个月平均量 <span class=\"num\">29M</span> 股的三倍多（Motley Fool）；盘后 Finnhub 报约 <span class=\"num\">$390.68</span>（<span class=\"num\">-0.10%</span>，12/18 18:54 ET）；市值约 <span class=\"num\">$1.87T</span>；52 周区间 <span class=\"num\">$278.00–$495.00</span>，距高点低约 <span class=\"num\">21.0%</span>；近 5 个交易日约 <span class=\"num\">+21.2%</span>、年初至今约 <span class=\"num\">+13.0%</span>（Finnhub）。",
+    "大盘背景：周五标普500 涨约 <span class=\"num\">1.5%</span>、纳指涨 <span class=\"num\">1.92%</span>（Motley Fool）；美光财报后周五跌 <span class=\"num\">6.21%</span>，博通在板块分化中收涨，涨幅小于大盘但守住了周四的大涨成果。",
+    "事件提醒：季度股息 <span class=\"num\">$0.72</span>/股，登记日与除息日均为 12/21（下周一），12/31 派发；回购授权至 2027 年 12 月 31 日、至多 <span class=\"num\">$20B</span>；下次财报（Q1 FY27）预计 2027 年 3 月 3 日盘后（多家报道口径，公司正式日期以公告为准）。"
+   ],
+   "title": "📰 行情速览"
+  },
+  {
+   "items": [
+    "年报细项把「增长的代价」量化了：订单侧的剩余履约义务与供给侧的采购承诺、机架担保、客户贷款同时放大，博通已不只是卖芯片，而是在为客户的 AI 基础设施融资结构兜底；这些多为或有/分期义务而非当期债务，但意味着未来两年的兑现容错率变小，客户融资或部署节奏一旦放缓，承诺不会同步消失。 <span class=\"tag bear\">看空</span>",
+    "同一组数字的另一面是可见度：不可撤销合同的体量约为 FY26 收入的 1.75 倍，且约三成半预计在未来 12 个月确认，为 2027 财年 AI 收入指引提供了合同层面的支撑，而非仅靠口头需求。 <span class=\"tag bull\">看多</span>",
+    "美光的 record 业绩换来股价下跌，说明市场对 AI 链的定价已从「需求真不真」切换到「指引够不够陡」；博通周五能在美光阴影下收涨，靠的是自身指引刚上调不久，但同样的挑剔标准会在 3 月财报时轮到博通。 <span class=\"tag flat\">中性</span>",
+    "VMware 安全公告连发两则、其中一则补丁仍待推出，软件侧短期是运营与声誉成本而非收入事件；只要无在野利用扩大，估值影响有限，但会持续消耗管理层注意力。 <span class=\"tag flat\">中性</span>"
+   ],
+   "title": "🏢 基本面"
+  },
+  {
+   "items": [
+    "MarketBeat 综合（12/18 核验）：Moderate Buy，<span class=\"num\">39</span> 家覆盖（买入 <span class=\"num\">33</span> 家、持有 <span class=\"num\">6</span> 家、卖出 <span class=\"num\">0</span> 家），平均目标价 <span class=\"num\">$519.17</span>，区间 <span class=\"num\">$350–$715</span>；按周五收盘计隐含约 <span class=\"num\">+32.8%</span>。",
+    "本周变动：无新的目标价调整见报；最近的变动仍是富国银行 12/17 将博通列入 2027 年芯片首选（目标价 <span class=\"num\">$475</span>、Overweight，隐含约 <span class=\"num\">+21.5%</span>），以及 12/10 财报次日的集中调整（Baird 上调至 <span class=\"num\">$690</span>、摩根大通上调至 <span class=\"num\">$600</span>，多家下调但维持买入）。",
+    "<details class=\"more\"><summary>其他口径…</summary><ul><li>TipRanks 口径：Strong Buy（27 买入、2 持有），平均目标价 <span class=\"num\">$487.89</span>，隐含约 <span class=\"num\">+24.8%</span>。</li><li>price-target.com 口径：22 家机构目标价中位数 <span class=\"num\">$473</span>，区间 <span class=\"num\">$350–$690</span>。</li><li>StockAnalysis/S&amp;P Global 口径：51 家 Strong Buy 共识，平均目标价 <span class=\"num\">$502.07</span>。</li></ul></details>"
+   ],
+   "title": "🎯 分析师评级"
+  },
+  {
+   "items": [
+    "趋势：周五收盘 <span class=\"num\">$%%PRICE%%</span>（<span class=\"num\">%%CHANGE_PCT%%</span>），继续运行在短期均线 <span class=\"num\">%%MA20%%</span>、中期均线 <span class=\"num\">%%MA50%%</span> 与长期均线 <span class=\"num\">%%MA200%%</span> 之上；早盘回踩后收复，属于大涨后的高位换手而非趋势破坏。",
+    "动量：RSI（14）<span class=\"num\">%%RSI%%</span>，偏强但未进入极端超买；周五成交量约 <span class=\"num\">98.1M</span> 股、约为三个月均量三倍多，放量小涨说明多空在高位激烈换手，近 5 日累计涨幅已逾两成，追高性价比继续下降。",
+    "关键位：上方阻力先看周五高点 <span class=\"num\">$395.00</span>，再上是 <span class=\"num\">$400</span> 整数关口；下方支撑先看周五低点 <span class=\"num\">$381.96</span>，再下是周四低点 <span class=\"num\">$368.00</span> 与周三收盘 <span class=\"num\">$360.68</span>。",
+    "下周观察：周一（12/21）除息日股价将机械下调股息金额，看盘时勿误读为下跌；若守住 <span class=\"num\">$381.96</span> 并突破 <span class=\"num\">$395.00</span>，修复行情延续；若放量跌破 <span class=\"num\">$368.00</span>，需防获利了结升级。"
+   ],
+   "title": "📊 技术面"
+  },
+  {
+   "items": [
+    "Facebook · Ocious Wagner（12/19 01:48 北京时间）—— 称 AVGO 突破后回踩、延续形态仍在，并提及看涨均线交叉预期。 <span class=\"tag bull\">看多</span> <a href=\"https://www.facebook.com/permalink.php?story_fbid=pfbid0dUR6Bw7zNTfiDHRfkPKdfGz36rG6KGxqJBASJYzs8Rz3sWXfnuW3ZVqKUwi4yJ6kl&id=61550976211022\">原文</a>",
+    "Facebook · Ahmed Kareem（12/19 06:07 北京时间）—— 发布 AVGO 收盘更新图：收 <span class=\"num\">$391.05</span>、涨 <span class=\"num\">0.51%</span>，并附盘后价格。 <span class=\"tag flat\">中性</span> <a href=\"https://www.facebook.com/ahmed.kareem.73/posts/pfbid02Ka3b1kCg15uFtQHjoAehLy3zcyTHxr2Ek4oxA47Sk7JqdK3CdvvAYjeoMkKuJsugl\">原文</a>",
+    "Facebook · Juan Valenciano（12/19 02:56 北京时间）—— 视频复盘称 AVGO 已自 11 月低点反弹约 <span class=\"num\">34%</span>。 <span class=\"tag bull\">看多</span> <a href=\"https://www.facebook.com/reel/2043058793738912/\">原文</a>",
+    "Threads · Stock on Tap（@stock.on.tap，12/18 09:10 北京时间，韩语帖）—— 以板块与 ETF 视角对比四只 AI 基础设施股，指出 AVGO 仍低于 52 周高点约 <span class=\"num\">21.1%</span>。 <span class=\"tag flat\">中性</span> <a href=\"https://www.threads.com/@stock.on.tap/post/DhEisrGn9Ea\">原文</a>",
+    "Threads · The Edge Research（@theedgeresearch，12/18 06:27 北京时间）—— 发布 AVGO 六个月日线技术图（含均线与 RSI）。 <span class=\"tag flat\">中性</span> <a href=\"https://www.threads.com/@theedgeresearch/post/DhEP-uSDJO8\">原文</a>",
+    "<details class=\"more\"><summary>更多平台…</summary><ul><li>Facebook · Stas Talks Stocks（12/18 11:03 北京时间）—— 发布 AVGO 行情截图帖，互动量为本期最高（约 270 赞、100 评论）。 <span class=\"tag flat\">中性</span> <a href=\"https://www.facebook.com/StasTalksStocks/posts/pfbid0Te1doQ97VueZeyoMVxUD18iYwVVJ53zmh7BGL9MBu9ev8oM7FbNRDWRz3nrvZi5Pl\">原文</a></li><li>Facebook · CervKnowledge（12/18 19:52 北京时间）—— 盘点 AVGO 上市以来各年涨幅，2024 年约 <span class=\"num\">+108%</span>、2023 年约 <span class=\"num\">+100%</span> 居前。 <span class=\"tag bull\">看多</span> <a href=\"https://www.facebook.com/permalink.php?story_fbid=pfbid02A5dHgJLZ25pcjTwmSYuqrFpYLxQuWsNEoy8PMGpkzVDwyWooi6kdRdXASS5vhfUTl&id=61565058867812\">原文</a></li></ul></details>",
+    "本期 X、Reddit、StockTwits 暂无可验证新帖收录。"
+   ],
+   "title": "💬 社交平台头条"
+  },
+  {
+   "items": [
+    "FY26 年报（10-K，12/16 提交）细项被集中解读（VLSI Korea、AInvest、FourWeekMBA 等 12/17–18 分析）：截至 11/1，剩余履约义务约 1,860 亿美元（不可撤销多年期合同固定金额，约 35% 预计未来 12 个月确认，公司注明该指标不代表未来收入）；无条件采购承诺约 1,305 亿美元，其中 FY28 占约 965 亿美元；两项 AI 机架残值担保上限分别为 430 亿美元（10 月安排，年末尚无机架部署、敞口为零，预计 FY28 Q2 峰值约 400 亿美元）与 290 亿美元（6 月安排，年末敞口 15 亿美元，预计 FY27 Q3 峰值约 280 亿美元）；另有至多 157 亿美元客户机架贷款承诺（年末未提取）。客户集中度方面，单一分销商占 FY26 收入 49%（上年 32%），单一客户占应收账款 68%（上年 44%）。",
+    "美光财报后被市场挑剔（美光 12/17 盘后发布、12/18 市场反应，Motley Fool）：FY27 Q1 收入约 636 亿美元、同比增约 366% 创纪录，HBM 2027 年产能已售罄且 2027–28 年供需仍紧；但下季指引被部分投资者视为不够陡，美光周五跌 6.21%。对博通的直接牵涉在于 HBM 与内存成本——博通此前已提示内存用量推高 XPU 成本、毛利率承压。",
+    "VMware 再发安全公告（博通 VMSA-2026-0013，12/17 发布、12/18 更新，Five Nines、Brandefense 报道）：涉及 Kubernetes 组件漏洞 CVE-2026-126533（CVSS 9.9），影响 Cloud Foundation、vSphere Supervisor 等，各产品行补丁均待推出、已给出临时缓解措施；同日 VMSA-2026-0012 更新为 .1 版，补上 vCenter 9.0.x 修复版本。博通未报告已知在野利用。",
+    "产品线无新发布：过去 48 小时定制 XPU/TPU、Tomahawk/Jericho、Thor、PCIe switch 与 retimer、光 DSP 与 CPO 等产品线无新公告；陈福阳「五家前沿客户中 XPU 快速抢占通用 GPU 份额」为 12/9 财报电话会原话在 12/18 的再传播（Motley Fool），非新表态。基板厂盯线今日无实质进展。"
+   ],
+   "title": "👀 今日关注"
+  }
+ ],
+ "sources_extra": "新闻来源：Finnhub、Motley Fool、VLSI Korea、AInvest、FourWeekMBA、MarketBeat、TipRanks、美光投资者关系、Five Nines、Brandefense（均 2026-12-18 至 12-19 核验）；社交帖子：Facebook、Threads（2026-12-18 至 12-19，social.search 核验）；基板厂盯线 2026-12-19 收件箱无待处理条目，用户标记新闻收件箱为空。",
+ "target_avg": "$519.17"
+}
