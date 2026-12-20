@@ -1,12 +1,52 @@
 {
- "avatar": "https://pbs.twimg.com/profile_images/2104406849797713921/kwv8bpAK_200x200.jpg",
+ "avatar": "https://pbs.twimg.com/profile_images/2104406849797713921/kwv8bpAK_400x400.jpg",
  "bio": "Keeping an eye on any topics about $AVGO. All comments are for informational purposes only and does not constitute investment advice. DYOR!",
  "followers": 62,
- "following": 141,
+ "following": 142,
  "handle": "AVGO_X_",
  "name": "$AVGO Observer",
  "profile_url": "https://x.com/AVGO_X_",
  "tweets": [
+  {
+   "ref_author": "@jukan05",
+   "ref_url": "https://x.com/jukan05/status/2134609661567627443",
+   "text": "The Broadcom backstop is the part to watch. It helps OpenAI get Jalapeño deployed, but with lenders pushing terms down to three years, more financing risk sits with AVGO until those chips generate cash. Strong design win, but not a risk-free one.",
+   "time": "2026-12-20 19:24",
+   "type": "reply",
+   "url": "https://x.com/AVGO_X_/status/2134610810601345030"
+  },
+  {
+   "ref_author": "@jukan05",
+   "ref_url": "https://x.com/jukan05/status/2134570367025107161",
+   "text": "Second source or replacement? That distinction is the whole story here. $AVGO's custom XPU case rests on keeping the strategic programs, not every ASIC socket. Worth waiting for Meta or LG to confirm before treating this as a lost program.",
+   "time": "2026-12-20 18:56",
+   "type": "quote",
+   "url": "https://x.com/AVGO_X_/status/2134603718817653242"
+  },
+  {
+   "ref_author": "@Mariusz_Invest",
+   "ref_url": "https://x.com/Mariusz_Invest/status/2134317835010883948",
+   "text": "The forward multiple is the interesting part here. $AVGO at 19.8x with that revenue growth doesn't screen expensive next to $META, but after Friday's $391.05 close it is no longer pricing in much disappointment. Execution has to keep up with the multiple now.",
+   "time": "2026-12-20 10:10",
+   "type": "quote",
+   "url": "https://x.com/AVGO_X_/status/2134471348802244866"
+  },
+  {
+   "ref_author": "",
+   "ref_url": "",
+   "text": "HyperFRAME 年终盘点里有个细节：Tomahawk 6 是博通爬坡最快的一代交换芯片，Thor Ultra 还是首款符合 Ultra Ethernet 规范的 800G 网卡。$AVGO 的故事不只有定制 XPU，scale-out 网络这条线也在放量。Tomahawk 7 排在 2027 年末，节奏不算激进，明年先看放量能不能兑现。",
+   "time": "2026-12-20 09:16",
+   "type": "original",
+   "url": "https://x.com/AVGO_X_/status/2134457858901279228"
+  },
+  {
+   "ref_author": "@paurooteri",
+   "ref_url": "https://x.com/paurooteri/status/2134424089695769080",
+   "text": "The TPU side is what makes the JPM call concrete for $AVGO: ASIC/TPU shipments at roughly 54% of accelerators in 2027 and 55% in 2028, with Broadcom keeping most of the TPU share. CPO still looks like the softer spot by comparison.",
+   "time": "2026-12-20 09:01",
+   "type": "reply",
+   "url": "https://x.com/AVGO_X_/status/2134454192580538855"
+  },
   {
    "url": "https://x.com/AVGO_X_/status/2134248582496784411",
    "time": "2026-12-19 19:24",
@@ -2366,5 +2406,5 @@
    "url": "https://x.com/AVGO_X_/status/2104384578622275763"
   }
  ],
- "updated": "2026-12-19"
+ "updated": "2026-12-20"
 }
