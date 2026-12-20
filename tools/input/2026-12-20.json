@@ -1,0 +1,112 @@
+{
+ "archive_title": "周日版：摩根大通列入 2027 首选、周一除息与 CPO 客户之问",
+ "key_points": [
+  "周末休市，最新收盘仍为周五（12/18）<span class=\"num\">$%%PRICE%%</span>（<span class=\"num\">%%CHANGE_PCT%%</span>），全周涨约 <span class=\"num\">11.47%</span>；周一（12/21）除息 <span class=\"num\">$0.72</span>/股，圣诞周交易时间缩短。",
+  "今日关注：摩根大通 12/19 将博通列入 2027 年半导体首选，判断 AI ASIC/TPU 出货量 2027–28 年超越 GPU、博通守住 TPU 多数份额；联合创始人 Samueli 关联实体 12/14 按预设计划减持约 <span class=\"num\">2.5</span> 亿美元。",
+  "产品盘点：HyperFRAME 年终回顾称 Tomahawk 6 爬坡快于以往任何一代，但博通 2026 年未公布 CPO 量产客户，英伟达已公布六家——光互连是明年要补的短板。",
+  "评级：MarketBeat Moderate Buy（<span class=\"num\">33</span> 买入、<span class=\"num\">6</span> 持有），平均目标价 <span class=\"num\">$519.17</span>，隐含约 <span class=\"num\">+32.8%</span>；本周无目标价调整，首选名单背书接连落地。",
+  "社交热议：Instagram 与 Facebook 以「涨两成后还看多」、期权大单和周度反弹复盘为主，情绪偏多。"
+ ],
+ "rating": "Moderate Buy",
+ "rating_class": "up",
+ "target_avg": "$519.17",
+ "ref_links": [
+  {
+   "title": "Finnhub：AVGO 行情数据",
+   "url": "https://finnhub.io/?q=%22AVGO%22"
+  },
+  {
+   "title": "Seeking Alpha：摩根大通 2027 半导体首选含博通",
+   "url": "https://seekingalpha.com/news/4684733-broadcom-texas-instruments-stand-out-as-top-semiconductor-stocks-for-2027-jpm"
+  },
+  {
+   "title": "Chip Dispatch：摩根大通 2027 首选名单解读",
+   "url": "https://chipdispatch.com/articles/j-p-morgan-names-broadcom-and-ti-its-top-semiconductor-picks"
+  },
+  {
+   "title": "HyperFRAME：Broadcom 2026 年终回顾",
+   "url": "https://hyperframeresearch.com/research-notes/broadcom-year-in-review-2026/"
+  },
+  {
+   "title": "Trend and Ticker：Samueli 关联实体 12/14 减持",
+   "url": "https://trendandticker.com/news/markets/semiconductors/2026-12-18/broadcom-avgo-samueli-sells-250-million-fourth-sale"
+  },
+  {
+   "title": "Motley Fool：距高点跌 28%，2027 年还买吗",
+   "url": "https://www.Fool.Com/investing/2026/12/19/broadcom-is-down-28-from-its-high-is-it-a-buy-for-2027/"
+  },
+  {
+   "title": "MarketBeat：AVGO 分析师评级与目标价",
+   "url": "https://www.marketbeat.com/stocks/NASDAQ/AVGO/forecast/?AccountID=15406347&utm_source=newsletter&utm_medium=email&utm_campaign=newsletterclick"
+  },
+  {
+   "title": "DropsTab：周一除息与圣诞周安排",
+   "url": "https://news.dropstab.com/aggregator/pcetiqvv-broadcom-stock-at-usd391-goes-ex-dividend-monday-the-usd0-72"
+  },
+  {
+   "title": "Instagram · stockswkev：涨 20% 后仍看多",
+   "url": "https://www.instagram.com/reel/DhHYKGYRa_g/"
+  },
+  {
+   "title": "Instagram · Cheddar Flow：AVGO 期权大单",
+   "url": "https://www.instagram.com/reel/DhJTHMwy7xR/"
+  }
+ ],
+ "sections": [
+  {
+   "title": "📰 行情速览",
+   "items": [
+    "周末休市，最新交易日为周五（12/18）：收盘 <span class=\"num\">$%%PRICE%%</span>（<span class=\"num\">%%CHANGE_PCT%%</span>，+<span class=\"num\">$2.00</span>），开 <span class=\"num\">$385.59</span>、高 <span class=\"num\">$395.00</span>、低 <span class=\"num\">$381.96</span>；成交量约 <span class=\"num\">100.3M</span> 股，约为三个月均量三倍；盘后最新报约 <span class=\"num\">$390.81</span>（<span class=\"num\">-0.06%</span>，Finnhub）；市值约 <span class=\"num\">$1.86T</span>；52 周区间 <span class=\"num\">$278.00–$495.00</span>，距高点低约 <span class=\"num\">21.0%</span>；全周涨约 <span class=\"num\">11.47%</span>、年初至今约 <span class=\"num\">+13.0%</span>（Finnhub、Longbridge 周度复盘）。",
+    "事件提醒：季度股息 <span class=\"num\">$0.72</span>/股（由 <span class=\"num\">$0.65</span> 上调），登记日与除息日均为周一 12/21，12/31 派发，按周五收盘计股息率约 <span class=\"num\">0.74%</span>；圣诞周缩短：周四（12/24）美股提前至 13:00 ET 收盘、周五休市（Nasdaq 日程，DropsTab 12/19）；下次财报（Q1 FY27）预计 2027 年 3 月初盘后，公司正式日期以公告为准。"
+   ]
+  },
+  {
+   "title": "🏢 基本面",
+   "items": [
+    "摩根大通的首选逻辑把争论点从「2027 年需求」推进到「份额归谁」：若 ASIC/TPU 出货量如其所判在 2027 年越过 GPU，博通守住 TPU 多数份额就是收入可见度的核心变量，这与管理层「五家前沿客户中 XPU 抢占 GPU 份额」的说法互相印证，但仍属卖方判断、非订单披露。 <span class=\"tag bull\">看多</span>",
+    "首选背书一周内三连（富国银行、Cantor、摩根大通）说明卖方共识在向「2027 年基本面完好、2028 年才是分歧」收敛；Cantor 称股价已计入 2028 年盈利跌三成多的情形，意味着下行保护来自估值而非基本面确认，3 月财报仍是硬检验。 <span class=\"tag flat\">中性</span>",
+    "Samueli 关联实体的减持是 2025 年 12 月就定下的预设计划、且与 9 月同规模执行，信号含量低；但金额在当周内部人卖出中居首，短线容易被市场放大解读，尤其在股价一周涨逾一成之后。 <span class=\"tag flat\">中性</span>",
+    "CPO 是产品组合里唯一被点名的相对短板：交换芯片与定制 XPU 都有量产客户背书，光互连却停留在出货第三代产品、未公布量产客户；2027 年若英伟达 CPO 客户先放量，博通在 scale-up 互连的话语权会被侵蚀。 <span class=\"tag bear\">看空</span>"
+   ]
+  },
+  {
+   "title": "🎯 分析师评级",
+   "items": [
+    "MarketBeat 综合（12/19 核验）：Moderate Buy，<span class=\"num\">39</span> 家覆盖（买入 <span class=\"num\">33</span> 家、持有 <span class=\"num\">6</span> 家、卖出 <span class=\"num\">0</span> 家），平均目标价 <span class=\"num\">$519.17</span>，区间 <span class=\"num\">$350–$715</span>；按周五收盘计隐含约 <span class=\"num\">+32.8%</span>。",
+    "本周变动：无新的目标价调整（MarketBeat 最近变动仍为 12/10 财报次日的集中调整）；新增的是首选名单背书——摩根大通 12/19 列入 2027 年半导体首选（其目标价 <span class=\"num\">$600</span>、Overweight，12/10 上调），此前富国银行 12/17 列入芯片首选（目标价 <span class=\"num\">$475</span>）、Cantor Fitzgerald 12/16 列入 2027 年首选（目标价 <span class=\"num\">$600</span>，12/10 重申）。",
+    "<details class=\"more\"><summary>其他口径…</summary><ul><li>Longbridge/S&amp;P Global 口径（12/18）：53 家机构，40 买入、8 增持、3 持有、2 无观点，共识 Strong Buy，平均目标价 <span class=\"num\">$502.07</span>，隐含约 <span class=\"num\">+28.4%</span>。</li><li>TipRanks 口径：Strong Buy（27 买入、2 持有），平均目标价 <span class=\"num\">$487.89</span>。</li></ul></details>"
+   ]
+  },
+  {
+   "title": "📊 技术面",
+   "items": [
+    "趋势：周五收盘 <span class=\"num\">$%%PRICE%%</span>（<span class=\"num\">%%CHANGE_PCT%%</span>），继续运行在短期均线 <span class=\"num\">%%MA20%%</span>、中期均线 <span class=\"num\">%%MA50%%</span> 与长期均线 <span class=\"num\">%%MA200%%</span> 之上；全周涨约 <span class=\"num\">11.47%</span> 后高位横住，修复行情未被破坏。",
+    "动量：RSI（14）<span class=\"num\">%%RSI%%</span>，偏强但未进入极端超买；周五约 <span class=\"num\">100.3M</span> 股的巨量只换来小涨，多空在 <span class=\"num\">$382–$395</span> 区间激烈换手，圣诞周量能通常萎缩，突破信号的可信度要打折。",
+    "关键位：上方阻力先看周五高点 <span class=\"num\">$395.00</span>，再上是 <span class=\"num\">$400</span> 整数关口；下方支撑先看周五低点 <span class=\"num\">$381.96</span>，再下是周四低点 <span class=\"num\">$368.00</span> 与周三收盘 <span class=\"num\">$360.68</span>。",
+    "下周观察：周一除息股价将机械下调约 <span class=\"num\">$0.72</span>，勿误读为下跌；缩短的交易周里守住 <span class=\"num\">$381.96</span> 即算强势，站上 <span class=\"num\">$395.00</span> 才打开新空间。"
+   ]
+  },
+  {
+   "title": "💬 社交平台头条",
+   "items": [
+    "Instagram · stockswkev（@stockswkev，12/19 11:36 北京时间）—— 视频称自己在 Broadcom 上已赚约 <span class=\"num\">20%</span>、仍看多。 <span class=\"tag bull\">看多</span> <a href=\"https://www.instagram.com/reel/DhHYKGYRa_g/\">原文</a>",
+    "Instagram · Cheddar Flow（@cheddarflowapp，12/20 05:31 北京时间）—— 解析 12/15 一笔约 <span class=\"num\">1,080</span> 万美元的 AVGO 期权大单：买入 2028 年 1 月到期、行权价 <span class=\"num\">$410</span> 的看涨期权。 <span class=\"tag bull\">看多</span> <a href=\"https://www.instagram.com/reel/DhJTHMwy7xR/\">原文</a>",
+    "Facebook · Future Investing（12/20 06:33 北京时间）—— 美股周度复盘图：AVGO 自周一收盘至周五反弹 <span class=\"num\">12.3%</span>，领涨半导体板块。 <span class=\"tag bull\">看多</span> <a href=\"https://www.facebook.com/FutureInvesting/posts/pfbid0hQ7vCy2HhghQmgfKo6E7uhzyQsPqPULrvRH1ZYUT95aPssa4HHvGomPnGr98imHSl\">原文</a>",
+    "Facebook · Pure Power Picks（12/19 10:35 北京时间）—— 发布 AVGO 2026 年 6 月至 12 月日线图，复盘下半年走势。 <span class=\"tag flat\">中性</span> <a href=\"https://www.facebook.com/purepowerpicks/posts/pfbid0tP9Cftkb3QDyFeymPqkFvy4jCniaDDzx1SDCBrvLs6b3UR8fUTdHpHsUajRBxP18l\">原文</a>",
+    "Threads · bullishchart（@bullishchart.stocks，12/19 03:25 北京时间）—— 转述博通创纪录收入与陈福阳关于 AI 芯片竞争英伟达的说法。 <span class=\"tag bull\">看多</span> <a href=\"https://www.threads.com/@bullishchart.stocks/post/DhGf8BulhA5\">原文</a>",
+    "<details class=\"more\"><summary>更多平台…</summary><ul><li>Instagram · flvckofomos（@flvckofomos，12/20 00:30 北京时间）—— 周线对数图分析，称 AVGO 回到熟悉区间、临近重要均线位置。 <span class=\"tag flat\">中性</span> <a href=\"https://www.instagram.com/reel/DhIwrB9tQQO/\">原文</a></li><li>Facebook · Jisha Finance（12/19 23:38 北京时间）—— 「15 只 AI 股三年上行空间」信息图，AVGO 在列。 <span class=\"tag bull\">看多</span> <a href=\"https://www.facebook.com/jishafinance/posts/pfbid0P3YFC8E87dcVGhKUJjrWHqCTHU7qZNNocKPFewrYvVbCd42qquQaQJt5tRcGTJWYl\">原文</a></li></ul></details>",
+    "本期 X、Reddit、StockTwits 暂无可验证新帖收录。"
+   ]
+  },
+  {
+   "title": "👀 今日关注",
+   "items": [
+    "摩根大通将博通列入 2027 年半导体首选（Harlan Sur 团队，Seeking Alpha、Chip Dispatch 12/19 报道）：同列的还有德州仪器、ADI、KLA、Synopsys、Astera Labs 与 MKS；该行预计云厂商资本开支 2027 年增 87%、2028 年增 19%（均高于共识），AI ASIC/TPU 出货量 2027、2028 年将超越 GPU，占加速器出货量约 54%、55%；其渠道核查称博通将守住 TPU 多数出货量与收入份额、仍是 Google 首要供应商，最具战略性的 TPU 项目仍在博通。",
+    "联合创始人减持落地（SEC Form 4 于 12/16 提交、12/18–19 被集中报道，Trend and Ticker、SuperinvestorDB）：主席 Henry Samueli 关联实体 D95GT, LLC 与 H&S Investments I, LP 于 12/14 合计卖出 701,806 股、约 2.5 亿美元，另向 Samueli Foundation 赠股 75,313 股（基金会同日卖出约 2,670 万美元）；均按 2025 年 12 月 16 日制定的 10b5-1 预设计划执行，与 9 月 23 日同规模减持节奏一致，卖出量约占总股本 0.015%，其关联实体合计仍持有逾 8,100 万股。",
+    "产品线年终盘点（HyperFRAME Research 12/18 年终回顾）：Tomahawk 6 爬坡快于以往任何一代，Thor Ultra 为首款符合 Ultra Ethernet 规范的 800G 网卡，第三代 CPO 交换芯片 TH6-Davisson 已出货；但博通 2026 年未公布任何 CPO 量产客户，英伟达已公布六家早期采用者；Tomahawk 7 排期在 2027 年末，scale-up 互连 2027 年仍以铜缆为主。过去 48 小时定制 XPU/TPU、Jericho、PCIe switch 与 retimer、光 DSP 无新公告。",
+    "机构持仓与估值讨论（12/19）：规模约 28 亿美元的 Bowie Capital 上季将博通列为三大新建仓之一（Yahoo 报道，Tuncax 转述，属滞后披露）；Motley Fool 12/19 两文称股价按 2028 财年共识盈利计约 11.5 倍、定制芯片逐代涨价是核心多头论据。基板厂盯线今日无实质进展，用户标记新闻收件箱为空。"
+   ]
+  }
+ ],
+ "sources_extra": "新闻来源：Finnhub、Seeking Alpha、Chip Dispatch、HyperFRAME Research、Trend and Ticker、SuperinvestorDB、Motley Fool、MarketBeat、Longbridge、DropsTab（均 2026-12-19 至 12-20 核验）；社交帖子：Instagram、Facebook、Threads（2026-12-19 至 12-20，social.search 核验）；基板厂盯线 2026-12-20 收件箱无待处理条目，用户标记新闻收件箱为空。"
+}
