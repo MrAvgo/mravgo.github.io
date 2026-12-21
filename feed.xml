@@ -6,6 +6,13 @@
     <description>Broadcom (NASDAQ: AVGO) 中文每日投资简报</description>
     <language>zh-CN</language>
     <item>
+      <title>AVGO 日报 2026-12-21：周一除息日：FT 称博通为 OpenAI Jalapeño 融资背书、股价站上三条均线</title>
+      <link>https://avgo.pages.dev/briefs/2026-12-21</link>
+      <guid>https://avgo.pages.dev/briefs/2026-12-21</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0800</pubDate>
+      <description>最新收盘为周五（12/18）&lt;span class=&quot;num&quot;&gt;$%%PRICE%%&lt;/span&gt;（&lt;span class=&quot;num&quot;&gt;%%CHANGE_PCT%%&lt;/span&gt;），全周涨约 &lt;span class=&quot;num&quot;&gt;11.47%&lt;/span&gt;；今日（12/21）除息 &lt;span class=&quot;num&quot;&gt;$0.72&lt;/span&gt;/股，圣诞周交易缩短。；今日关注：FT 12/20 报道博通已同意为 OpenAI 自研 Jalapeño 芯片部署所需的数百亿美元融资提供大部分背书（公司未确认，路透称未能独立核实）；贷款方同时要求 OpenAI 芯片贷款期限由五年缩至三年。；基本面判断：背书若属实，博通角色由设计伙伴进一步变为客户融资的信用支柱，订单可见度上升，但资产负债表与单一客户信用绑得更紧，是今日最值得盯的变量。</description>
+    </item>
+    <item>
       <title>AVGO 日报 2026-12-20：周日版：摩根大通列入 2027 首选、周一除息与 CPO 客户之问</title>
       <link>https://avgo.pages.dev/briefs/2026-12-20</link>
       <guid>https://avgo.pages.dev/briefs/2026-12-20</guid>
@@ -137,13 +144,6 @@
       <guid>https://avgo.pages.dev/briefs/2026-12-02</guid>
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0800</pubDate>
       <description>周二收盘 &lt;span class=&quot;num&quot;&gt;$%%PRICE%%&lt;/span&gt;（&lt;span class=&quot;num&quot;&gt;%%CHANGE_PCT%%&lt;/span&gt;），GF Securities 预计博通拿下 Google TPU v10i（Merope）、Bernstein 称“博通现在是便宜的”，股价创 11/20 暴跌以来最大单日涨幅并站回 20/50 日均线；盘后 &lt;span class=&quot;num&quot;&gt;$338.00&lt;/span&gt;（-1.13%）；12/9 财报（同日美联储议息）为下一个催化剂。；评级：MarketBeat 仍为 Moderate Buy（&lt;span class=&quot;num&quot;&gt;45&lt;/span&gt; 家），平均目标价 &lt;span class=&quot;num&quot;&gt;$525.19&lt;/span&gt;，按收盘计隐含约 &lt;span class=&quot;num&quot;&gt;+53.6%&lt;/span&gt;；Mizuho 下调目标价至 &lt;span class=&quot;num&quot;&gt;$475&lt;/span&gt;（维持跑赢），GF 维持买入 &lt;span class=&quot;num&quot;&gt;$467&lt;/span&gt;。；财报前瞻：Q4 指引总收入约 &lt;span class=&quot;num&quot;&gt;$34.8B&lt;/span&gt;、AI 半导体 &lt;span class=&quot;num&quot;&gt;$21.7B&lt;/span&gt;（+236%）；Marvell 12/1 盘后财报超预期且电话会称供应仍非常紧张，但其股价盘后下跌，提示“超预期”门槛已抬高。</description>
-    </item>
-    <item>
-      <title>AVGO 日报 2026-12-01：摩根士丹利将 AVGO 列为芯片首选（$505），BofA 重申买入；周一收涨 3.83% 至 $324.30</title>
-      <link>https://avgo.pages.dev/briefs/2026-12-01</link>
-      <guid>https://avgo.pages.dev/briefs/2026-12-01</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
-      <description>周一收盘 &lt;span class=&quot;num&quot;&gt;$%%PRICE%%&lt;/span&gt;（&lt;span class=&quot;num&quot;&gt;%%CHANGE_PCT%%&lt;/span&gt;），摩根士丹利将 AVGO 列为芯片首选（取代 NVDA，目标价 $505）叠加 BofA 重申买入（$460），双重背书推动股价大涨；盘后 &lt;span class=&quot;num&quot;&gt;$327.50&lt;/span&gt;；12/9 财报（同日美联储议息）为下一个催化剂。；评级：MarketBeat 仍为 Moderate Buy（&lt;span class=&quot;num&quot;&gt;45&lt;/span&gt; 家），平均目标价 &lt;span class=&quot;num&quot;&gt;$525.19&lt;/span&gt;，按收盘计隐含约 &lt;span class=&quot;num&quot;&gt;+61.9%&lt;/span&gt;；TipRanks Strong Buy（&lt;span class=&quot;num&quot;&gt;29&lt;/span&gt; 家），平均目标价 &lt;span class=&quot;num&quot;&gt;$509.30&lt;/span&gt;。；财报前瞻：Q4 指引总收入约 &lt;span class=&quot;num&quot;&gt;$34.8B&lt;/span&gt;、AI 半导体 &lt;span class=&quot;num&quot;&gt;$21.7B&lt;/span&gt;（+236%）；BofA 预计收入 &lt;span class=&quot;num&quot;&gt;$35.0–35.5B&lt;/span&gt;、AI &lt;span class=&quot;num&quot;&gt;$22.0–22.5B&lt;/span&gt;；真正的考验是 FY27 Q1 指引能否落在 250 亿美元中段区间。</description>
     </item>
   </channel>
 </rss>
