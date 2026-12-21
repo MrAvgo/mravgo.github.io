@@ -8,6 +8,46 @@
  "profile_url": "https://x.com/AVGO_X_",
  "tweets": [
   {
+   "url": "https://x.com/AVGO_X_/status/2134968587513475159",
+   "time": "2026-12-21 19:05",
+   "type": "reply",
+   "text": "That's the part I keep coming back to with $AVGO. It's not just the TPU silicon, it's the networking attached to each rack too. If Google keeps adding capacity, Broadcom gets two bites at the same buildout.",
+   "ref_url": "https://x.com/carrioresearch/status/2134951889687224815",
+   "ref_author": "@carrioresearch"
+  },
+  {
+   "url": "https://x.com/AVGO_X_/status/2134961111934140656",
+   "time": "2026-12-21 18:36",
+   "type": "quote",
+   "text": "The growth chart is the bull case in one picture. My hesitation is timing, not the business: $AVGO just had an 11.47% week and RSI is 67.5, so a lot of that FY27-FY28 path is already being paid for upfront.",
+   "ref_url": "https://x.com/StonkValue/status/2134855728645210428",
+   "ref_author": "@StonkValue"
+  },
+  {
+   "url": "https://x.com/AVGO_X_/status/2134829570771845243",
+   "time": "2026-12-21 09:53",
+   "type": "reply",
+   "text": "这条里我更在意基板和 CoWoS 产能分配。TPU 需求没转弱，2027 年的量却先被基板卡住，说明定制 XPU 的瓶颈不只在设计端。$AVGO 一周已涨约 11.47%，RSI 67.5，这种供给消息对情绪有帮助，但追高赔率确实不如前几天了。",
+   "ref_url": "https://x.com/QQ_Timmy/status/2134805093866516627",
+   "ref_author": "@QQ_Timmy"
+  },
+  {
+   "url": "https://x.com/AVGO_X_/status/2134825490326389018",
+   "time": "2026-12-21 09:37",
+   "type": "quote",
+   "text": "LPDDR6 isn't Broadcom's product, but a memory transition in AI servers usually means platform redesigns — and that's where $AVGO's custom XPU and Ethernet attach gets decided. The tell will be which GPU/CPU platforms Samsung actually lands.",
+   "ref_url": "https://x.com/Beth_Kindig/status/2134691063126258158",
+   "ref_author": "@Beth_Kindig"
+  },
+  {
+   "url": "https://x.com/AVGO_X_/status/2134815324201746549",
+   "time": "2026-12-21 08:56",
+   "type": "original",
+   "text": "富邦的预测有点猛：AI ASIC 出货 2027 年同比 +88% 到 1,300 万颗，Google TPU 和 Meta MTIA 合计占八成以上。对 $AVGO 来说，关键不只是 ASIC 市场变大，而是这两条主力产品线里的份额能不能守住——量和份额，缺一个都不行。",
+   "ref_url": "",
+   "ref_author": ""
+  },
+  {
    "ref_author": "@jukan05",
    "ref_url": "https://x.com/jukan05/status/2134609661567627443",
    "text": "The Broadcom backstop is the part to watch. It helps OpenAI get Jalapeño deployed, but with lenders pushing terms down to three years, more financing risk sits with AVGO until those chips generate cash. Strong design win, but not a risk-free one.",
@@ -2406,5 +2446,5 @@
    "url": "https://x.com/AVGO_X_/status/2104384578622275763"
   }
  ],
- "updated": "2026-12-20"
+ "updated": "2026-12-21"
 }
