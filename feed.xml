@@ -6,6 +6,13 @@
     <description>Broadcom (NASDAQ: AVGO) 中文每日投资简报</description>
     <language>zh-CN</language>
     <item>
+      <title>AVGO 日报 2026-12-22：收盘逼近400美元：大摩称 Jalapeño 出现积极信号，逆板块上涨</title>
+      <link>https://avgo.pages.dev/briefs/2026-12-22</link>
+      <guid>https://avgo.pages.dev/briefs/2026-12-22</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0800</pubDate>
+      <description>周一（12/21）收盘 &lt;span class=&quot;num&quot;&gt;$%%PRICE%%&lt;/span&gt;（&lt;span class=&quot;num&quot;&gt;%%CHANGE_PCT%%&lt;/span&gt;），盘中触及 &lt;span class=&quot;num&quot;&gt;$403.00&lt;/span&gt;，在半导体板块走弱日逆势上涨；盘后约 &lt;span class=&quot;num&quot;&gt;$397.45&lt;/span&gt;。；今日关注：摩根士丹利 12/21 称 OpenAI 与博通合研的 Jalapeño 芯片出现「积极信号」，第三方拆解与推理基准开始提供证据，但不改变其 2027 年预测，增量更可能落在 2028 年。；基本面判断：Jalapeño 从「承诺」走向「可验证」是客户多元化的关键一步；与此同时融资背书的信用敞口仍未量化，多空两条线都在同一客户身上。</description>
+    </item>
+    <item>
       <title>AVGO 日报 2026-12-21：周一除息日：FT 称博通为 OpenAI Jalapeño 融资背书、股价站上三条均线</title>
       <link>https://avgo.pages.dev/briefs/2026-12-21</link>
       <guid>https://avgo.pages.dev/briefs/2026-12-21</guid>
@@ -137,13 +144,6 @@
       <guid>https://avgo.pages.dev/briefs/2026-12-03</guid>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0800</pubDate>
       <description>周三收盘 &lt;span class=&quot;num&quot;&gt;$%%PRICE%%&lt;/span&gt;（&lt;span class=&quot;num&quot;&gt;%%CHANGE_PCT%%&lt;/span&gt;），三日连涨后小幅回吐，仍站上 20/50 日均线；盘后 &lt;span class=&quot;num&quot;&gt;$335.65&lt;/span&gt;（-1.38%）；12/9 财报（同日美联储议息）为下一个催化剂。；今日关注：OpenAI 洽谈在 SB Energy 德州数据中心部署约 300MW Jalapeño，开发商借款利率或达“十几 percent”，博通据称曾考虑提供信用支持；BofA 前瞻细节称联发科 TPU v9 或占 Google 内部约 65% 单元份额、但博通美元收入仍可增长；Stephanie Link 预计 12/9 上调 FY27 AI 指引至 &lt;span class=&quot;num&quot;&gt;$120B&lt;/span&gt;。；评级：MarketBeat 仍为 Moderate Buy（&lt;span class=&quot;num&quot;&gt;45&lt;/span&gt; 家），平均目标价 &lt;span class=&quot;num&quot;&gt;$523.70&lt;/span&gt;（昨日 &lt;span class=&quot;num&quot;&gt;$525.19&lt;/span&gt;），按收盘计隐含约 &lt;span class=&quot;num&quot;&gt;+53.9%&lt;/span&gt;；12/2 当日无新的评级调整。</description>
-    </item>
-    <item>
-      <title>AVGO 日报 2026-12-02：GF 预计博通拿下 Google TPU v10i，AVGO 大涨 5.41% 站回 20/50 日均线</title>
-      <link>https://avgo.pages.dev/briefs/2026-12-02</link>
-      <guid>https://avgo.pages.dev/briefs/2026-12-02</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0800</pubDate>
-      <description>周二收盘 &lt;span class=&quot;num&quot;&gt;$%%PRICE%%&lt;/span&gt;（&lt;span class=&quot;num&quot;&gt;%%CHANGE_PCT%%&lt;/span&gt;），GF Securities 预计博通拿下 Google TPU v10i（Merope）、Bernstein 称“博通现在是便宜的”，股价创 11/20 暴跌以来最大单日涨幅并站回 20/50 日均线；盘后 &lt;span class=&quot;num&quot;&gt;$338.00&lt;/span&gt;（-1.13%）；12/9 财报（同日美联储议息）为下一个催化剂。；评级：MarketBeat 仍为 Moderate Buy（&lt;span class=&quot;num&quot;&gt;45&lt;/span&gt; 家），平均目标价 &lt;span class=&quot;num&quot;&gt;$525.19&lt;/span&gt;，按收盘计隐含约 &lt;span class=&quot;num&quot;&gt;+53.6%&lt;/span&gt;；Mizuho 下调目标价至 &lt;span class=&quot;num&quot;&gt;$475&lt;/span&gt;（维持跑赢），GF 维持买入 &lt;span class=&quot;num&quot;&gt;$467&lt;/span&gt;。；财报前瞻：Q4 指引总收入约 &lt;span class=&quot;num&quot;&gt;$34.8B&lt;/span&gt;、AI 半导体 &lt;span class=&quot;num&quot;&gt;$21.7B&lt;/span&gt;（+236%）；Marvell 12/1 盘后财报超预期且电话会称供应仍非常紧张，但其股价盘后下跌，提示“超预期”门槛已抬高。</description>
     </item>
   </channel>
 </rss>
