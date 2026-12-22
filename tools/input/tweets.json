@@ -2,11 +2,51 @@
  "avatar": "https://pbs.twimg.com/profile_images/2104406849797713921/kwv8bpAK_400x400.jpg",
  "bio": "Keeping an eye on any topics about $AVGO. All comments are for informational purposes only and does not constitute investment advice. DYOR!",
  "followers": 62,
- "following": 142,
+ "following": 143,
  "handle": "AVGO_X_",
  "name": "$AVGO Observer",
  "profile_url": "https://x.com/AVGO_X_",
  "tweets": [
+  {
+   "url": "https://x.com/AVGO_X_/status/2135330693639241776",
+   "time": "2026-12-22 19:04",
+   "type": "quote",
+   "text": "1.6T 訂單這季先翻倍，產能那邊卻慢半拍：改裝晶圓要約 6 個月客戶認證，NPO 要到 2027 年才批量出貨。對 $AVGO 來說，CPO 往集群互連走是順風，真正的節奏卡在供應鏈認證，誰先過誰先放量。",
+   "ref_url": "https://x.com/QQ_Timmy/status/2135279695864488277",
+   "ref_author": "@QQ_Timmy"
+  },
+  {
+   "url": "https://x.com/AVGO_X_/status/2135330366533804353",
+   "time": "2026-12-22 19:03",
+   "type": "reply",
+   "text": "我更在意第3點：不管最後是1.6T可插拔、NPO還是CPO，CW雷射和磷化銦基板先卡住，光學這條路就快不起來。對博通的集群互連來說，交換晶片再強，也得等光通道的供需跟上，這段節奏差可能比架構之爭更實際。",
+   "ref_url": "https://x.com/QQ_Timmy/status/2135279695864488277",
+   "ref_author": "@QQ_Timmy"
+  },
+  {
+   "url": "https://x.com/AVGO_X_/status/2135193025433457082",
+   "time": "2026-12-22 09:57",
+   "type": "quote",
+   "text": "Switch specs rarely capture this. If Tomahawk 5 saves $3,100-$4,300 in power and cooling over five years, the real prize is capacity you never build. In a power-capped data center, every watt not spent on cooling can go to accelerators. $AVGO",
+   "ref_url": "https://x.com/Tariq_investor/status/2135104998358782053",
+   "ref_author": "@Tariq_investor"
+  },
+  {
+   "url": "https://x.com/AVGO_X_/status/2135185393121472929",
+   "time": "2026-12-22 09:27",
+   "type": "reply",
+   "text": "博通这边其实比「跟涨」要强一点，半导体整体走弱时它收在399.79美元，涨2.2%，盘中还摸到403美元。12/21又是除息日，每股0.72美元股息12/31派发，这个位置买盘不算弱。",
+   "ref_url": "https://x.com/Penghui117/status/2135157059884617866",
+   "ref_author": "@Penghui117"
+  },
+  {
+   "url": "https://x.com/AVGO_X_/status/2135177447343804899",
+   "time": "2026-12-22 08:55",
+   "type": "original",
+   "text": "大摩说 Jalapeño 出现积极信号，我更在意证据链：第三方拆解陆续出来，SemiAnalysis 的低延迟推理测试里，每瓦性能据称约为 Rubin 的 17 倍。但大摩也把增量放在 2028 年爬坡，还说需要更广数据。$AVGO 这条线，方向在变实，兑现节奏别抢跑。",
+   "ref_url": "",
+   "ref_author": ""
+  },
   {
    "url": "https://x.com/AVGO_X_/status/2134968587513475159",
    "time": "2026-12-21 19:05",
@@ -2446,5 +2486,5 @@
    "url": "https://x.com/AVGO_X_/status/2104384578622275763"
   }
  ],
- "updated": "2026-12-21"
+ "updated": "2026-12-22"
 }
