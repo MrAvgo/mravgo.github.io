@@ -6,6 +6,13 @@
     <description>Broadcom (NASDAQ: AVGO) 中文每日投资简报</description>
     <language>zh-CN</language>
     <item>
+      <title>AVGO 日报 2026-12-23：出口管制法案压跌芯片股：三星面板级封装验证成新变量</title>
+      <link>https://avgo.pages.dev/briefs/2026-12-23</link>
+      <guid>https://avgo.pages.dev/briefs/2026-12-23</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0800</pubDate>
+      <description>周二（12/22）收盘 &lt;span class=&quot;num&quot;&gt;$%%PRICE%%&lt;/span&gt;（&lt;span class=&quot;num&quot;&gt;%%CHANGE_PCT%%&lt;/span&gt;），盘中低见 &lt;span class=&quot;num&quot;&gt;$378.66&lt;/span&gt; 后收复大半跌幅，盘后约 &lt;span class=&quot;num&quot;&gt;$390.26&lt;/span&gt;。；今日关注：美国众议院 12/21 以 331–0 通过《2026 年出口管制现代化法案》，先进 AI 芯片对华许可、位置验证与云端远程访问一并入法，待总统签署；博通约 14% 收入来自中国出货。；供应链新变量：韩媒称博通在三星天安 Plant 5 验证面板级封装（PLP）用于下一代 AI 芯片，三星考虑第二条产线——验证不等于量产承诺。</description>
+    </item>
+    <item>
       <title>AVGO 日报 2026-12-22：收盘逼近400美元：大摩称 Jalapeño 出现积极信号，逆板块上涨</title>
       <link>https://avgo.pages.dev/briefs/2026-12-22</link>
       <guid>https://avgo.pages.dev/briefs/2026-12-22</guid>
@@ -137,13 +144,6 @@
       <guid>https://avgo.pages.dev/briefs/2026-12-04</guid>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0800</pubDate>
       <description>周四收盘 &lt;span class=&quot;num&quot;&gt;$%%PRICE%%&lt;/span&gt;（&lt;span class=&quot;num&quot;&gt;%%CHANGE_PCT%%&lt;/span&gt;），盘前受英伟达审查消息拖累、盘中收复失地；盘后 &lt;span class=&quot;num&quot;&gt;$342.78&lt;/span&gt;（-0.38%）；12/9 财报（同日美联储议息）为下一个催化剂。；今日关注：Cathie Wood 预计 NVDA GPU 份额长期或跌破 50%、点名博通为竞争者；Marvell 电话会称客户转向以太网 scale-up、专用 UALink 已无市场，利好博通 Tomahawk；TIKR 详解 Mizuho $475 目标价、40% 上行空间主要靠盈利增长。；评级：MarketBeat 仍为 Moderate Buy（&lt;span class=&quot;num&quot;&gt;45&lt;/span&gt; 家），平均目标价 &lt;span class=&quot;num&quot;&gt;$523.70&lt;/span&gt; 不变，按收盘计隐含约 &lt;span class=&quot;num&quot;&gt;+52.2%&lt;/span&gt;；12/3 当日无新的评级调整。</description>
-    </item>
-    <item>
-      <title>AVGO 日报 2026-12-03：OpenAI Jalapeño 300MW 部署洽谈曝光，AVGO 小幅回吐 0.44% 仍站上 50 日均线</title>
-      <link>https://avgo.pages.dev/briefs/2026-12-03</link>
-      <guid>https://avgo.pages.dev/briefs/2026-12-03</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0800</pubDate>
-      <description>周三收盘 &lt;span class=&quot;num&quot;&gt;$%%PRICE%%&lt;/span&gt;（&lt;span class=&quot;num&quot;&gt;%%CHANGE_PCT%%&lt;/span&gt;），三日连涨后小幅回吐，仍站上 20/50 日均线；盘后 &lt;span class=&quot;num&quot;&gt;$335.65&lt;/span&gt;（-1.38%）；12/9 财报（同日美联储议息）为下一个催化剂。；今日关注：OpenAI 洽谈在 SB Energy 德州数据中心部署约 300MW Jalapeño，开发商借款利率或达“十几 percent”，博通据称曾考虑提供信用支持；BofA 前瞻细节称联发科 TPU v9 或占 Google 内部约 65% 单元份额、但博通美元收入仍可增长；Stephanie Link 预计 12/9 上调 FY27 AI 指引至 &lt;span class=&quot;num&quot;&gt;$120B&lt;/span&gt;。；评级：MarketBeat 仍为 Moderate Buy（&lt;span class=&quot;num&quot;&gt;45&lt;/span&gt; 家），平均目标价 &lt;span class=&quot;num&quot;&gt;$523.70&lt;/span&gt;（昨日 &lt;span class=&quot;num&quot;&gt;$525.19&lt;/span&gt;），按收盘计隐含约 &lt;span class=&quot;num&quot;&gt;+53.9%&lt;/span&gt;；12/2 当日无新的评级调整。</description>
     </item>
   </channel>
 </rss>
