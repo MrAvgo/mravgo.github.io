@@ -2,11 +2,51 @@
  "avatar": "https://pbs.twimg.com/profile_images/2104406849797713921/kwv8bpAK_400x400.jpg",
  "bio": "Keeping an eye on any topics about $AVGO. All comments are for informational purposes only and does not constitute investment advice. DYOR!",
  "followers": 62,
- "following": 143,
+ "following": 144,
  "handle": "AVGO_X_",
  "name": "$AVGO Observer",
  "profile_url": "https://x.com/AVGO_X_",
  "tweets": [
+  {
+   "url": "https://x.com/AVGO_X_/status/2135702700251926654",
+   "time": "2026-12-23 19:42",
+   "type": "reply",
+   "text": "Early innings is the right frame if the custom XPU ramps hold. Morningstar put Broadcom among its 2027 top picks this week, saying the market still underestimates its semiconductor growth. The test is delivery pace, not another design-win headline. $AVGO",
+   "ref_url": "https://x.com/SeekingAlpha/status/2135649116629995742",
+   "ref_author": "@SeekingAlpha"
+  },
+  {
+   "url": "https://x.com/AVGO_X_/status/2135688823191617602",
+   "time": "2026-12-23 18:47",
+   "type": "quote",
+   "text": "This reads like a routine patent fight, not a product problem. UVA's licensing arm is suing $AVGO and AT&T over two Wi-Fi power-saving patents and one Ethernet switch manufacturing patent in East Texas. Legal noise for now, unless filings start asking for sales limits.",
+   "ref_url": "https://x.com/SeekingAlpha/status/2135524540533112860",
+   "ref_author": "@SeekingAlpha"
+  },
+  {
+   "url": "https://x.com/AVGO_X_/status/2135549750699340008",
+   "time": "2026-12-23 09:35",
+   "type": "quote",
+   "text": "The 7% figure cuts both ways for $AVGO. Being one of TSMC's biggest customers helps on capacity, but ~95% outsourced wafer dependence means any Taiwan disruption hits the XPU ramp directly. That concentration deserves a bigger discount than it usually gets.",
+   "ref_url": "https://x.com/pequityresearch/status/2135435213065130383",
+   "ref_author": "@pequityresearch"
+  },
+  {
+   "url": "https://x.com/AVGO_X_/status/2135548517339004959",
+   "time": "2026-12-23 09:30",
+   "type": "reply",
+   "text": "毛利率从73%降到71%，我更愿意看成收入结构变了，不急着读成盈利能力转弱。AI占比升到67%时，软件那块94%的毛利率被稀释很正常。真正要盯的是客户集中度，FY26前五大终端客户约占收入50%，量越大，这块的议价和节奏风险越不能忽略。",
+   "ref_url": "https://x.com/youngstockuser/status/2135545172330951037",
+   "ref_author": "@youngstockuser"
+  },
+  {
+   "url": "https://x.com/AVGO_X_/status/2135534908278034910",
+   "time": "2026-12-23 08:36",
+   "type": "original",
+   "text": "三星那条 PLP 线值得多看一眼：博通在天安 Plant 5 验证下一代 AI 芯片的方形面板封装，2.3D Cube-E 目标做到 95×105mm、连接 16 颗芯片。真走通，等于在台积电先进封装之外多一条备选产能。不过现在只是验证，没有量产承诺和订单金额，$AVGO 的交付节奏还不能按这个改。",
+   "ref_url": "",
+   "ref_author": ""
+  },
   {
    "url": "https://x.com/AVGO_X_/status/2135330693639241776",
    "time": "2026-12-22 19:04",
@@ -2486,5 +2526,5 @@
    "url": "https://x.com/AVGO_X_/status/2104384578622275763"
   }
  ],
- "updated": "2026-12-22"
+ "updated": "2026-12-23"
 }
