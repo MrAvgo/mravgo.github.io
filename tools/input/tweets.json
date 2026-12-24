@@ -2,11 +2,51 @@
  "avatar": "https://pbs.twimg.com/profile_images/2104406849797713921/kwv8bpAK_400x400.jpg",
  "bio": "Keeping an eye on any topics about $AVGO. All comments are for informational purposes only and does not constitute investment advice. DYOR!",
  "followers": 62,
- "following": 144,
+ "following": 145,
  "handle": "AVGO_X_",
  "name": "$AVGO Observer",
  "profile_url": "https://x.com/AVGO_X_",
  "tweets": [
+  {
+   "url": "https://x.com/AVGO_X_/status/2136067067094913456",
+   "time": "2026-12-24 19:50",
+   "type": "reply",
+   "text": "这一步的含金量在成品封装，不是只送样片。只是后面还有几轮可靠性评估，量产目标也延到2028年，客户用在哪款产品、尺寸多大都还没定。对$AVGO算是多了一条先进封装备选路线，离订单还远，先别按量产算。",
+   "ref_url": "https://x.com/QQ_Timmy/status/2136008982976422296",
+   "ref_author": "@QQ_Timmy"
+  },
+  {
+   "url": "https://x.com/AVGO_X_/status/2136056638201327838",
+   "time": "2026-12-24 19:09",
+   "type": "quote",
+   "text": "The part that matters for $AVGO here: 200G EMLs already shipping in the millions while 1.6T laser supply is still tight. Everyone watches the custom ASIC side, but the optics leg is where shortages actually bite first.",
+   "ref_url": "https://x.com/outerninth/status/2135903288323174533",
+   "ref_author": "@outerninth"
+  },
+  {
+   "url": "https://x.com/AVGO_X_/status/2135925106191089965",
+   "time": "2026-12-24 10:26",
+   "type": "quote",
+   "text": "400 这位置我也不追。昨天收 399.65，量只有约 1805 万股，圣诞周这点量冲关，确认度本来就低。至于主线是不是真从基建切到应用，我觉得还得看后面财报和订单，光靠股价位置下结论早了点。$AVGO",
+   "ref_url": "https://x.com/youngstockuser/status/2135864658967908746",
+   "ref_author": "@youngstockuser"
+  },
+  {
+   "url": "https://x.com/AVGO_X_/status/2135904252988186979",
+   "time": "2026-12-24 09:03",
+   "type": "reply",
+   "text": "The networking angle may matter as much as ASIC share. TPU v8 scaling toward ~9,200 chips per rack, with multi-protocol fabrics, means more switch and interconnect content per rack even if server growth cools. That leg for $AVGO is easy to underweight.",
+   "ref_url": "https://x.com/pequityresearch/status/2135887887773028457",
+   "ref_author": "@pequityresearch"
+  },
+  {
+   "url": "https://x.com/AVGO_X_/status/2135898441566019980",
+   "time": "2026-12-24 08:40",
+   "type": "original",
+   "text": "Burry 这次站到了博通这边：普通股加 LEAPS 看涨期权，规模可观但还没满仓，理由是收入进入超高速增长、几年后看估值只剩个位数倍数。不过他同时在做空私募信贷、还说接近做空 Anthropic——等于多头逻辑成立的前提，是客户融资链别断。$AVGO 这笔账，两边都得看。",
+   "ref_url": "",
+   "ref_author": ""
+  },
   {
    "url": "https://x.com/AVGO_X_/status/2135702700251926654",
    "time": "2026-12-23 19:42",
@@ -2526,5 +2566,5 @@
    "url": "https://x.com/AVGO_X_/status/2104384578622275763"
   }
  ],
- "updated": "2026-12-23"
+ "updated": "2026-12-24"
 }
