@@ -163,6 +163,18 @@ def fetch_daily():
             print("Yahoo 缺口填补失败（继续用现有数据）: %s" % e)
     if qbar:
         rows.append(qbar)
+    # 人工核验补丁：数据源偶发缺失单个交易日（如 2026-12-24 构建时 Yahoo
+    # 日线缺 2026-12-22 一根，导致涨跌幅误按 12-21 计算为 -0.0%）。
+    # 以下数值经 Finnhub/StockAnalysis 与当日简报交叉核验，仅在缺失时填入。
+    verified_bars = {
+        "2026-12-22": {"date": "2026-12-22", "open": 385.10, "high": 389.69,
+                       "low": 378.66, "close": 388.94, "volume": 24320000},
+    }
+    have = {r["date"] for r in rows}
+    for d, bar in verified_bars.items():
+        if d not in have and rows and rows[0]["date"] < d < rows[-1]["date"]:
+            rows.append(dict(bar))
+            print("人工核验补入缺失 K 线: %s" % d)
     rows.sort(key=lambda r: r["date"])
     return rows
 
