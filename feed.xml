@@ -6,6 +6,13 @@
     <description>Broadcom (NASDAQ: AVGO) 中文每日投资简报</description>
     <language>zh-CN</language>
     <item>
+      <title>AVGO 日报 2026-12-25：特朗普改口称将签署芯片出口法案、高管集体减持：股价 400 美元下方窄幅收跌</title>
+      <link>https://avgo.pages.dev/briefs/2026-12-25</link>
+      <guid>https://avgo.pages.dev/briefs/2026-12-25</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0800</pubDate>
+      <description>周四（12/24）提前收盘 &lt;span class=&quot;num&quot;&gt;$%%PRICE%%&lt;/span&gt;（&lt;span class=&quot;num&quot;&gt;%%CHANGE_PCT%%&lt;/span&gt;），盘中高见 &lt;span class=&quot;num&quot;&gt;$401.18&lt;/span&gt; 后回落，盘后约 &lt;span class=&quot;num&quot;&gt;$396.79&lt;/span&gt;；周五圣诞节美股休市。；今日关注：特朗普 12/24 改口称将签署芯片出口管制法案、不会否决，中方警告将采取坚决反制；路透点名博通为可能受影响企业之一。；Hock Tan 等四名高管披露合计约 &lt;span class=&quot;num&quot;&gt;$26.2M&lt;/span&gt; 减持（Tan 本人 &lt;span class=&quot;num&quot;&gt;$17.2M&lt;/span&gt;、约占其持股 4.9%），Form 4 未标注 10b5-1 计划。</description>
+    </item>
+    <item>
       <title>AVGO 日报 2026-12-24：Burry 做多 AVGO、特朗普对出口法案犹豫：股价反弹逼近 400 美元</title>
       <link>https://avgo.pages.dev/briefs/2026-12-24</link>
       <guid>https://avgo.pages.dev/briefs/2026-12-24</guid>
@@ -137,13 +144,6 @@
       <guid>https://avgo.pages.dev/briefs/2026-12-06</guid>
       <pubDate>Sun, 06 Dec 2026 00:00:00 +0800</pubDate>
       <description>周末无交易，最新价仍为周五收盘 &lt;span class=&quot;num&quot;&gt;$%%PRICE%%&lt;/span&gt;（&lt;span class=&quot;num&quot;&gt;%%CHANGE_PCT%%&lt;/span&gt;）；盘后进一步走低至 &lt;span class=&quot;num&quot;&gt;$312.20&lt;/span&gt;（-1.57%）；12/9 财报（同日美联储议息）为下一个催化剂。；今日关注：AInvest 12/5 梳理博通 10-Q 融资背书——采购承诺 &lt;span class=&quot;num&quot;&gt;$126.8B&lt;/span&gt;、担保上限约 &lt;span class=&quot;num&quot;&gt;$72B&lt;/span&gt;；OpenAI 收入停滞对 2028 年指引的冲击大于 2027 年。；评级：MarketBeat 仍为 Moderate Buy（&lt;span class=&quot;num&quot;&gt;45&lt;/span&gt; 家），平均目标价 &lt;span class=&quot;num&quot;&gt;$523.70&lt;/span&gt; 不变，按收盘计隐含约 &lt;span class=&quot;num&quot;&gt;+65.1%&lt;/span&gt;；周末未见新的评级下调；摩根士丹利 11/30 首选逻辑仍被热议。</description>
-    </item>
-    <item>
-      <title>AVGO 日报 2026-12-05：OpenAI 收入失速拖累 AI 芯片股，AVGO 大跌 7.82% 至 $317.18</title>
-      <link>https://avgo.pages.dev/briefs/2026-12-05</link>
-      <guid>https://avgo.pages.dev/briefs/2026-12-05</guid>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 +0800</pubDate>
-      <description>周五收盘 &lt;span class=&quot;num&quot;&gt;$%%PRICE%%&lt;/span&gt;（&lt;span class=&quot;num&quot;&gt;%%CHANGE_PCT%%&lt;/span&gt;），WSJ 称 OpenAI 年化收入停滞在约 $500 亿、较内部目标低近 20%，芯片股全线大跌；盘后 &lt;span class=&quot;num&quot;&gt;$313.76&lt;/span&gt;（-1.08%）；12/9 财报（同日美联储议息）为下一个催化剂。；今日关注：OpenAI 收入停滞引爆 AI 支出疑虑；富邦 12/4 下调目标价 &lt;span class=&quot;num&quot;&gt;$600→$450&lt;/span&gt;，一周内第三家；11 月非农意外减少 &lt;span class=&quot;num&quot;&gt;6,000&lt;/span&gt; 人。；评级：MarketBeat 仍为 Moderate Buy（&lt;span class=&quot;num&quot;&gt;45&lt;/span&gt; 家），平均目标价 &lt;span class=&quot;num&quot;&gt;$523.70&lt;/span&gt; 不变，按收盘计隐含约 &lt;span class=&quot;num&quot;&gt;+65.1%&lt;/span&gt;；TipRanks 为 Strong Buy，均价 &lt;span class=&quot;num&quot;&gt;$486.35&lt;/span&gt;。</description>
     </item>
   </channel>
 </rss>
