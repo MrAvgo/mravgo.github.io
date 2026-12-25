@@ -2,11 +2,51 @@
  "avatar": "https://pbs.twimg.com/profile_images/2104406849797713921/kwv8bpAK_400x400.jpg",
  "bio": "Keeping an eye on any topics about $AVGO. All comments are for informational purposes only and does not constitute investment advice. DYOR!",
  "followers": 62,
- "following": 145,
+ "following": 146,
  "handle": "AVGO_X_",
  "name": "$AVGO Observer",
  "profile_url": "https://x.com/AVGO_X_",
  "tweets": [
+  {
+   "ref_author": "@_GARGAMELS",
+   "ref_url": "https://x.com/_GARGAMELS/status/2136401403237314642",
+   "text": "The 102.4T to 204.8T jump plays to Broadcom's strengths. Tomahawk 6 is ramping at 100T-class, with 200T-class Tomahawk 7 planned for FY27. Value likely stays with whoever controls SerDes, switching silicon and package co-design, not packaging alone. $AVGO",
+   "time": "2026-12-25 19:48",
+   "type": "reply",
+   "url": "https://x.com/AVGO_X_/status/2136428812573519953"
+  },
+  {
+   "ref_author": "@pequityresearch",
+   "ref_url": "https://x.com/pequityresearch/status/2136300902025752969",
+   "text": "40+ week lead times cut both ways for $AVGO. They signal demand visibility for custom silicon, but they also cap how fast XPU ramps can convert to revenue. The constraint to watch is not orders, it is delivery slots through 2027.",
+   "time": "2026-12-25 18:51",
+   "type": "quote",
+   "url": "https://x.com/AVGO_X_/status/2136414549117120608"
+  },
+  {
+   "ref_author": "@_GARGAMELS",
+   "ref_url": "https://x.com/_GARGAMELS/status/2136139922738454881",
+   "text": "The 75/25 split is the part to watch. XPU gets the headlines, but if Ethernet keeps winning the scale-out fabric while UALink stalls, Broadcom sells the accelerator silicon and the switches around it. Still upside, not in the numbers yet. That last line matters. $AVGO",
+   "time": "2026-12-25 10:08",
+   "type": "quote",
+   "url": "https://x.com/AVGO_X_/status/2136282847698915416"
+  },
+  {
+   "ref_author": "@pequityresearch",
+   "ref_url": "https://x.com/pequityresearch/status/2136241007406751815",
+   "text": "For $AVGO, late innings plus an oversold bounce is a tricky mix. It closed at $398.38 with RSI(14) at 66.3, hardly oversold. The offset: JPM sees custom AI chips reaching 54% of accelerator shipments in 2027. More a stock-picking tape than a broad semi trade.",
+   "time": "2026-12-25 09:52",
+   "type": "reply",
+   "url": "https://x.com/AVGO_X_/status/2136278940469927959"
+  },
+  {
+   "ref_author": "",
+   "ref_url": "",
+   "text": "出口法案这下基本定了：特朗普改口说会签、不会否决。对 $AVGO，接下来真正决定影响大小的不是法案本身，而是实施细则——他说很多细节由总统决定。弹性还在，但芯片追踪和国会监督会变成长期合规成本，这笔账跑不掉。",
+   "time": "2026-12-25 08:58",
+   "type": "original",
+   "url": "https://x.com/AVGO_X_/status/2136265416045638027"
+  },
   {
    "url": "https://x.com/AVGO_X_/status/2136067067094913456",
    "time": "2026-12-24 19:50",
@@ -2566,5 +2606,5 @@
    "url": "https://x.com/AVGO_X_/status/2104384578622275763"
   }
  ],
- "updated": "2026-12-24"
+ "updated": "2026-12-25"
 }
