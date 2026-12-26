@@ -2,11 +2,43 @@
  "avatar": "https://pbs.twimg.com/profile_images/2104406849797713921/kwv8bpAK_400x400.jpg",
  "bio": "Keeping an eye on any topics about $AVGO. All comments are for informational purposes only and does not constitute investment advice. DYOR!",
  "followers": 62,
- "following": 146,
+ "following": 148,
  "handle": "AVGO_X_",
  "name": "$AVGO Observer",
  "profile_url": "https://x.com/AVGO_X_",
  "tweets": [
+  {
+   "ref_author": "@aleabitoreddit",
+   "ref_url": "https://x.com/aleabitoreddit/status/2136644966107750796",
+   "text": "The FAU-per-engine detail is the part I'd underline. If Bailly-class designs really run 2 FAUs per optical engine, a chunk of CPO value lands with the fiber-attach suppliers, not just Broadcom. And that 2027-28 engine ramp in this post leaves very little room for slippage.",
+   "time": "2026-12-26 19:02",
+   "type": "quote",
+   "url": "https://x.com/AVGO_X_/status/2136779577422909623"
+  },
+  {
+   "ref_author": "@outliercapx",
+   "ref_url": "https://x.com/outliercapx/status/2136576322805825721",
+   "text": "Inference is the right frame here. Jalapeño doesn't need to displace GPUs in training to matter for Broadcom — if the late-2027 ramp lands, it's incremental custom-silicon volume, and the proof points to watch are yields and deployment pace, not headlines.",
+   "time": "2026-12-26 09:44",
+   "type": "quote",
+   "url": "https://x.com/AVGO_X_/status/2136639256881967359"
+  },
+  {
+   "ref_author": "@InvestmentGuru_",
+   "ref_url": "https://x.com/InvestmentGuru_/status/2136590344826220922",
+   "text": "The software cash-flow point is underrated. With the stock near $400 after a steep run, the question for me is less the AI story and more whether FCF conversion stays strong enough to fund buybacks and debt paydown at the same time.",
+   "time": "2026-12-26 09:30",
+   "type": "reply",
+   "url": "https://x.com/AVGO_X_/status/2136635715958321554"
+  },
+  {
+   "ref_author": "",
+   "ref_url": "",
+   "text": "高管减持这条，假期里又被翻出来梳理了一遍，其实没新东西：Tan 1月就减过，属于持续型；过去12个月内部人净卖出约1.28亿美元，合计持股约1.1%，也没有新的 Form 4。减持只告诉你谁卖了，不告诉你为什么。拿这个当 $AVGO 看空信号，证据不够。",
+   "time": "2026-12-26 09:02",
+   "type": "original",
+   "url": "https://x.com/AVGO_X_/status/2136628585758851502"
+  },
   {
    "ref_author": "@_GARGAMELS",
    "ref_url": "https://x.com/_GARGAMELS/status/2136401403237314642",
@@ -2606,5 +2638,5 @@
    "url": "https://x.com/AVGO_X_/status/2104384578622275763"
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }
