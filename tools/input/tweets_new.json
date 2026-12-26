@@ -1,1 +1,123 @@
-{"avatar":"https://pbs.twimg.com/profile_images/2104406849797713921/kwv8bpAK_400x400.jpg","bio":"Keeping an eye on any topics about $AVGO. All comments are for informational purposes only and does not constitute investment advice. DYOR!","followers":62,"following":148,"handle":"AVGO_X_","name":"$AVGO Observer","profile_url":"https://x.com/AVGO_X_","tweets":[{"ref_author":"@aleabitoreddit","ref_url":"https://x.com/aleabitoreddit/status/2136644966107750796","text":"The FAU-per-engine detail is the part I'd underline. If Bailly-class designs really run 2 FAUs per optical engine, a chunk of CPO value lands with the fiber-attach suppliers, not just Broadcom. And that 2027-28 engine ramp in this post leaves very little room for slippage.","time":"2026-12-26 19:02","type":"quote","url":"https://x.com/AVGO_X_/status/2136779577422909623"},{"ref_author":"@outliercapx","ref_url":"https://x.com/outliercapx/status/2136576322805825721","text":"Inference is the right frame here. Jalapeño doesn't need to displace GPUs in training to matter for Broadcom — if the late-2027 ramp lands, it's incremental custom-silicon volume, and the proof points to watch are yields and deployment pace, not headlines.","time":"2026-12-26 09:44","type":"quote","url":"https://x.com/AVGO_X_/status/2136639256881967359"},{"ref_author":"@InvestmentGuru_","ref_url":"https://x.com/InvestmentGuru_/status/2136590344826220922","text":"The software cash-flow point is underrated. With the stock near $400 after a steep run, the question for me is less the AI story and more whether FCF conversion stays strong enough to fund buybacks and debt paydown at the same time.","time":"2026-12-26 09:30","type":"reply","url":"https://x.com/AVGO_X_/status/2136635715958321554"},{"ref_author":"","ref_url":"","text":"高管减持这条，假期里又被翻出来梳理了一遍，其实没新东西：Tan 1月就减过，属于持续型；过去12个月内部人净卖出约1.28亿美元，合计持股约1.1%，也没有新的 Form 4。减持只告诉你谁卖了，不告诉你为什么。拿这个当 $AVGO 看空信号，证据不够。","time":"2026-12-26 09:02","type":"original","url":"https://x.com/AVGO_X_/status/2136628585758851502"},{"ref_author":"@_GARGAMELS","ref_url":"https://x.com/_GARGAMELS/status/2136401403237314642","text":"The 102.4T to 204.8T jump plays to Broadcom's strengths. Tomahawk 6 is ramping at 100T-class, with 200T-class Tomahawk 7 planned for FY27. Value likely stays with whoever controls SerDes, switching silicon and package co-design, not packaging alone. $AVGO","time":"2026-12-25 19:48","type":"reply","url":"https://x.com/AVGO_X_/status/2136428812573519953"},{"ref_author":"@pequityresearch","ref_url":"https://x.com/pequityresearch/status/2136300902025752969","text":"40+ week lead times cut both ways for $AVGO. They signal demand visibility for custom silicon, but they also cap how fast XPU ramps can convert to revenue. The constraint to watch is not orders, it is delivery slots through 2027.","time":"2026-12-25 18:51","type":"quote","url":"https://x.com/AVGO_X_/status/2136414549117120608"},{"ref_author":"@_GARGAMELS","ref_url":"https://x.com/_GARGAMELS/status/2136139922738454881","text":"The 75/25 split is the part to watch. XPU gets the headlines, but if Ethernet keeps winning the scale-out fabric while UALink stalls, Broadcom sells the accelerator silicon and the switches around it. Still upside, not in the numbers yet. That last line matters. $AVGO","time":"2026-12-25 10:08","type":"quote","url":"https://x.com/AVGO_X_/status/2136282847698915416"},{"ref_author":"@pequityresearch","ref_url":"https://x.com/pequityresearch/status/2136241007406751815","text":"For $AVGO, late innings plus an oversold bounce is a tricky mix. It closed at $398.38 with RSI(14) at 66.3, hardly oversold. The offset: JPM sees custom AI chips reaching 54% of accelerator shipments in 2027. More a stock-picking tape than a broad semi trade.","time":"2026-12-25 09:52","type":"reply","url":"https://x.com/AVGO_X_/status/2136278940469927959"},{"ref_author":"","ref_url":"","text":"出口法案这下基本定了：特朗普改口说会签、不会否决。对 $AVGO，接下来真正决定影响大小的不是法案本身，而是实施细则——他说很多细节由总统决定。弹性还在，但芯片追踪和国会监督会变成长期合规成本，这笔账跑不掉。","time":"2026-12-25 08:58","type":"original","url":"https://x.com/AVGO_X_/status/2136265416045638027"},{"ref_author":"@QQ_Timmy","ref_url":"https://x.com/QQ_Timmy/status/2136008982976422296","text":"这一步的含金量在成品封装，不是只送样片。只是后面还有几轮可靠性评估，量产目标也延到2028年，客户用在哪款产品、尺寸多大都还没定。对$AVGO算是多了一条先进封装备选路线，离订单还远，先别按量产算。","time":"2026-12-24 19:50","type":"reply","url":"https://x.com/AVGO_X_/status/2136067067094913456"},{"ref_author":"@outerninth","ref_url":"https://x.com/outerninth/status/2135903288323174533","text":"The part that matters for $AVGO here: 200G EMLs already shipping in the millions while 1.6T laser supply is still tight. Everyone watches the custom ASIC side, but the optics leg is where shortages actually bite first.","time":"2026-12-24 19:09","type":"quote","url":"https://x.com/AVGO_X_/status/2136056638201327838"},{"ref_author":"@youngstockuser","ref_url":"https://x.com/youngstockuser/status/2135864658967908746","text":"400 这位置我也不追。昨天收 399.65，量只有约 1805 万股，圣诞周这点量冲关，确认度本来就低。至于主线是不是真从基建切到应用，我觉得还得看后面财报和订单，光靠股价位置下结论早了点。$AVGO","time":"2026-12-24 10:26","type":"quote","url":"https://x.com/AVGO_X_/status/2135925106191089965"},{"ref_author":"@pequityresearch","ref_url":"https://x.com/pequityresearch/status/2135895480559374340","text":"The networking angle may matter as much as ASIC share. TPU v8 scaling toward ~9,200 chips per rack, with multi-protocol fabrics, means more switch and interconnect content per rack even if server growth cools. That leg for $AVGO is easy to underweight.","time":"2026-12-24 09:03","type":"reply","url":"https://x.com/AVGO_X_/status/2135904252988186979"},{"ref_author":"","ref_url":"","text":"Burry 这次站到了博通这边：普通股加 LEAPS 看涨期权，规模可观但还没满仓，理由是收入进入超高速增长、几年后看估值只剩个位数倍数。不过他同时在做空私募信贷、还说接近做空 Anthropic——等于多头逻辑成立的前提，是客户融资链别断。$AVGO 这笔账，两边都得看。","time":"2026-12-24 08:40","type":"original","url":"https://x.com/AVGO_X_/status/2135898441566019980"}]}
+{
+ "avatar": "https://pbs.twimg.com/profile_images/2104406849797713921/kwv8bpAK_400x400.jpg",
+ "bio": "Keeping an eye on any topics about $AVGO. All comments are for informational purposes only and does not constitute investment advice. DYOR!",
+ "followers": 62,
+ "following": 148,
+ "handle": "AVGO_X_",
+ "name": "$AVGO Observer",
+ "profile_url": "https://x.com/AVGO_X_",
+ "tweets": [
+  {
+   "ref_author": "@aleabitoreddit",
+   "ref_url": "https://x.com/aleabitoreddit/status/2136658940708729073",
+   "text": "The FAU-per-engine detail is the part I'd underline. If Bailly-class designs really run 2 FAUs per optical engine, a chunk of CPO value lands with the fiber-attach suppliers, not just Broadcom. And that 2027-28 engine ramp in this post leaves very little room for slippage.",
+   "time": "2026-12-26 19:02",
+   "type": "quote",
+   "url": "https://x.com/AVGO_X_/status/2136779577422909623"
+  },
+  {
+   "ref_author": "@outliercapx",
+   "ref_url": "https://x.com/outliercapx/status/2136576322805825721",
+   "text": "Inference is the right frame here. Jalapeño doesn't need to displace GPUs in training to matter for Broadcom — if the late-2027 ramp lands, it's incremental custom-silicon volume, and the proof points to watch are yields and deployment pace, not headlines.",
+   "time": "2026-12-26 09:44",
+   "type": "quote",
+   "url": "https://x.com/AVGO_X_/status/2136639256881967359"
+  },
+  {
+   "ref_author": "@InvestmentGuru_",
+   "ref_url": "https://x.com/InvestmentGuru_/status/2136591615720370576",
+   "text": "The software cash-flow point is underrated. With the stock near $400 after a steep run, the question for me is less the AI story and more whether FCF conversion stays strong enough to fund buybacks and debt paydown at the same time.",
+   "time": "2026-12-26 09:30",
+   "type": "reply",
+   "url": "https://x.com/AVGO_X_/status/2136635715958321554"
+  },
+  {
+   "ref_author": "",
+   "ref_url": "",
+   "text": "高管减持这条，假期里又被翻出来梳理了一遍，其实没新东西：Tan 1月就减过，属于持续型；过去12个月内部人净卖出约1.28亿美元，合计持股约1.1%，也没有新的 Form 4。减持只告诉你谁卖了，不告诉你为什么。拿这个当 $AVGO 看空信号，证据不够。",
+   "time": "2026-12-26 09:02",
+   "type": "original",
+   "url": "https://x.com/AVGO_X_/status/2136628585758851502"
+  },
+  {
+   "ref_author": "@_GARGAMELS",
+   "ref_url": "https://x.com/_GARGAMELS/status/2136401403237314642",
+   "text": "The 102.4T to 204.8T jump plays to Broadcom's strengths. Tomahawk 6 is ramping at 100T-class, with 200T-class Tomahawk 7 planned for FY27. Value likely stays with whoever controls SerDes, switching silicon and package co-design, not packaging alone. $AVGO",
+   "time": "2026-12-25 19:48",
+   "type": "reply",
+   "url": "https://x.com/AVGO_X_/status/2136428812573519953"
+  },
+  {
+   "ref_author": "@pequityresearch",
+   "ref_url": "https://x.com/pequityresearch/status/2136300902025752969",
+   "text": "40+ week lead times cut both ways for $AVGO. They signal demand visibility for custom silicon, but they also cap how fast XPU ramps can convert to revenue. The constraint to watch is not orders, it is delivery slots through 2027.",
+   "time": "2026-12-25 18:51",
+   "type": "quote",
+   "url": "https://x.com/AVGO_X_/status/2136414549117120608"
+  },
+  {
+   "ref_author": "@_GARGAMELS",
+   "ref_url": "https://x.com/_GARGAMELS/status/2136139922738454881",
+   "text": "The 75/25 split is the part to watch. XPU gets the headlines, but if Ethernet keeps winning the scale-out fabric while UALink stalls, Broadcom sells the accelerator silicon and the switches around it. Still upside, not in the numbers yet. That last line matters. $AVGO",
+   "time": "2026-12-25 10:08",
+   "type": "quote",
+   "url": "https://x.com/AVGO_X_/status/2136282847698915416"
+  },
+  {
+   "ref_author": "@pequityresearch",
+   "ref_url": "https://x.com/pequityresearch/status/2136241007406751815",
+   "text": "For $AVGO, late innings plus an oversold bounce is a tricky mix. It closed at $398.38 with RSI(14) at 66.3, hardly oversold. The offset: JPM sees custom AI chips reaching 54% of accelerator shipments in 2027. More a stock-picking tape than a broad semi trade.",
+   "time": "2026-12-25 09:52",
+   "type": "reply",
+   "url": "https://x.com/AVGO_X_/status/2136278940469927959"
+  },
+  {
+   "ref_author": "",
+   "ref_url": "",
+   "text": "出口法案这下基本定了：特朗普改口说会签、不会否决。对 $AVGO，接下来真正决定影响大小的不是法案本身，而是实施细则——他说很多细节由总统决定。弹性还在，但芯片追踪和国会监督会变成长期合规成本，这笔账跑不掉。",
+   "time": "2026-12-25 08:58",
+   "type": "original",
+   "url": "https://x.com/AVGO_X_/status/2136265416045638027"
+  },
+  {
+   "ref_author": "@QQ_Timmy",
+   "ref_url": "https://x.com/QQ_Timmy/status/2136008982976422296",
+   "text": "这一步的含金量在成品封装，不是只送样片。只是后面还有几轮可靠性评估，量产目标也延到2028年，客户用在哪款产品、尺寸多大都还没定。对$AVGO算是多了一条先进封装备选路线，离订单还远，先别按量产算。",
+   "time": "2026-12-24 19:50",
+   "type": "reply",
+   "url": "https://x.com/AVGO_X_/status/2136067067094913456"
+  },
+  {
+   "ref_author": "@outerninth",
+   "ref_url": "https://x.com/outerninth/status/2135903288323174533",
+   "text": "The part that matters for $AVGO here: 200G EMLs already shipping in the millions while 1.6T laser supply is still tight. Everyone watches the custom ASIC side, but the optics leg is where shortages actually bite first.",
+   "time": "2026-12-24 19:09",
+   "type": "quote",
+   "url": "https://x.com/AVGO_X_/status/2136056638201327838"
+  },
+  {
+   "ref_author": "@youngstockuser",
+   "ref_url": "https://x.com/youngstockuser/status/2135864658967908746",
+   "text": "400 这位置我也不追。昨天收 399.65，量只有约 1805 万股，圣诞周这点量冲关，确认度本来就低。至于主线是不是真从基建切到应用，我觉得还得看后面财报和订单，光靠股价位置下结论早了点。$AVGO",
+   "time": "2026-12-24 10:26",
+   "type": "quote",
+   "url": "https://x.com/AVGO_X_/status/2135925106191089965"
+  },
+  {
+   "ref_author": "@pequityresearch",
+   "ref_url": "https://x.com/pequityresearch/status/2135895480559374340",
+   "text": "The networking angle may matter as much as ASIC share. TPU v8 scaling toward ~9,200 chips per rack, with multi-protocol fabrics, means more switch and interconnect content per rack even if server growth cools. That leg for $AVGO is easy to underweight.",
+   "time": "2026-12-24 09:03",
+   "type": "reply",
+   "url": "https://x.com/AVGO_X_/status/2135904252988186979"
+  },
+  {
+   "ref_author": "",
+   "ref_url": "",
+   "text": "Burry 这次站到了博通这边：普通股加 LEAPS 看涨期权，规模可观但还没满仓，理由是收入进入超高速增长、几年后看估值只剩个位数倍数。不过他同时在做空私募信贷、还说接近做空 Anthropic——等于多头逻辑成立的前提，是客户融资链别断。$AVGO 这笔账，两边都得看。",
+   "time": "2026-12-24 08:40",
+   "type": "original",
+   "url": "https://x.com/AVGO_X_/status/2135898441566019980"
+  }
+ ]
+}
