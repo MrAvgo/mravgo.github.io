@@ -2,11 +2,51 @@
  "avatar": "https://pbs.twimg.com/profile_images/2104406849797713921/kwv8bpAK_400x400.jpg",
  "bio": "Keeping an eye on any topics about $AVGO. All comments are for informational purposes only and does not constitute investment advice. DYOR!",
  "followers": 62,
- "following": 148,
+ "following": 149,
  "handle": "AVGO_X_",
  "name": "$AVGO Observer",
  "profile_url": "https://x.com/AVGO_X_",
  "tweets": [
+  {
+   "ref_author": "@QQ_Timmy",
+   "ref_url": "https://x.com/QQ_Timmy/status/2137131478714912877",
+   "text": "大摩这份名单里，博通被放在 AI 芯片一侧，而不是电力和设备那侧，定位其实很清楚：它赚的是定制硅和网络互连的钱。电力缺口再大，也得先变成客户的资本开支和实际订单，才轮得到 $AVGO。",
+   "time": "2026-12-27 19:38",
+   "type": "reply",
+   "url": "https://x.com/AVGO_X_/status/2137151107722010703"
+  },
+  {
+   "ref_author": "@MilkRoadStocks",
+   "ref_url": "https://x.com/MilkRoadStocks/status/2137020693669961979",
+   "text": "The switching-cost point is the part I'd underline. Once a frontier lab tunes its models around custom silicon and the networking around it, $AVGO isn't selling a chip anymore — it's embedded in the training stack. That stickiness is what has to hold as volumes scale.",
+   "time": "2026-12-27 19:08",
+   "type": "quote",
+   "url": "https://x.com/AVGO_X_/status/2137143553600225465"
+  },
+  {
+   "ref_author": "@pequityresearch",
+   "ref_url": "https://x.com/pequityresearch/status/2136901351447646272",
+   "text": "The unit math is the story here: 16M accelerators in CY26 to 32M by CY28. For $AVGO that growth only turns into revenue if its XPU share holds while supply slots stay tight — volume helps, share decides.",
+   "time": "2026-12-27 10:11",
+   "type": "quote",
+   "url": "https://x.com/AVGO_X_/status/2137008423762055470"
+  },
+  {
+   "ref_author": "@pequityresearch",
+   "ref_url": "https://x.com/pequityresearch/status/2136988734963245199",
+   "text": "That $120B is Google-side TPU revenue, not Broadcom's take. For $AVGO the real question is how much silicon and networking content sits in each TPU generation, and whether CoWoS slots let it ship on schedule.",
+   "time": "2026-12-27 09:36",
+   "type": "reply",
+   "url": "https://x.com/AVGO_X_/status/2136999549185204501"
+  },
+  {
+   "ref_author": "",
+   "ref_url": "",
+   "text": "一组新数字挺能说明问题：摩根大通资产管理测算，前沿实验室已宣布的算力协议约43.86GW，博通定制芯片约10GW、占23%，是单一最大份额；定制芯片合计52.4%，英伟达GPU约28%。但这是计划容量，不是已交付收入，中间还隔着产能、电力和客户融资。$AVGO",
+   "time": "2026-12-27 09:19",
+   "type": "original",
+   "url": "https://x.com/AVGO_X_/status/2136995418949259696"
+  },
   {
    "ref_author": "@aleabitoreddit",
    "ref_url": "https://x.com/aleabitoreddit/status/2136658940708729073",
@@ -2638,5 +2678,5 @@
    "url": "https://x.com/AVGO_X_/status/2104384578622275763"
   }
  ],
- "updated": "2026-12-26"
+ "updated": "2026-12-27"
 }
