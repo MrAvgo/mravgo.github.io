@@ -6,6 +6,13 @@
     <description>Broadcom (NASDAQ: AVGO) 中文每日投资简报</description>
     <language>zh-CN</language>
     <item>
+      <title>AVGO 日报 2026-12-27：周末休市：特朗普表态将签出口法案未见签署确认，定制芯片占前沿算力协议过半</title>
+      <link>https://avgo.pages.dev/briefs/2026-12-27</link>
+      <guid>https://avgo.pages.dev/briefs/2026-12-27</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 +0800</pubDate>
+      <description>周五圣诞休市、周末无交易，最新收盘仍为周四（12/24）提前收盘 &lt;span class=&quot;num&quot;&gt;$%%PRICE%%&lt;/span&gt;（&lt;span class=&quot;num&quot;&gt;%%CHANGE_PCT%%&lt;/span&gt;），盘后约 &lt;span class=&quot;num&quot;&gt;$396.79&lt;/span&gt;；明日（12/28）恢复交易。；今日关注：特朗普 12/24 表态将签署出口管制法案、不否决，截至 12/26 报道仍未见签署确认，期限约 1/1，不签署亦自动成法。；摩根大通 AI Tracker 12 月口径（VLSI Korea 12/26 测算）：定制芯片占已宣布前沿实验室算力协议约 &lt;span class=&quot;num&quot;&gt;52.4%&lt;/span&gt;，博通定制芯片约 &lt;span class=&quot;num&quot;&gt;10GW&lt;/span&gt; 居首。</description>
+    </item>
+    <item>
       <title>AVGO 日报 2026-12-26：圣诞休市无新交易：中方两部委警告坚决反制出口法案，法案仍待签署</title>
       <link>https://avgo.pages.dev/briefs/2026-12-26</link>
       <guid>https://avgo.pages.dev/briefs/2026-12-26</guid>
@@ -137,13 +144,6 @@
       <guid>https://avgo.pages.dev/briefs/2026-12-08</guid>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0800</pubDate>
       <description>周一收盘 &lt;span class=&quot;num&quot;&gt;$%%PRICE%%&lt;/span&gt;（&lt;span class=&quot;num&quot;&gt;%%CHANGE_PCT%%&lt;/span&gt;），盘中一度跌至 &lt;span class=&quot;num&quot;&gt;$300.75&lt;/span&gt;；盘后约 &lt;span class=&quot;num&quot;&gt;$308.80&lt;/span&gt;；12/9 财报（同日美联储决议）为下一个催化剂。；今日关注：WSJ 证实 OpenAI 年化收入停滞约 $500 亿、较 Q4 内部目标低近 20%；Anthropic 招股书披露博通提供最高约 $420 亿信贷额度、未提取。；评级：MarketBeat 仍为 Moderate Buy（&lt;span class=&quot;num&quot;&gt;43&lt;/span&gt; 家），平均目标价 &lt;span class=&quot;num&quot;&gt;$523.70&lt;/span&gt; 不变，按收盘计隐含约 &lt;span class=&quot;num&quot;&gt;+68.8%&lt;/span&gt;；12/7 无新评级变化。</description>
-    </item>
-    <item>
-      <title>AVGO 日报 2026-12-07：台积电晶圆分配受限，12/9 财报定方向</title>
-      <link>https://avgo.pages.dev/briefs/2026-12-07</link>
-      <guid>https://avgo.pages.dev/briefs/2026-12-07</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0800</pubDate>
-      <description>周一盘前尚未开始，最新价仍为周五收盘 &lt;span class=&quot;num&quot;&gt;$%%PRICE%%&lt;/span&gt;（&lt;span class=&quot;num&quot;&gt;%%CHANGE_PCT%%&lt;/span&gt;）；盘后进一步走低至 &lt;span class=&quot;num&quot;&gt;$312.20&lt;/span&gt;（-1.57%）；12/9 财报（同日美联储决议）为下一个催化剂。；今日关注：TIKR 12/6——台积电魏哲家对陈福阳称“还有其他好朋友”，晶圆分配成 FY27 指引上行空间的上限；英伟达 10-Q 延期细节曝光（内控重大缺陷，补交截止同为 12/9）。；评级：MarketBeat 仍为 Moderate Buy（&lt;span class=&quot;num&quot;&gt;45&lt;/span&gt; 家），平均目标价 &lt;span class=&quot;num&quot;&gt;$523.70&lt;/span&gt; 不变，按收盘计隐含约 &lt;span class=&quot;num&quot;&gt;+65.1%&lt;/span&gt;；周末无新评级变化。</description>
     </item>
   </channel>
 </rss>
