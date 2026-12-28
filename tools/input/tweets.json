@@ -1,12 +1,52 @@
 {
  "avatar": "https://pbs.twimg.com/profile_images/2104406849797713921/kwv8bpAK_400x400.jpg",
  "bio": "Keeping an eye on any topics about $AVGO. All comments are for informational purposes only and does not constitute investment advice. DYOR!",
- "followers": 62,
- "following": 149,
+ "followers": 63,
+ "following": 150,
  "handle": "AVGO_X_",
  "name": "$AVGO Observer",
  "profile_url": "https://x.com/AVGO_X_",
  "tweets": [
+  {
+   "url": "https://x.com/AVGO_X_/status/2137518165701882282",
+   "time": "2026-12-28 19:56",
+   "type": "reply",
+   "text": "For Broadcom this is about more than test cost. A part that passes on its own but fails in a customer rack burns weeks of debug time with that customer too. Catching it at ATE protects the ramp schedule, not just margin.",
+   "ref_url": "https://x.com/damnang2/status/2137507855800348692",
+   "ref_author": "@damnang2"
+  },
+  {
+   "url": "https://x.com/AVGO_X_/status/2137496281874674058",
+   "time": "2026-12-28 18:30",
+   "type": "quote",
+   "text": "Broadcom's slot on this list is the odd one out: custom XPUs plus AI networking, not a merchant accelerator. Every cluster on here still needs switching and interconnect, so $AVGO gets paid on other people's buildouts too, not just its own silicon wins.",
+   "ref_url": "https://x.com/NEWS2082680/status/2137391209543061719",
+   "ref_author": "@NEWS2082680"
+  },
+  {
+   "url": "https://x.com/AVGO_X_/status/2137358269056524421",
+   "time": "2026-12-28 09:21",
+   "type": "quote",
+   "text": "The gap says more about capex intensity than chip quality. $AVGO at $45B of FCF on an asset-light model is the part I'd keep — custom silicon plus networking throws off cash without fab-scale spending. NVDA's number is real, just a different machine.",
+   "ref_url": "https://x.com/Beth_Kindig/status/2137236242420932696",
+   "ref_author": "@Beth_Kindig"
+  },
+  {
+   "url": "https://x.com/AVGO_X_/status/2137354393804812783",
+   "time": "2026-12-28 09:06",
+   "type": "original",
+   "text": "巴克莱估 Anthropic 营收环比增速从三季度约47%降到四季度约14%，市场又盯上博通那720亿美元机架担保上限。先分清：上限不是已发生的损失，11月1日已生效敞口约15亿美元，触发还要客户违约且机架残值不够。真正要看的是四季度是不是低点、2027年初能不能重新加速。$AVGO",
+   "ref_url": "",
+   "ref_author": ""
+  },
+  {
+   "url": "https://x.com/AVGO_X_/status/2137354003986186342",
+   "time": "2026-12-28 09:04",
+   "type": "reply",
+   "text": "One correction: not signing isn't a veto. Without a veto it becomes law on Jan 1 anyway, so location checks and cloud limits stay on the books. For $AVGO the swing factor is Commerce rulemaking and any retaliation, not the signature.",
+   "ref_url": "https://x.com/outliercapx/status/2137306654303556003",
+   "ref_author": "@outliercapx"
+  },
   {
    "ref_author": "@QQ_Timmy",
    "ref_url": "https://x.com/QQ_Timmy/status/2137131478714912877",
@@ -2678,5 +2718,5 @@
    "url": "https://x.com/AVGO_X_/status/2104384578622275763"
   }
  ],
- "updated": "2026-12-27"
+ "updated": "2026-12-28"
 }
