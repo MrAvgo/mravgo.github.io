@@ -6,6 +6,13 @@
     <description>Broadcom (NASDAQ: AVGO) 中文每日投资简报</description>
     <language>zh-CN</language>
     <item>
+      <title>AVGO 日报 2026-12-28：特朗普改口不签出口法案但放行成法，巴克莱估 Anthropic 增速放缓</title>
+      <link>https://avgo.pages.dev/briefs/2026-12-28</link>
+      <guid>https://avgo.pages.dev/briefs/2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0800</pubDate>
+      <description>周五圣诞休市、周末无交易，最新收盘仍为周四（12/24）提前收盘 &lt;span class=&quot;num&quot;&gt;$%%PRICE%%&lt;/span&gt;（&lt;span class=&quot;num&quot;&gt;%%CHANGE_PCT%%&lt;/span&gt;），盘后约 &lt;span class=&quot;num&quot;&gt;$396.79&lt;/span&gt;；今日（12/28）美股恢复交易，假期消息面首次定价。；今日关注：特朗普 12/27 改口称不签署出口管制法案、但不否决放行，法案将于 1/1 自动成法（AP）。；巴克莱估 Anthropic 季度营收增速由 Q3 约 &lt;span class=&quot;num&quot;&gt;47%&lt;/span&gt; 放缓至 Q4 约 &lt;span class=&quot;num&quot;&gt;14%&lt;/span&gt; 并称 Q4 为低点；博通机架残值担保上限合计 &lt;span class=&quot;num&quot;&gt;720 亿美元&lt;/span&gt; 再成焦点（TIKR 12/27）。</description>
+    </item>
+    <item>
       <title>AVGO 日报 2026-12-27：周末休市：特朗普表态将签出口法案未见签署确认，定制芯片占前沿算力协议过半</title>
       <link>https://avgo.pages.dev/briefs/2026-12-27</link>
       <guid>https://avgo.pages.dev/briefs/2026-12-27</guid>
@@ -137,13 +144,6 @@
       <guid>https://avgo.pages.dev/briefs/2026-12-09</guid>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0800</pubDate>
       <description>周二收盘 &lt;span class=&quot;num&quot;&gt;$%%PRICE%%&lt;/span&gt;（&lt;span class=&quot;num&quot;&gt;%%CHANGE_PCT%%&lt;/span&gt;），盘中低见 &lt;span class=&quot;num&quot;&gt;$305.55&lt;/span&gt; 后收回；盘后约 &lt;span class=&quot;num&quot;&gt;$310.48&lt;/span&gt;；今晚财报（同日美联储决议）为下一个催化剂。；今日关注：TOPPAN 宣布 AST 新加坡基板厂新增二期量产线，2028 财年内投运，2031 财年产能目标为 2025 财年的 2.75 倍以上；一期 12 月量产启动。；评级：MarketBeat 仍为 Moderate Buy（&lt;span class=&quot;num&quot;&gt;39&lt;/span&gt; 家），平均目标价 &lt;span class=&quot;num&quot;&gt;$523.70&lt;/span&gt; 不变，按收盘计隐含约 &lt;span class=&quot;num&quot;&gt;+67.8%&lt;/span&gt;；12/8 美银、摩根士丹利、Bernstein 均重申 Buy。</description>
-    </item>
-    <item>
-      <title>AVGO 日报 2026-12-08：OpenAI 收入停滞实锤，12/9 财报定方向</title>
-      <link>https://avgo.pages.dev/briefs/2026-12-08</link>
-      <guid>https://avgo.pages.dev/briefs/2026-12-08</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0800</pubDate>
-      <description>周一收盘 &lt;span class=&quot;num&quot;&gt;$%%PRICE%%&lt;/span&gt;（&lt;span class=&quot;num&quot;&gt;%%CHANGE_PCT%%&lt;/span&gt;），盘中一度跌至 &lt;span class=&quot;num&quot;&gt;$300.75&lt;/span&gt;；盘后约 &lt;span class=&quot;num&quot;&gt;$308.80&lt;/span&gt;；12/9 财报（同日美联储决议）为下一个催化剂。；今日关注：WSJ 证实 OpenAI 年化收入停滞约 $500 亿、较 Q4 内部目标低近 20%；Anthropic 招股书披露博通提供最高约 $420 亿信贷额度、未提取。；评级：MarketBeat 仍为 Moderate Buy（&lt;span class=&quot;num&quot;&gt;43&lt;/span&gt; 家），平均目标价 &lt;span class=&quot;num&quot;&gt;$523.70&lt;/span&gt; 不变，按收盘计隐含约 &lt;span class=&quot;num&quot;&gt;+68.8%&lt;/span&gt;；12/7 无新评级变化。</description>
     </item>
   </channel>
 </rss>
