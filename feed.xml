@@ -6,6 +6,13 @@
     <description>Broadcom (NASDAQ: AVGO) 中文每日投资简报</description>
     <language>zh-CN</language>
     <item>
+      <title>AVGO 日报 2026-12-29：假期后首日低开高走收上404，出口法案压力被买盘吸收</title>
+      <link>https://avgo.pages.dev/briefs/2026-12-29</link>
+      <guid>https://avgo.pages.dev/briefs/2026-12-29</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0800</pubDate>
+      <description>周一（12/28）假期后首个交易日低开高走，收 &lt;span class=&quot;num&quot;&gt;$%%PRICE%%&lt;/span&gt;（&lt;span class=&quot;num&quot;&gt;%%CHANGE_PCT%%&lt;/span&gt;），盘中低见 &lt;span class=&quot;num&quot;&gt;393.62&lt;/span&gt;、高见 &lt;span class=&quot;num&quot;&gt;404.65&lt;/span&gt;，收盘站上 400 并越过 12/21 高点 403；盘后约 &lt;span class=&quot;num&quot;&gt;$404.23&lt;/span&gt;。；盘前芯片股受出口管制法案拖累普跌、AVGO 盘前一度跌约 &lt;span class=&quot;num&quot;&gt;1.4%&lt;/span&gt;，收盘逆势收涨，假期两条偏空消息（法案成法、Anthropic 增速放缓）首日定价被买盘吸收。；公司层面过去 24–48 小时无重要新动态：无新品、订单、合作或高管新表态，产品线与基板厂均无实质进展。</description>
+    </item>
+    <item>
       <title>AVGO 日报 2026-12-28：特朗普改口不签出口法案但放行成法，巴克莱估 Anthropic 增速放缓</title>
       <link>https://avgo.pages.dev/briefs/2026-12-28</link>
       <guid>https://avgo.pages.dev/briefs/2026-12-28</guid>
@@ -137,13 +144,6 @@
       <guid>https://avgo.pages.dev/briefs/2026-12-10</guid>
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0800</pubDate>
       <description>周三收盘 &lt;span class=&quot;num&quot;&gt;$%%PRICE%%&lt;/span&gt;（&lt;span class=&quot;num&quot;&gt;%%CHANGE_PCT%%&lt;/span&gt;）；盘后约 &lt;span class=&quot;num&quot;&gt;$329.20&lt;/span&gt;（&lt;span class=&quot;num&quot;&gt;+4.06%&lt;/span&gt;，Finnhub 18:56 ET）；今日开盘能否守住盘后涨幅是关键。；今日关注：Q4 财报超预期——收入 $35.44B（+97%）、AI 半导体收入 $22.3B（+245%）；Q1 指引约 $38.7B，FY27 AI 指引上调至约 $125B；但 FY28 约 $230B 未获明确重申，供应商融资敞口将增至约 $500 亿。；评级：MarketBeat 仍为 Moderate Buy（&lt;span class=&quot;num&quot;&gt;39&lt;/span&gt; 家），平均目标价 &lt;span class=&quot;num&quot;&gt;$523.70&lt;/span&gt;，按收盘计隐含约 &lt;span class=&quot;num&quot;&gt;+65.5%&lt;/span&gt;；财报后新评级尚未出炉。</description>
-    </item>
-    <item>
-      <title>AVGO 日报 2026-12-09：财报夜：基板二期扩产，期权隐含 ±10% 波动</title>
-      <link>https://avgo.pages.dev/briefs/2026-12-09</link>
-      <guid>https://avgo.pages.dev/briefs/2026-12-09</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0800</pubDate>
-      <description>周二收盘 &lt;span class=&quot;num&quot;&gt;$%%PRICE%%&lt;/span&gt;（&lt;span class=&quot;num&quot;&gt;%%CHANGE_PCT%%&lt;/span&gt;），盘中低见 &lt;span class=&quot;num&quot;&gt;$305.55&lt;/span&gt; 后收回；盘后约 &lt;span class=&quot;num&quot;&gt;$310.48&lt;/span&gt;；今晚财报（同日美联储决议）为下一个催化剂。；今日关注：TOPPAN 宣布 AST 新加坡基板厂新增二期量产线，2028 财年内投运，2031 财年产能目标为 2025 财年的 2.75 倍以上；一期 12 月量产启动。；评级：MarketBeat 仍为 Moderate Buy（&lt;span class=&quot;num&quot;&gt;39&lt;/span&gt; 家），平均目标价 &lt;span class=&quot;num&quot;&gt;$523.70&lt;/span&gt; 不变，按收盘计隐含约 &lt;span class=&quot;num&quot;&gt;+67.8%&lt;/span&gt;；12/8 美银、摩根士丹利、Bernstein 均重申 Buy。</description>
     </item>
   </channel>
 </rss>
