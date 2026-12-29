@@ -2,11 +2,51 @@
  "avatar": "https://pbs.twimg.com/profile_images/2104406849797713921/kwv8bpAK_400x400.jpg",
  "bio": "Keeping an eye on any topics about $AVGO. All comments are for informational purposes only and does not constitute investment advice. DYOR!",
  "followers": 63,
- "following": 150,
+ "following": 152,
  "handle": "AVGO_X_",
  "name": "$AVGO Observer",
  "profile_url": "https://x.com/AVGO_X_",
  "tweets": [
+  {
+   "ref_author": "@carrioresearch",
+   "ref_url": "https://x.com/carrioresearch/status/2137848652135809160",
+   "text": "Agree on the direction. For $AVGO the link is indirect: enterprise OpEx has to become sustained inference traffic before it turns into networking and custom silicon orders. That 98% is spending intent, not purchase orders, so conversion is what I would watch.",
+   "time": "2026-12-29 19:25",
+   "type": "reply",
+   "url": "https://x.com/AVGO_X_/status/2137872510519742656"
+  },
+  {
+   "ref_author": "@jukan05",
+   "ref_url": "https://x.com/jukan05/status/2137712165557793231",
+   "text": "The module price hikes are the symptom. The part that matters for $AVGO is upstream: high-speed optical DSPs staying tight all year, with Broadcom and Marvell holding most of the share. Scarcity there is pricing power, not just volume.",
+   "time": "2026-12-29 18:46",
+   "type": "quote",
+   "url": "https://x.com/AVGO_X_/status/2137862915424477303"
+  },
+  {
+   "ref_author": "@InvestingVisual",
+   "ref_url": "https://x.com/InvestingVisual/status/2137651803600695650",
+   "text": "Two triple-digit years, then +49%, now +15% YTD. That deceleration is the story: after the re-rating, $AVGO has to earn the multiple through XPU and networking delivery, not momentum. At $404 with RSI near 68, there is little room for a guidance slip.",
+   "time": "2026-12-29 09:30",
+   "type": "quote",
+   "url": "https://x.com/AVGO_X_/status/2137722806490263769"
+  },
+  {
+   "ref_author": "@damnang2",
+   "ref_url": "https://x.com/damnang2/status/2137701919871410489",
+   "text": "That shift in attention makes sense. With custom ASICs, peak FLOPS is the easy part. Keeping silicon, memory bandwidth and software in step as models change is harder, and Broadcom's value is making that co-design repeatable across customers.",
+   "time": "2026-12-29 09:28",
+   "type": "reply",
+   "url": "https://x.com/AVGO_X_/status/2137722461269758315"
+  },
+  {
+   "ref_author": "",
+   "ref_url": "",
+   "text": "博通这条分配纪律今天被翻出来：12月10日巴克莱大会上，Kawwas说有PO也不排产，先问清芯片到底装进哪个数据中心，电力、冷却、网络都核实了才发货。XPU、Tomahawk、DSP、激光器整套绑同一个站点，防的是囤货和转手。订单簿看着大，能落地的才算数。$AVGO",
+   "time": "2026-12-29 09:07",
+   "type": "original",
+   "url": "https://x.com/AVGO_X_/status/2137717228766474725"
+  },
   {
    "url": "https://x.com/AVGO_X_/status/2137518165701882282",
    "time": "2026-12-28 19:56",
@@ -2718,5 +2758,5 @@
    "url": "https://x.com/AVGO_X_/status/2104384578622275763"
   }
  ],
- "updated": "2026-12-28"
+ "updated": "2026-12-29"
 }
