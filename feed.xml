@@ -6,6 +6,13 @@
     <description>Broadcom (NASDAQ: AVGO) 中文每日投资简报</description>
     <language>zh-CN</language>
     <item>
+      <title>AVGO 日报 2026-12-30：冲高405后回落收398下方，Frore冷板与光DSP紧缺成新看点</title>
+      <link>https://avgo.pages.dev/briefs/2026-12-30</link>
+      <guid>https://avgo.pages.dev/briefs/2026-12-30</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0800</pubDate>
+      <description>周二（12/29）冲高回落，收 &lt;span class=&quot;num&quot;&gt;$%%PRICE%%&lt;/span&gt;（&lt;span class=&quot;num&quot;&gt;%%CHANGE_PCT%%&lt;/span&gt;），盘中高见 &lt;span class=&quot;num&quot;&gt;405.65&lt;/span&gt; 后未能守住 400 与周一高点，盘后约 &lt;span class=&quot;num&quot;&gt;$397.00&lt;/span&gt;。；Frore Systems 12/29 宣布与博通合作，为下一代 3.5D XPU 定制 LiquidJet 冷板，芯片功耗超过 &lt;span class=&quot;num&quot;&gt;3000W&lt;/span&gt;；订单、客户与出货时间均未披露。；光模块现货涨价信号强化：800G 约涨 &lt;span class=&quot;num&quot;&gt;10%&lt;/span&gt;、1.6T 约涨 &lt;span class=&quot;num&quot;&gt;25%–30%&lt;/span&gt;，核心瓶颈是博通与 Marvell 主导的高端 DSP 紧缺，但涨价并非全行业统一、长约价格未确认。</description>
+    </item>
+    <item>
       <title>AVGO 日报 2026-12-29：假期后首日低开高走收上404，出口法案压力被买盘吸收</title>
       <link>https://avgo.pages.dev/briefs/2026-12-29</link>
       <guid>https://avgo.pages.dev/briefs/2026-12-29</guid>
@@ -137,13 +144,6 @@
       <guid>https://avgo.pages.dev/briefs/2026-12-11</guid>
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0800</pubDate>
       <description>周四收盘 &lt;span class=&quot;num&quot;&gt;$%%PRICE%%&lt;/span&gt;（&lt;span class=&quot;num&quot;&gt;%%CHANGE_PCT%%&lt;/span&gt;）；盘中一度冲至 &lt;span class=&quot;num&quot;&gt;$345.70&lt;/span&gt;（较前收 &lt;span class=&quot;num&quot;&gt;+9.3%&lt;/span&gt;）后大幅回落，几乎回吐全部盘中涨幅；盘后约 &lt;span class=&quot;num&quot;&gt;$319.11&lt;/span&gt;（&lt;span class=&quot;num&quot;&gt;-1.10%&lt;/span&gt;，Finnhub 18:50 ET）。；今日关注：财报后评级潮分化——Baird 上调至 $690、摩根大通上调至 $600，多家下调目标价；Tomahawk 7 计划 2027 年底推出；传 SpaceX 或为第五家定制 XPU 客户；供应商融资深度报道再发酵。；评级：MarketBeat 仍为 Moderate Buy（&lt;span class=&quot;num&quot;&gt;40&lt;/span&gt; 家），平均目标价 &lt;span class=&quot;num&quot;&gt;$520.46&lt;/span&gt;，按收盘计隐含约 &lt;span class=&quot;num&quot;&gt;+61.3%&lt;/span&gt;；财报后 14 家机构笔记中 3 家上调、7 家下调、4 家维持。</description>
-    </item>
-    <item>
-      <title>AVGO 日报 2026-12-10：财报超预期：Q4 AI 收入 $22.3B，FY27 指引上调至 $125B</title>
-      <link>https://avgo.pages.dev/briefs/2026-12-10</link>
-      <guid>https://avgo.pages.dev/briefs/2026-12-10</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0800</pubDate>
-      <description>周三收盘 &lt;span class=&quot;num&quot;&gt;$%%PRICE%%&lt;/span&gt;（&lt;span class=&quot;num&quot;&gt;%%CHANGE_PCT%%&lt;/span&gt;）；盘后约 &lt;span class=&quot;num&quot;&gt;$329.20&lt;/span&gt;（&lt;span class=&quot;num&quot;&gt;+4.06%&lt;/span&gt;，Finnhub 18:56 ET）；今日开盘能否守住盘后涨幅是关键。；今日关注：Q4 财报超预期——收入 $35.44B（+97%）、AI 半导体收入 $22.3B（+245%）；Q1 指引约 $38.7B，FY27 AI 指引上调至约 $125B；但 FY28 约 $230B 未获明确重申，供应商融资敞口将增至约 $500 亿。；评级：MarketBeat 仍为 Moderate Buy（&lt;span class=&quot;num&quot;&gt;39&lt;/span&gt; 家），平均目标价 &lt;span class=&quot;num&quot;&gt;$523.70&lt;/span&gt;，按收盘计隐含约 &lt;span class=&quot;num&quot;&gt;+65.5%&lt;/span&gt;；财报后新评级尚未出炉。</description>
     </item>
   </channel>
 </rss>
