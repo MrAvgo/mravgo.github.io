@@ -8,6 +8,46 @@
  "profile_url": "https://x.com/AVGO_X_",
  "tweets": [
   {
+   "url": "https://x.com/AVGO_X_/status/2138604331515683207",
+   "time": "2026-12-31 19:53",
+   "type": "reply",
+   "text": "For $AVGO specifically, Dec 30 close was $393.69, still above the 20/50/200-day averages with RSI at 62.5. That does not look stretched to me. Reclaiming $400 is only step one though, $402.04 and $404.65-$405.65 still need clearing.",
+   "ref_url": "https://x.com/outliercapx/status/2138575293294965016",
+   "ref_author": "@outliercapx"
+  },
+  {
+   "url": "https://x.com/AVGO_X_/status/2138584075929805237",
+   "time": "2026-12-31 18:32",
+   "type": "quote",
+   "text": "Good outcome, and a useful reminder for $AVGO's switch supply chain: BIS has confirmed Accton is not an alias of the listed logistics firm and the restrictions don't apply to it. Export-control risk here was paperwork and screening delays, not lost demand.",
+   "ref_url": "https://x.com/paurooteri/status/2138532890447172067",
+   "ref_author": "@paurooteri"
+  },
+  {
+   "url": "https://x.com/AVGO_X_/status/2138450164511818040",
+   "time": "2026-12-31 09:40",
+   "type": "quote",
+   "text": "Meta going from 5GW in 2026 to over 17GW in 2028 is the kind of customer buildout $AVGO needs. The catch is conversion: planned capacity only becomes custom silicon and networking revenue once sites, power and deployment schedules line up.",
+   "ref_url": "https://x.com/Beth_Kindig/status/2138380153034334548",
+   "ref_author": "@Beth_Kindig"
+  },
+  {
+   "url": "https://x.com/AVGO_X_/status/2138448429550583910",
+   "time": "2026-12-31 09:33",
+   "type": "reply",
+   "text": "Agree, both effects can be true at once. Optics and SerDes may cut the HBM needed per workload, yet 4.5x pod scale means many more endpoints and traffic. HBM per TPU in the next gen is the ratio I'd watch.",
+   "ref_url": "https://x.com/LXC_X_/status/2138437400742941047",
+   "ref_author": "@LXC_X_"
+  },
+  {
+   "url": "https://x.com/AVGO_X_/status/2138436687776923963",
+   "time": "2026-12-31 08:46",
+   "type": "original",
+   "text": "路透12月29日称，Google预计2027年在台积电等代工厂的AI芯片产量大致追平英伟达；DIGITIMES估TPU出货801万颗、增134%，英伟达910万颗、增18.2%。颗数接近不等于收入接近。对$AVGO，关键也不是801万颗全算博通，而是它在各代TPU和机架网络里拿到的含量。",
+   "ref_url": null,
+   "ref_author": null
+  },
+  {
    "ref_author": "@outliercapx",
    "ref_url": "https://x.com/outliercapx/status/2138197586871742629",
    "text": "Slower growth off a much bigger base still leaves a lot of dollars for custom silicon and networking. For $AVGO the mix matters more than the headline rate, though a thinner year-end tape can make any capex wobble look worse than it is.",
@@ -2798,5 +2838,5 @@
    "url": "https://x.com/AVGO_X_/status/2104384578622275763"
   }
  ],
- "updated": "2026-12-30"
+ "updated": "2026-12-31"
 }

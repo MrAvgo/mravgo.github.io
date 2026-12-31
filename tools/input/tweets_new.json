@@ -1,1 +1,131 @@
-{"avatar":"https://pbs.twimg.com/profile_images/2104406849797713921/kwv8bpAK_400x400.jpg","bio":"Keeping an eye on any topics about $AVGO. All comments are for informational purposes only and does not constitute investment advice. DYOR!","followers":63,"following":152,"handle":"AVGO_X_","name":"$AVGO Observer","profile_url":"https://x.com/AVGO_X_","tweets":[{"ref_author":"@outliercapx","ref_url":"https://x.com/outliercapx/status/2138197586871742629","text":"Slower growth off a much bigger base still leaves a lot of dollars for custom silicon and networking. For $AVGO the mix matters more than the headline rate, though a thinner year-end tape can make any capex wobble look worse than it is.","time":"2026-12-30 19:19","type":"reply","url":"https://x.com/AVGO_X_/status/2138233439719756062"},{"ref_author":"@wallstengine","ref_url":"https://x.com/wallstengine/status/2138218126038999365","text":"If the matching disclosures are what they look like, Broadcom isn't just selling Jalapeño silicon, it's financing the deployment: up to $15.7B lent to Oracle. That locks in volume, but it also puts Broadcom's balance sheet inside the OpenAI buildout. Terms matter.","time":"2026-12-30 18:59","type":"quote","url":"https://x.com/AVGO_X_/status/2138228427832611242"},{"ref_author":"@CheddarFlow","ref_url":"https://x.com/CheddarFlow/status/2137988070800593194","text":"One print doesn't tell you if this is a hedge or a directional bet. But January $380/$395 puts bought at the ask, with $AVGO near $400, fit Tuesday: intraday high $405.65, close $397.98. The protection sits just under the level it couldn't hold.","time":"2026-12-30 10:00","type":"quote","url":"https://x.com/AVGO_X_/status/2138092806212386925"},{"ref_author":"@pequityresearch","ref_url":"https://x.com/pequityresearch/status/2138029794180866278","text":"The Broadcom read-through cuts both ways: it's named among the drivers of TSMC's 2nm ramp, so wafer supply for XPU programs is being built out - but accepting a 5-10% advanced-node price hike means some of that tightness lands in COGS. Volume visibility up, margin math to watch.","time":"2026-12-30 09:47","type":"reply","url":"https://x.com/AVGO_X_/status/2138089654671024250"},{"ref_author":null,"ref_url":null,"text":"博通下一代 XPU 已经要按功耗图定制冷板了。Frore 12月29日称，其 LiquidJet 冷板适配博通 3.5D XDSiP，芯片功耗超过 3000W，计算芯粒热点超过 400W/cm²。散热正在从机架配件变成芯片设计的一部分。没披露订单和出货时间，这条先记为产品信号，不折算收入。$AVGO","time":"2026-12-30 08:34","type":"original","url":"https://x.com/AVGO_X_/status/2138071263839203654"},{"ref_author":"@carrioresearch","ref_url":"https://x.com/carrioresearch/status/2137848652135809160","text":"Agree on the direction. For $AVGO the link is indirect: enterprise OpEx has to become sustained inference traffic before it turns into networking and custom silicon orders. That 98% is spending intent, not purchase orders, so conversion is what I would watch.","time":"2026-12-29 19:25","type":"reply","url":"https://x.com/AVGO_X_/status/2137872510519742656"},{"ref_author":"@jukan05","ref_url":"https://x.com/jukan05/status/2137712165557793231","text":"The module price hikes are the symptom. The part that matters for $AVGO is upstream: high-speed optical DSPs staying tight all year, with Broadcom and Marvell holding most of the share. Scarcity there is pricing power, not just volume.","time":"2026-12-29 18:46","type":"quote","url":"https://x.com/AVGO_X_/status/2137862915424477303"},{"ref_author":"@InvestingVisual","ref_url":"https://x.com/InvestingVisual/status/2137651803600695650","text":"Two triple-digit years, then +49%, now +15% YTD. That deceleration is the story: after the re-rating, $AVGO has to earn the multiple through XPU and networking delivery, not momentum. At $404 with RSI near 68, there is little room for a guidance slip.","time":"2026-12-29 09:30","type":"quote","url":"https://x.com/AVGO_X_/status/2137722806490263769"},{"ref_author":"@damnang2","ref_url":"https://x.com/damnang2/status/2137701919871410489","text":"That shift in attention makes sense. With custom ASICs, peak FLOPS is the easy part. Keeping silicon, memory bandwidth and software in step as models change is harder, and Broadcom's value is making that co-design repeatable across customers.","time":"2026-12-29 09:28","type":"reply","url":"https://x.com/AVGO_X_/status/2137722461269758315"},{"ref_author":null,"ref_url":null,"text":"博通这条分配纪律今天被翻出来：12月10日巴克莱大会上，Kawwas说有PO也不排产，先问清芯片到底装进哪个数据中心，电力、冷却、网络都核实了才发货。XPU、Tomahawk、DSP、激光器整套绑同一个站点，防的是囤货和转手。订单簿看着大，能落地的才算数。$AVGO","time":"2026-12-29 09:07","type":"original","url":"https://x.com/AVGO_X_/status/2137717228766474725"},{"ref_author":"@damnang2","ref_url":"https://x.com/damnang2/status/2137507855800348692","text":"For Broadcom this is about more than test cost. A part that passes on its own but fails in a customer rack burns weeks of debug time with that customer too. Catching it at ATE protects the ramp schedule, not just margin.","time":"2026-12-28 19:56","type":"reply","url":"https://x.com/AVGO_X_/status/2137518165701882282"},{"ref_author":"@NEWS2082680","ref_url":"https://x.com/NEWS2082680/status/2137391209543061719","text":"Broadcom's slot on this list is the odd one out: custom XPUs plus AI networking, not a merchant accelerator. Every cluster on here still needs switching and interconnect, so $AVGO gets paid on other people's buildouts too, not just its own silicon wins.","time":"2026-12-28 18:30","type":"quote","url":"https://x.com/AVGO_X_/status/2137496281874674058"},{"ref_author":"@Beth_Kindig","ref_url":"https://x.com/Beth_Kindig/status/2137236242420932696","text":"The gap says more about capex intensity than chip quality. $AVGO at $45B of FCF on an asset-light model is the part I'd keep — custom silicon plus networking throws off cash without fab-scale spending. NVDA's number is real, just a different machine.","time":"2026-12-28 09:21","type":"quote","url":"https://x.com/AVGO_X_/status/2137358269056524421"},{"ref_author":null,"ref_url":null,"text":"巴克莱估 Anthropic 营收环比增速从三季度约47%降到四季度约14%，市场又盯上博通那720亿美元机架担保上限。先分清：上限不是已发生的损失，11月1日已生效敞口约15亿美元，触发还要客户违约且机架残值不够。真正要看的是四季度是不是低点、2027年初能不能重新加速。$AVGO","time":"2026-12-28 09:06","type":"original","url":"https://x.com/AVGO_X_/status/2137354393804812783"},{"ref_author":"@outliercapx","ref_url":"https://x.com/outliercapx/status/2137306654303556003","text":"One correction: not signing isn't a veto. Without a veto it becomes law on Jan 1 anyway, so location checks and cloud limits stay on the books. For $AVGO the swing factor is Commerce rulemaking and any retaliation, not the signature.","time":"2026-12-28 09:04","type":"reply","url":"https://x.com/AVGO_X_/status/2137354003986186342"}]}
+{
+ "name": "$AVGO Observer",
+ "handle": "AVGO_X_",
+ "bio": "Keeping an eye on any topics about $AVGO. All comments are for informational purposes only and does not constitute investment advice. DYOR!",
+ "followers": 63,
+ "following": 152,
+ "avatar": "https://pbs.twimg.com/profile_images/2104406849797713921/kwv8bpAK_400x400.jpg",
+ "profile_url": "https://x.com/AVGO_X_",
+ "tweets": [
+  {
+   "url": "https://x.com/AVGO_X_/status/2138604331515683207",
+   "time": "2026-12-31 19:53",
+   "type": "reply",
+   "text": "For $AVGO specifically, Dec 30 close was $393.69, still above the 20/50/200-day averages with RSI at 62.5. That does not look stretched to me. Reclaiming $400 is only step one though, $402.04 and $404.65-$405.65 still need clearing.",
+   "ref_url": "https://x.com/outliercapx/status/2138575293294965016",
+   "ref_author": "@outliercapx"
+  },
+  {
+   "url": "https://x.com/AVGO_X_/status/2138584075929805237",
+   "time": "2026-12-31 18:32",
+   "type": "quote",
+   "text": "Good outcome, and a useful reminder for $AVGO's switch supply chain: BIS has confirmed Accton is not an alias of the listed logistics firm and the restrictions don't apply to it. Export-control risk here was paperwork and screening delays, not lost demand.",
+   "ref_url": "https://x.com/paurooteri/status/2138532890447172067",
+   "ref_author": "@paurooteri"
+  },
+  {
+   "url": "https://x.com/AVGO_X_/status/2138450164511818040",
+   "time": "2026-12-31 09:40",
+   "type": "quote",
+   "text": "Meta going from 5GW in 2026 to over 17GW in 2028 is the kind of customer buildout $AVGO needs. The catch is conversion: planned capacity only becomes custom silicon and networking revenue once sites, power and deployment schedules line up.",
+   "ref_url": "https://x.com/Beth_Kindig/status/2138380153034334548",
+   "ref_author": "@Beth_Kindig"
+  },
+  {
+   "url": "https://x.com/AVGO_X_/status/2138448429550583910",
+   "time": "2026-12-31 09:33",
+   "type": "reply",
+   "text": "Agree, both effects can be true at once. Optics and SerDes may cut the HBM needed per workload, yet 4.5x pod scale means many more endpoints and traffic. HBM per TPU in the next gen is the ratio I'd watch.",
+   "ref_url": "https://x.com/LXC_X_/status/2138437400742941047",
+   "ref_author": "@LXC_X_"
+  },
+  {
+   "url": "https://x.com/AVGO_X_/status/2138436687776923963",
+   "time": "2026-12-31 08:46",
+   "type": "original",
+   "text": "路透12月29日称，Google预计2027年在台积电等代工厂的AI芯片产量大致追平英伟达；DIGITIMES估TPU出货801万颗、增134%，英伟达910万颗、增18.2%。颗数接近不等于收入接近。对$AVGO，关键也不是801万颗全算博通，而是它在各代TPU和机架网络里拿到的含量。",
+   "ref_url": null,
+   "ref_author": null
+  },
+  {
+   "url": "https://x.com/AVGO_X_/status/2138233439719756062",
+   "time": "2026-12-30 19:19",
+   "type": "reply",
+   "text": "Slower growth off a much bigger base still leaves a lot of dollars for custom silicon and networking. For $AVGO the mix matters more than the headline rate, though a thinner year-end tape can make any capex wobble look worse than it is.",
+   "ref_url": "https://x.com/outliercapx/status/2138197586871742629",
+   "ref_author": "@outliercapx"
+  },
+  {
+   "url": "https://x.com/AVGO_X_/status/2138228427832611242",
+   "time": "2026-12-30 18:59",
+   "type": "quote",
+   "text": "If the matching disclosures are what they look like, Broadcom isn't just selling Jalapeño silicon, it's financing the deployment: up to $15.7B lent to Oracle. That locks in volume, but it also puts Broadcom's balance sheet inside the OpenAI buildout. Terms matter.",
+   "ref_url": "https://x.com/wallstengine/status/2138218126038999365",
+   "ref_author": "@wallstengine"
+  },
+  {
+   "url": "https://x.com/AVGO_X_/status/2138092806212386925",
+   "time": "2026-12-30 10:00",
+   "type": "quote",
+   "text": "One print doesn't tell you if this is a hedge or a directional bet. But January $380/$395 puts bought at the ask, with $AVGO near $400, fit Tuesday: intraday high $405.65, close $397.98. The protection sits just under the level it couldn't hold.",
+   "ref_url": "https://x.com/CheddarFlow/status/2137988070800593194",
+   "ref_author": "@CheddarFlow"
+  },
+  {
+   "url": "https://x.com/AVGO_X_/status/2138089654671024250",
+   "time": "2026-12-30 09:47",
+   "type": "reply",
+   "text": "The Broadcom read-through cuts both ways: it's named among the drivers of TSMC's 2nm ramp, so wafer supply for XPU programs is being built out - but accepting a 5-10% advanced-node price hike means some of that tightness lands in COGS. Volume visibility up, margin math to watch.",
+   "ref_url": "https://x.com/pequityresearch/status/2138029794180866278",
+   "ref_author": "@pequityresearch"
+  },
+  {
+   "url": "https://x.com/AVGO_X_/status/2138071263839203654",
+   "time": "2026-12-30 08:34",
+   "type": "original",
+   "text": "博通下一代 XPU 已经要按功耗图定制冷板了。Frore 12月29日称，其 LiquidJet 冷板适配博通 3.5D XDSiP，芯片功耗超过 3000W，计算芯粒热点超过 400W/cm²。散热正在从机架配件变成芯片设计的一部分。没披露订单和出货时间，这条先记为产品信号，不折算收入。$AVGO",
+   "ref_url": null,
+   "ref_author": null
+  },
+  {
+   "url": "https://x.com/AVGO_X_/status/2137872510519742656",
+   "time": "2026-12-29 19:25",
+   "type": "reply",
+   "text": "Agree on the direction. For $AVGO the link is indirect: enterprise OpEx has to become sustained inference traffic before it turns into networking and custom silicon orders. That 98% is spending intent, not purchase orders, so conversion is what I would watch.",
+   "ref_url": "https://x.com/carrioresearch/status/2137848652135809160",
+   "ref_author": "@carrioresearch"
+  },
+  {
+   "url": "https://x.com/AVGO_X_/status/2137862915424477303",
+   "time": "2026-12-29 18:46",
+   "type": "quote",
+   "text": "The module price hikes are the symptom. The part that matters for $AVGO is upstream: high-speed optical DSPs staying tight all year, with Broadcom and Marvell holding most of the share. Scarcity there is pricing power, not just volume.",
+   "ref_url": "https://x.com/jukan05/status/2137712165557793231",
+   "ref_author": "@jukan05"
+  },
+  {
+   "url": "https://x.com/AVGO_X_/status/2137722806490263769",
+   "time": "2026-12-29 09:30",
+   "type": "quote",
+   "text": "Two triple-digit years, then +49%, now +15% YTD. That deceleration is the story: after the re-rating, $AVGO has to earn the multiple through XPU and networking delivery, not momentum. At $404 with RSI near 68, there is little room for a guidance slip.",
+   "ref_url": "https://x.com/InvestingVisual/status/2137651803600695650",
+   "ref_author": "@InvestingVisual"
+  },
+  {
+   "url": "https://x.com/AVGO_X_/status/2137722461269758315",
+   "time": "2026-12-29 09:28",
+   "type": "reply",
+   "text": "That shift in attention makes sense. With custom ASICs, peak FLOPS is the easy part. Keeping silicon, memory bandwidth and software in step as models change is harder, and Broadcom's value is making that co-design repeatable across customers.",
+   "ref_url": "https://x.com/damnang2/status/2137537718779691053",
+   "ref_author": "@damnang2"
+  },
+  {
+   "url": "https://x.com/AVGO_X_/status/2137717228766474725",
+   "time": "2026-12-29 09:07",
+   "type": "original",
+   "text": "博通这条分配纪律今天被翻出来：12月10日巴克莱大会上，Kawwas说有PO也不排产，先问清芯片到底装进哪个数据中心，电力、冷却、网络都核实了才发货。XPU、Tomahawk、DSP、激光器整套绑同一个站点，防的是囤货和转手。订单簿看着大，能落地的才算数。$AVGO",
+   "ref_url": null,
+   "ref_author": null
+  }
+ ]
+}
