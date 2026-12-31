@@ -12,7 +12,7 @@
    "time": "2026-12-31 19:53",
    "type": "reply",
    "text": "For $AVGO specifically, Dec 30 close was $393.69, still above the 20/50/200-day averages with RSI at 62.5. That does not look stretched to me. Reclaiming $400 is only step one though, $402.04 and $404.65-$405.65 still need clearing.",
-   "ref_url": "https://x.com/outliercapx/status/2138575293294965016",
+   "ref_url": "https://x.com/outliercapx/status/2138592347176759305",
    "ref_author": "@outliercapx"
   },
   {
@@ -36,7 +36,7 @@
    "time": "2026-12-31 09:33",
    "type": "reply",
    "text": "Agree, both effects can be true at once. Optics and SerDes may cut the HBM needed per workload, yet 4.5x pod scale means many more endpoints and traffic. HBM per TPU in the next gen is the ratio I'd watch.",
-   "ref_url": "https://x.com/LXC_X_/status/2138437400742941047",
+   "ref_url": "https://x.com/LXC_X_/status/2138445949567705143",
    "ref_author": "@LXC_X_"
   },
   {
