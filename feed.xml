@@ -6,6 +6,13 @@
     <description>Broadcom (NASDAQ: AVGO) 中文每日投资简报</description>
     <language>zh-CN</language>
     <item>
+      <title>AVGO 日报 2026-12-31：甲骨文157亿美元供应商贷款曝光，股价连跌两日守390上方</title>
+      <link>https://avgo.pages.dev/briefs/2026-12-31</link>
+      <guid>https://avgo.pages.dev/briefs/2026-12-31</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0800</pubDate>
+      <description>周三（12/30）收 &lt;span class=&quot;num&quot;&gt;$%%PRICE%%&lt;/span&gt;（&lt;span class=&quot;num&quot;&gt;%%CHANGE_PCT%%&lt;/span&gt;），连续第二日下跌，盘中低见 &lt;span class=&quot;num&quot;&gt;390.61&lt;/span&gt;，盘后约 &lt;span class=&quot;num&quot;&gt;$392.70&lt;/span&gt;。；The Information 12/29 报道：甲骨文拟向博通借最高 &lt;span class=&quot;num&quot;&gt;157 亿美元&lt;/span&gt;购买 OpenAI 的 Jalapeño 芯片并回租；双方 12 月披露的同额贷款条款吻合，但均未点名对方，公司未确认。；贷款为 5.5% 固定利率、设备抵押、2029 年 3 月前可分批提取，截至 11 月底尚未提取；供应商融资锁单的同时也把信用敞口留在博通表上。</description>
+    </item>
+    <item>
       <title>AVGO 日报 2026-12-30：冲高405后回落收398下方，Frore冷板与光DSP紧缺成新看点</title>
       <link>https://avgo.pages.dev/briefs/2026-12-30</link>
       <guid>https://avgo.pages.dev/briefs/2026-12-30</guid>
@@ -137,13 +144,6 @@
       <guid>https://avgo.pages.dev/briefs/2026-12-12</guid>
       <pubDate>Sat, 12 Dec 2026 00:00:00 +0800</pubDate>
       <description>周五收盘 &lt;span class=&quot;num&quot;&gt;$%%PRICE%%&lt;/span&gt;（&lt;span class=&quot;num&quot;&gt;%%CHANGE_PCT%%&lt;/span&gt;）；创 2025 年 11 月 24 日以来最大单日涨幅，四连涨累计约 &lt;span class=&quot;num&quot;&gt;+13.5%&lt;/span&gt;；盘后约 &lt;span class=&quot;num&quot;&gt;$350.50&lt;/span&gt;（&lt;span class=&quot;num&quot;&gt;-0.09%&lt;/span&gt;，Finnhub 18:50 ET）。；今日关注：半导体业务总裁 Kawwas 在巴克莱大会划线新云——只接有前五大客户背书的订单；Tomahawk 7 Ultra 变体确认，第五家定制客户收入要到 FY2029 才贡献。；评级：MarketBeat 仍为 Moderate Buy（&lt;span class=&quot;num&quot;&gt;40&lt;/span&gt; 家），平均目标价 &lt;span class=&quot;num&quot;&gt;$518.65&lt;/span&gt;（12/10 的 &lt;span class=&quot;num&quot;&gt;$520.46&lt;/span&gt; 微降），按收盘计隐含约 &lt;span class=&quot;num&quot;&gt;+47.9%&lt;/span&gt;；12/11 无新增评级变动。</description>
-    </item>
-    <item>
-      <title>AVGO 日报 2026-12-11：财报后冲高回落收 +1.99%，评级分化、Baird 上调至 $690</title>
-      <link>https://avgo.pages.dev/briefs/2026-12-11</link>
-      <guid>https://avgo.pages.dev/briefs/2026-12-11</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0800</pubDate>
-      <description>周四收盘 &lt;span class=&quot;num&quot;&gt;$%%PRICE%%&lt;/span&gt;（&lt;span class=&quot;num&quot;&gt;%%CHANGE_PCT%%&lt;/span&gt;）；盘中一度冲至 &lt;span class=&quot;num&quot;&gt;$345.70&lt;/span&gt;（较前收 &lt;span class=&quot;num&quot;&gt;+9.3%&lt;/span&gt;）后大幅回落，几乎回吐全部盘中涨幅；盘后约 &lt;span class=&quot;num&quot;&gt;$319.11&lt;/span&gt;（&lt;span class=&quot;num&quot;&gt;-1.10%&lt;/span&gt;，Finnhub 18:50 ET）。；今日关注：财报后评级潮分化——Baird 上调至 $690、摩根大通上调至 $600，多家下调目标价；Tomahawk 7 计划 2027 年底推出；传 SpaceX 或为第五家定制 XPU 客户；供应商融资深度报道再发酵。；评级：MarketBeat 仍为 Moderate Buy（&lt;span class=&quot;num&quot;&gt;40&lt;/span&gt; 家），平均目标价 &lt;span class=&quot;num&quot;&gt;$520.46&lt;/span&gt;，按收盘计隐含约 &lt;span class=&quot;num&quot;&gt;+61.3%&lt;/span&gt;；财报后 14 家机构笔记中 3 家上调、7 家下调、4 家维持。</description>
     </item>
   </channel>
 </rss>
