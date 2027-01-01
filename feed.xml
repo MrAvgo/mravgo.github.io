@@ -6,6 +6,13 @@
     <description>Broadcom (NASDAQ: AVGO) 中文每日投资简报</description>
     <language>zh-CN</language>
     <item>
+      <title>AVGO 日报 2027-01-01：三连跌收386.85迎新年，出口法案今日成法、应收账款集中度成新焦点</title>
+      <link>https://avgo.pages.dev/briefs/2027-01-01</link>
+      <guid>https://avgo.pages.dev/briefs/2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0800</pubDate>
+      <description>周四（12/31）收 &lt;span class=&quot;num&quot;&gt;$%%PRICE%%&lt;/span&gt;（&lt;span class=&quot;num&quot;&gt;%%CHANGE_PCT%%&lt;/span&gt;），连续第三日下跌，2026 年全年涨约 &lt;span class=&quot;num&quot;&gt;11.8%&lt;/span&gt;；盘后约 &lt;span class=&quot;num&quot;&gt;$387.21&lt;/span&gt;，今日（1/1）美股休市。；出口管制法案今日无签名自动成法：Blackwell 级芯片对华许可禁止、下一级许可须提前通知国会；截至 12/31 未见中国具体反制宣布，1/10 稀土暂停期到期为首个观察窗口。；12/31 多家媒体重挖 10-K 集中度：一名未具名客户占净应收账款 &lt;span class=&quot;num&quot;&gt;68%&lt;/span&gt;（约 &lt;span class=&quot;num&quot;&gt;135 亿美元&lt;/span&gt;），净应收同比增 &lt;span class=&quot;num&quot;&gt;179%&lt;/span&gt;；文件未显示逾期，3 月财报成检验点。</description>
+    </item>
+    <item>
       <title>AVGO 日报 2026-12-31：甲骨文157亿美元供应商贷款曝光，股价连跌两日守390上方</title>
       <link>https://avgo.pages.dev/briefs/2026-12-31</link>
       <guid>https://avgo.pages.dev/briefs/2026-12-31</guid>
@@ -137,13 +144,6 @@
       <guid>https://avgo.pages.dev/briefs/2026-12-13</guid>
       <pubDate>Sun, 13 Dec 2026 00:00:00 +0800</pubDate>
       <description>周末休市，最新为周五（12/11）收盘 &lt;span class=&quot;num&quot;&gt;$%%PRICE%%&lt;/span&gt;（&lt;span class=&quot;num&quot;&gt;%%CHANGE_PCT%%&lt;/span&gt;），四连涨累计约 &lt;span class=&quot;num&quot;&gt;+13.5%&lt;/span&gt;；盘后约 &lt;span class=&quot;num&quot;&gt;$350.55&lt;/span&gt;（&lt;span class=&quot;num&quot;&gt;-0.07%&lt;/span&gt;，Finnhub 18:53 ET）。；今日关注：Susquehanna、摩根大通与 Bernstein 均推测第五家前沿实验室客户为 xAI/SpaceX（未确认）；Kawwas 称基板厂 9 月已投产、Davisson 光互连与专用 XPU 分工推进。；评级：MarketBeat Moderate Buy（&lt;span class=&quot;num&quot;&gt;33&lt;/span&gt; 买入、&lt;span class=&quot;num&quot;&gt;6&lt;/span&gt; 持有），平均目标价 &lt;span class=&quot;num&quot;&gt;$519.17&lt;/span&gt;，隐含约 &lt;span class=&quot;num&quot;&gt;+48.0%&lt;/span&gt;；Bernstein 上调盈利预测却把目标倍数 23 倍降至 15 倍，目标价 &lt;span class=&quot;num&quot;&gt;$575→$475&lt;/span&gt;。</description>
-    </item>
-    <item>
-      <title>AVGO 日报 2026-12-12：大涨 8.7% 收 $350.80，Kawwas 划线新云、Tomahawk 7 Ultra 确认</title>
-      <link>https://avgo.pages.dev/briefs/2026-12-12</link>
-      <guid>https://avgo.pages.dev/briefs/2026-12-12</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0800</pubDate>
-      <description>周五收盘 &lt;span class=&quot;num&quot;&gt;$%%PRICE%%&lt;/span&gt;（&lt;span class=&quot;num&quot;&gt;%%CHANGE_PCT%%&lt;/span&gt;）；创 2025 年 11 月 24 日以来最大单日涨幅，四连涨累计约 &lt;span class=&quot;num&quot;&gt;+13.5%&lt;/span&gt;；盘后约 &lt;span class=&quot;num&quot;&gt;$350.50&lt;/span&gt;（&lt;span class=&quot;num&quot;&gt;-0.09%&lt;/span&gt;，Finnhub 18:50 ET）。；今日关注：半导体业务总裁 Kawwas 在巴克莱大会划线新云——只接有前五大客户背书的订单；Tomahawk 7 Ultra 变体确认，第五家定制客户收入要到 FY2029 才贡献。；评级：MarketBeat 仍为 Moderate Buy（&lt;span class=&quot;num&quot;&gt;40&lt;/span&gt; 家），平均目标价 &lt;span class=&quot;num&quot;&gt;$518.65&lt;/span&gt;（12/10 的 &lt;span class=&quot;num&quot;&gt;$520.46&lt;/span&gt; 微降），按收盘计隐含约 &lt;span class=&quot;num&quot;&gt;+47.9%&lt;/span&gt;；12/11 无新增评级变动。</description>
     </item>
   </channel>
 </rss>
