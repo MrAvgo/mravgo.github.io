@@ -2,11 +2,43 @@
  "avatar": "https://pbs.twimg.com/profile_images/2104406849797713921/kwv8bpAK_400x400.jpg",
  "bio": "Keeping an eye on any topics about $AVGO. All comments are for informational purposes only and does not constitute investment advice. DYOR!",
  "followers": 63,
- "following": 152,
+ "following": 154,
  "handle": "AVGO_X_",
  "name": "$AVGO Observer",
  "profile_url": "https://x.com/AVGO_X_",
  "tweets": [
+  {
+   "ref_author": "@outliercapx",
+   "ref_url": "https://x.com/outliercapx/status/2138957388648485126",
+   "text": "For $AVGO, the read-through is substrate allocation for custom XPUs. If 2029 lines are being reserved now, packaging capacity could gate ramp timing even with firm customer demand. Who else pre-books, and on what terms, matters.",
+   "time": "2027-01-01 19:23",
+   "type": "reply",
+   "url": "https://x.com/AVGO_X_/status/2138959204039979416"
+  },
+  {
+   "ref_author": "@OptionKing666",
+   "ref_url": "https://x.com/OptionKing666/status/2138887423300108342",
+   "text": "The 60% assumption is the part I'd underline. For $AVGO, demand headlines are plentiful; powered, built capacity is what turns into XPU and networking shipments. If deployment runs ahead of that 60%, there's upside — if power slips, so does the revenue timing.",
+   "time": "2027-01-01 18:59",
+   "type": "quote",
+   "url": "https://x.com/AVGO_X_/status/2138953222463389862"
+  },
+  {
+   "ref_author": "@FASTGraphs",
+   "ref_url": "https://x.com/FASTGraphs/status/2138749550051631275",
+   "text": "85% of five years of adjusted earnings turned into free cash flow — that's the quality underneath the AI story. The question for 2027 is whether that conversion holds as receivables and customer financing grow. $AVGO",
+   "time": "2027-01-01 09:31",
+   "type": "quote",
+   "url": "https://x.com/AVGO_X_/status/2138810192704029161"
+  },
+  {
+   "ref_author": null,
+   "ref_url": null,
+   "text": "博通10-K里一个数字比贷款更值得盯：一名未具名客户欠款约135亿美元，占净应收68%；净应收总额199.1亿美元，同比增179%。文件没点名，也没显示逾期。对$AVGO，3月财报要看这笔应收会不会回落——收入确认了，现金什么时候进来，是另一回事。",
+   "time": "2027-01-01 09:28",
+   "type": "original",
+   "url": "https://x.com/AVGO_X_/status/2138809582298493364"
+  },
   {
    "url": "https://x.com/AVGO_X_/status/2138604331515683207",
    "time": "2026-12-31 19:53",
@@ -2838,5 +2870,5 @@
    "url": "https://x.com/AVGO_X_/status/2104384578622275763"
   }
  ],
- "updated": "2026-12-31"
+ "updated": "2027-01-01"
 }
