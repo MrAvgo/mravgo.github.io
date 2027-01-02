@@ -6,6 +6,13 @@
     <description>Broadcom (NASDAQ: AVGO) 中文每日投资简报</description>
     <language>zh-CN</language>
     <item>
+      <title>AVGO 日报 2027-01-02：元旦休市价格未变，1.6T光DSP交期拉长至两年、中国反制预期分级化</title>
+      <link>https://avgo.pages.dev/briefs/2027-01-02</link>
+      <guid>https://avgo.pages.dev/briefs/2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0800</pubDate>
+      <description>1/1（周五）美股元旦休市，最新收盘仍为周四（12/31）的 &lt;span class=&quot;num&quot;&gt;$%%PRICE%%&lt;/span&gt;（&lt;span class=&quot;num&quot;&gt;%%CHANGE_PCT%%&lt;/span&gt;），盘后约 &lt;span class=&quot;num&quot;&gt;$387.07&lt;/span&gt;；1/4（周一）复市，是出口管制法案生效后首个交易日。；TrendForce 12/31：1.6T 光模块高阶 DSP 交期已逾一年、部分客户最长等两年，博通与 Marvell 为仅有两家能可靠供货者；DSP 价格 2026 年已涨约 &lt;span class=&quot;num&quot;&gt;10%&lt;/span&gt;，2027 年仍看涨。；中国反制预期分级化（Bloomberg 1/1 引政府研究人员与顾问）：先警告与有限步骤、重手留后，早期选项含农产品采购、药品贸易救济、钇等关键材料限制；截至 1/1 未见具体反制宣布。</description>
+    </item>
+    <item>
       <title>AVGO 日报 2027-01-01：三连跌收386.85迎新年，出口法案今日成法、应收账款集中度成新焦点</title>
       <link>https://avgo.pages.dev/briefs/2027-01-01</link>
       <guid>https://avgo.pages.dev/briefs/2027-01-01</guid>
@@ -137,13 +144,6 @@
       <guid>https://avgo.pages.dev/briefs/2026-12-14</guid>
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0800</pubDate>
       <description>最新交易日为周五（12/11）收盘 &lt;span class=&quot;num&quot;&gt;$%%PRICE%%&lt;/span&gt;（&lt;span class=&quot;num&quot;&gt;%%CHANGE_PCT%%&lt;/span&gt;），周末无新交易；盘后约 &lt;span class=&quot;num&quot;&gt;$350.55–$352.00&lt;/span&gt;（不同数据源口径）。；今日关注：韩媒称博通–TOPPAN 合资 AST 筹备新加坡玻璃基板试点线，目标 2027 年投运、约 15,000 片/月，公司未确认；第五家客户指向 xAI 的推测再添 SpaceX 英伟达租赁背景。；评级：MarketBeat Moderate Buy（&lt;span class=&quot;num&quot;&gt;33&lt;/span&gt; 买入、&lt;span class=&quot;num&quot;&gt;6&lt;/span&gt; 持有），平均目标价 &lt;span class=&quot;num&quot;&gt;$519.17&lt;/span&gt;，按周五收盘隐含约 &lt;span class=&quot;num&quot;&gt;+48.0%&lt;/span&gt;；12/13 无新增评级变动。</description>
-    </item>
-    <item>
-      <title>AVGO 日报 2026-12-13：周末版：周五收 $350.80，第五家客户指向 xAI、Bernstein 降倍数</title>
-      <link>https://avgo.pages.dev/briefs/2026-12-13</link>
-      <guid>https://avgo.pages.dev/briefs/2026-12-13</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0800</pubDate>
-      <description>周末休市，最新为周五（12/11）收盘 &lt;span class=&quot;num&quot;&gt;$%%PRICE%%&lt;/span&gt;（&lt;span class=&quot;num&quot;&gt;%%CHANGE_PCT%%&lt;/span&gt;），四连涨累计约 &lt;span class=&quot;num&quot;&gt;+13.5%&lt;/span&gt;；盘后约 &lt;span class=&quot;num&quot;&gt;$350.55&lt;/span&gt;（&lt;span class=&quot;num&quot;&gt;-0.07%&lt;/span&gt;，Finnhub 18:53 ET）。；今日关注：Susquehanna、摩根大通与 Bernstein 均推测第五家前沿实验室客户为 xAI/SpaceX（未确认）；Kawwas 称基板厂 9 月已投产、Davisson 光互连与专用 XPU 分工推进。；评级：MarketBeat Moderate Buy（&lt;span class=&quot;num&quot;&gt;33&lt;/span&gt; 买入、&lt;span class=&quot;num&quot;&gt;6&lt;/span&gt; 持有），平均目标价 &lt;span class=&quot;num&quot;&gt;$519.17&lt;/span&gt;，隐含约 &lt;span class=&quot;num&quot;&gt;+48.0%&lt;/span&gt;；Bernstein 上调盈利预测却把目标倍数 23 倍降至 15 倍，目标价 &lt;span class=&quot;num&quot;&gt;$575→$475&lt;/span&gt;。</description>
     </item>
   </channel>
 </rss>

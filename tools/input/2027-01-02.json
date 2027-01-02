@@ -1,0 +1,108 @@
+{
+ "archive_title": "元旦休市价格未变，1.6T光DSP交期拉长至两年、中国反制预期分级化",
+ "key_points": [
+  "1/1（周五）美股元旦休市，最新收盘仍为周四（12/31）的 <span class=\"num\">$%%PRICE%%</span>（<span class=\"num\">%%CHANGE_PCT%%</span>），盘后约 <span class=\"num\">$387.07</span>；1/4（周一）复市，是出口管制法案生效后首个交易日。",
+  "TrendForce 12/31：1.6T 光模块高阶 DSP 交期已逾一年、部分客户最长等两年，博通与 Marvell 为仅有两家能可靠供货者；DSP 价格 2026 年已涨约 <span class=\"num\">10%</span>，2027 年仍看涨。",
+  "中国反制预期分级化（Bloomberg 1/1 引政府研究人员与顾问）：先警告与有限步骤、重手留后，早期选项含农产品采购、药品贸易救济、钇等关键材料限制；截至 1/1 未见具体反制宣布。",
+  "评级无新动作：MarketBeat Moderate Buy（34 买入、5 持有、0 卖出），平均目标价 <span class=\"num\">$519.17</span>，较周四收盘隐含约 <span class=\"num\">+34.2%</span>；最近一次动作为 Erste Group 12/28 上调至买入。",
+  "社交面分化：X 上 DSP 交期与 TPU 出货预测帖偏多，Threads 称韩国散户连续 12 个交易日净卖出 AVGO。"
+ ],
+ "rating": "Moderate Buy",
+ "rating_class": "flat",
+ "target_avg": "$519.17",
+ "ref_links": [
+  {
+   "title": "Finnhub：AVGO 行情数据",
+   "url": "https://finnhub.io/?q=%22AVGO%22"
+  },
+  {
+   "title": "TrendForce：1.6T 光模块零组件短缺与 DSP 交期",
+   "url": "https://www.trendforce.com/presscenter/news/20261231-13382.html"
+  },
+  {
+   "title": "EastFrontier/Bloomberg：中国分级反制预期",
+   "url": "https://eastfrontier.com/2027/01/01/china-lines-up-a-tiered-response-as-us-chip-curbs-become-law/"
+  },
+  {
+   "title": "TIKR：Talkington 看好博通等三股 2027 年表现",
+   "url": "https://www.tikr.com/blog/opinion-broadcom-micron-and-nvidia-should-do-very-well-next-year-per-bryn-talkington-the-markets-earnings-growth-lives-there"
+  },
+  {
+   "title": "MarketBeat：AVGO 分析师评级与目标价",
+   "url": "https://www.marketbeat.com/stocks/NASDAQ/AVGO/forecast/"
+  },
+  {
+   "title": "X · pequityresearch：JPM 加速器出货预测",
+   "url": "https://x.com/pequityresearch/status/2139013801689124978"
+  },
+  {
+   "title": "X · outliercapx：1.6T DSP 交期",
+   "url": "https://x.com/outliercapx/status/2139049419529994354"
+  },
+  {
+   "title": "Facebook · Stockstoearn：AVGO 三个月走势图",
+   "url": "https://www.facebook.com/Stockstoearnpage/posts/pfbid0bFStN3w4vC3aa4TZoTYxtj7TChHjrpmFA9mkbqqgYSknox9rCgMNhQCNkYCSQCLvl"
+  },
+  {
+   "title": "Instagram · marketnarrator.co：AVGO 买入观点",
+   "url": "https://www.instagram.com/reel/Dhq_KvwhWCL/"
+  },
+  {
+   "title": "Threads · moneyouth98：韩国散户净卖出 AVGO",
+   "url": "https://www.threads.com/@moneyouth98/post/Dhpw1iOElZ1"
+  }
+ ],
+ "sections": [
+  {
+   "title": "📰 行情速览",
+   "items": [
+    "1/1（周五）美股元旦休市，无新收盘；最新价为周四（12/31）收 <span class=\"num\">$%%PRICE%%</span>（<span class=\"num\">%%CHANGE_PCT%%</span>），开 <span class=\"num\">$390.65</span>、高 <span class=\"num\">$391.85</span>、低 <span class=\"num\">$385.25</span>，成交量约 <span class=\"num\">14.15M</span> 股，盘后约 <span class=\"num\">$387.07</span>；市值约 <span class=\"num\">$1.85T</span>；52 周区间 <span class=\"num\">$278.00–$495.00</span>（Finnhub、MarketBeat，12/31 收盘）。",
+    "事件提醒：1/4（周一）复市，为出口管制法案生效后首个交易日；1/6–1/9 CES 2027，Frore 将演示为博通下一代 XPU 定制的 LiquidJet 冷板；1/10 中国稀土出口管制暂停期到期；1/14 台积电财报与资本开支指引；美联储下次会议 1/26–1/27；下次财报（Q1 FY27）预计 2027 年 3 月初，正式日期以公司公告为准。"
+   ]
+  },
+  {
+   "title": "🏢 基本面",
+   "items": [
+    "DSP 交期拉长是定价权与交付约束的同一枚硬币：能可靠供货的只剩两家、价格已涨一成，说明博通在 1.6T 光互连的份额有真实稀缺性支撑；但交期以年计也意味着增量收入被先进制程产能卡住，涨价能否转化为毛利，要看台积电先进节点调价后博通转嫁多少。MaxLinear 2027 年入局是中期变量，短期改变不了双寡头格局。<span class=\"tag bull\">看多</span>",
+    "反制分级化降低了尾部风险的即时性：法案多项条款有数月过渡期，中方顾问口径也是先警告、后实质，意味着 1/4 复市面对的主要是情绪与合规成本定价，而非订单层面的即时冲击。真正的检验点在商务部覆盖清单、国会许可通知与 1/10 稀土暂停期是否延长。<span class=\"tag flat\">中性</span>",
+    "2027 年盈利增速叙事仍是估值的锚：多家机构预计博通 FY27 EPS 增速约七成、FY28 仍有五成以上，当前股价对应 FY27 预期盈利约 20 倍。倍数不贵的前提是指引兑现，而兑现的约束已从需求转向产能、部署节奏与客户信用——这三项正是本季财报前最值得盯的变量。<span class=\"tag flat\">中性</span>"
+   ]
+  },
+  {
+   "title": "🎯 分析师评级",
+   "items": [
+    "MarketBeat 综合（1/2 核验）：Moderate Buy，<span class=\"num\">39</span> 家覆盖中 <span class=\"num\">34</span> 家买入（含 1 家强力买入）、<span class=\"num\">5</span> 家持有、<span class=\"num\">0</span> 家卖出；平均目标价 <span class=\"num\">$519.17</span>，较周四收盘隐含约 <span class=\"num\">+34.2%</span>，最高 <span class=\"num\">$715.00</span>、最低 <span class=\"num\">$350.00</span>。过去一周无新动作，最近一次为 Erste Group 12/28 上调至买入（其 12/23 亦有同口径记录）。",
+    "<details class=\"more\"><summary>其他口径…</summary><ul><li>GLS Equity/FMP 口径（1/1）：61 家分析师，平均目标价约 <span class=\"num\">$497.43</span>，较周四收盘约 +28.6%，区间 350–690 美元。</li><li>Barchart 口径（12/30 核验）：Strong Buy（43 家），平均目标价约 <span class=\"num\">$494.88</span>。</li></ul></details>"
+   ]
+  },
+  {
+   "title": "📊 技术面",
+   "items": [
+    "趋势：休市无新 K 线，形态与昨日相同——自周一收盘高点三连跌、累计回落约 4.3%，但股价仍在三条均线之上，20 日均线 <span class=\"num\">$%%MA20%%</span>、50 日均线 <span class=\"num\">$%%MA50%%</span>、200 日均线 <span class=\"num\">$%%MA200%%</span>，中期趋势未破；RSI <span class=\"num\">%%RSI%%</span>，自偏强区回落至中性偏强。",
+    "关键位：下方先看 385.25（周四低点）与 384 一带，失守则回调可能扩大；上方阻力看 391.85 与 397.98–400 整数关口，收复 400 并站稳才谈得上修复三连跌形态。",
+    "量能与确认：周四成交量约 <span class=\"num\">14.15M</span> 股，仅约为平均水平的一半，年末薄量下三连跌信号权重打折；1/4 复市叠加法案生效首日，量能是否恢复、方向是否延续，才是有效确认。"
+   ]
+  },
+  {
+   "title": "💬 社交平台头条",
+   "items": [
+    "X · @pequityresearch（1/1 23:00，北京时间）：引 J.P. Morgan 加速器出货预测，2027 年英伟达与 Google 均为约 910 万颗、2028 年 Google 约 1,130 万颗反超英伟达，解读为对博通定制 ASIC 业务偏利好，获 73 赞。<span class=\"tag bull\">看多</span> <a href=\"https://x.com/pequityresearch/status/2139013801689124978\">原文</a>",
+    "X · @outliercapx（1/2 01:21）：引 TrendForce 称 1.6T DSP 交期逾一年、部分买家等两年，两家供应商加一家代工厂，称对 MRVL/AVGO/TSM 非常利好，获 42 赞。<span class=\"tag bull\">看多</span> <a href=\"https://x.com/outliercapx/status/2139049419529994354\">原文</a>",
+    "Facebook · Stockstoearn（1/2 00:16）：发布 AVGO 三个月走势图帖，标注周四收盘价与跌幅，获 81 赞、23 条评论，讨论集中在年末回落幅度。<span class=\"tag flat\">中性</span> <a href=\"https://www.facebook.com/Stockstoearnpage/posts/pfbid0bFStN3w4vC3aa4TZoTYxtj7TChHjrpmFA9mkbqqgYSknox9rCgMNhQCNkYCSQCLvl\">原文</a>",
+    "Instagram · @marketnarrator.co（1/2 07:30）：短视频称尽管近期走弱，博通仍值得买入，理由是其定制 AI 芯片的领先地位。<span class=\"tag bull\">看多</span> <a href=\"https://www.instagram.com/reel/Dhq_KvwhWCL/\">原文</a>",
+    "Threads · @moneyouth98（1/1 20:06）：称韩国海外投资散户已连续 12 个交易日净卖出博通，累计约 1,616 亿韩元。<span class=\"tag bear\">看空</span> <a href=\"https://www.threads.com/@moneyouth98/post/Dhpw1iOElZ1\">原文</a>",
+    "<details class=\"more\"><summary>更多平台…</summary><ul><li>X · @Sam_Badawi（1/2 07:24）：引 UBS 估计 Anthropic 有望 2028 年成博通最大芯片客户、超过 Google。</li><li>X · @BacklogAlpha（1/1 22:15）：复盘 Q4 营收与 AI 半导体增速，称扩张惊人。</li><li>Facebook · Market Signal Desk（1/2 07:45）：2026 年回顾视频，对比博通营收增速与股价全年涨幅。</li><li>Reddit：过去 24 小时未找到可验证的 AVGO 热帖原文链接。</li></ul></details>"
+   ]
+  },
+  {
+   "title": "👀 今日关注",
+   "items": [
+    "1.6T 光 DSP 交期拉长至最长两年（TrendForce，12/31 14:48 北京时间）：磷化铟衬底与激光器、DSP 芯片、mSAP PCB 全面短缺推高 1.6T 光模块成本；高阶 DSP 因先进制程产能紧张，博通与 Marvell 为仅有两家能可靠供货者，交期已逾一年、部分客户最长等两年（今下单可能 2028 年底才到货）；DSP 价格 2026 年涨约 10%，MaxLinear 预计 2027 年进入供应链，价格仍看涨、幅度取决于台积电先进节点调价。注：交期为 TrendForce 调研口径，非厂商披露。",
+    "中国反制预期分级化（Bloomberg 1/1 引中国政府研究人员与顾问）：北京预计先以警告与有限步骤回应出口管制法案、重手留后，早期选项包括调整美国农产品采购、加强药品贸易救济、限制钇等关键材料出口；法案本身亦有过渡期——MATCH 设备条款给盟友 150 天对齐窗口、芯片追踪机制合规期最长一年。外交部 12/31 例行记者会未被问及该法案，截至 1/1 未见具体反制宣布；Reuters 此前报道中方亦在权衡更广泛的稀土管制，未确认。",
+    "机构观点：Talkington 称博通、美光、英伟达应是 2027 年表现最好的三股（TIKR 1/1 汇总 CNBC Halftime Report 发言）：三者合计贡献标普 500 预期盈利增长近 8 个百分点、约占 FactSet 预期的一半；分析师预计博通 FY27 标准化 EPS 增约 69%、FY28 再增约 56%。台积电 1/14 指引被视为 AI 支出是否延续的先行检验。",
+    "其余产品线无新动态：定制 XPU/TPU（上述出货预测之外）、Tomahawk/Jericho、Thor、PCIe switch/retimer 及下游 AI 服务器过去 24–48 小时无可验证的实质进展；博通–Toppan 新加坡基板厂今日盯线无实质进展，一期量产是否已实际启动仍无公司确认。"
+   ]
+  }
+ ],
+ "sources_extra": "新闻来源：Finnhub、MarketBeat、TrendForce（12/31）、Bloomberg（1/1，经 EastFrontier 转述）、Reuters、TIKR（1/1）；社交帖子：X、Facebook、Instagram、Threads（2027-01-01 至 01-02 核验）；基板厂盯线 2027-01-02 收件箱无待处理条目，用户标记新闻收件箱为空。"
+}
